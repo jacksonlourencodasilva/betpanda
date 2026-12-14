@@ -1,0 +1,364 @@
+:root {
+  /* Theme config — generated from figma-to-css/betpanda/theme-config.css */
+  --config-corners-small: 2px;
+  --config-corners-medium: 4px;
+  --config-corners-large: 8px;
+
+  /* Theme colors — generated from figma-to-css/betpanda/theme-color.css */
+  --color-components-text-normal: #ffffff;
+  --color-components-text-weaker: #96abc1;
+  --color-components-text-weakest: #667f99;
+  --color-components-text-disabled: #5c6470;
+  --color-components-text-error: var(--color-semantic-status-danger-normal);
+  --color-components-icons-normal: var(--color-components-text-normal);
+  --color-components-icons-weaker: var(--color-components-text-weaker);
+  --color-components-icons-weakest: var(--color-components-text-weakest);
+  --color-components-icons-disabled: var(--color-components-text-disabled);
+  --color-components-button-primary-text: #000000;
+  --color-components-button-primary-background-default: var(--color-semantic-brand-200);
+  --color-components-button-primary-background-hover: var(--color-semantic-brand-200);
+  --color-components-button-primary-background-active: var(--color-semantic-brand-200);
+  --color-components-button-primary-border: rgb(140 255 201 / 0);
+  --color-components-button-primary-radius: 4px;
+  --color-components-button-secondary-text: var(--color-components-text-normal);
+  --color-components-button-secondary-background-default: rgb(255 255 255 / 0);
+  --color-components-button-secondary-background-hover: rgb(255 255 255 / 0.05000000074505806);
+  --color-components-button-secondary-background-active: #545b62;
+  --color-components-button-secondary-border: rgb(255 255 255 / 0);
+  --color-components-button-secondary-radius: 4px;
+  --color-components-button-tertiary-text: var(--color-components-text-normal);
+  --color-components-button-tertiary-border: rgb(255 255 255 / 0);
+  --color-components-button-tertiary-background-default: rgb(255 255 255 / 0);
+  --color-components-button-tertiary-background-hover: var(--color-semantic-fill-interact-000);
+  --color-components-button-tertiary-background-active: var(--color-semantic-fill-interact-200);
+  --color-components-button-tertiary-radius: 4px;
+  --color-components-button-sidemenu-text: var(--color-components-text-normal);
+  --color-components-button-sidemenu-default: rgb(238 238 238 / 0);
+  --color-components-button-sidemenu-hover: rgb(238 238 238 / 0.07000000029802322);
+  --color-components-button-sidemenu-active: rgb(238 238 238 / 0.07000000029802322);
+  --color-components-button-sidemenu-radius: 4px;
+  --color-components-inputs-stroke-default: var(--color-semantic-stroke-100);
+  --color-components-inputs-stroke-active: var(--color-semantic-stroke-200);
+  --color-components-inputs-fill-default: #081521;
+  --color-components-inputs-fill-active: #0b1d2d;
+  --color-components-panels-top-nav: var(--color-semantic-layer-100);
+  --color-components-panels-side-menu: var(--color-semantic-layer-100);
+  --color-components-panels-dropdown-menu: var(--color-semantic-layer-200);
+  --color-components-panels-account-menu: var(--color-semantic-layer-100);
+  --color-components-panels-account-pages: var(--color-semantic-layer-200);
+  --color-components-panels-bottom-nav: var(--color-semantic-layer-100);
+  --color-components-panels-footer: #07101b;
+  --color-components-panels-login-signup: var(--color-semantic-layer-200);
+  --color-components-panels-modals: var(--color-semantic-layer-200);
+  --color-components-features-raffle-primary: var(--color-semantic-brand-200);
+  --color-components-features-raffle-prize: var(--color-semantic-brand-200);
+  --color-components-features-raffle-fade-00: rgb(28 209 124 / 0);
+  --color-components-features-raffle-fade-15: rgb(28 209 124 / 0.15000000596046448);
+  --color-components-features-raffle-fade-25: rgb(28 209 124 / 0.25);
+  --color-components-features-raffle-fade-50: rgb(28 209 124 / 0.5);
+  --color-components-features-raffle-bg-100: var(--color-semantic-layer-100);
+  --color-components-features-raffle-bg-200: var(--color-semantic-layer-200);
+  --color-components-features-raffle-drop-shadow: 4px;
+  --color-components-features-wager-race-primary: #42f696;
+  --color-components-features-wager-race-prize: var(--color-components-features-wager-race-primary);
+  --color-components-features-wager-race-fade-50: rgb(66 246 150 / 0.5);
+  --color-components-features-wager-race-fade-25: rgb(66 246 150 / 0.25);
+  --color-components-features-wager-race-fade-15: rgb(66 246 150 / 0.15000000596046448);
+  --color-components-features-wager-race-fade-00: rgb(66 246 150 / 0);
+  --color-components-features-wager-race-bg-100: var(--color-semantic-layer-100);
+  --color-components-features-wager-race-bg-200: var(--color-semantic-layer-200);
+  --color-components-features-wager-race-drop-shadow: 4px;
+  --color-components-features-challenges-primary: #00ddff;
+  --color-components-features-challenges-fade-00: rgb(0 221 255 / 0);
+  --color-components-features-challenges-fade-15: rgb(0 221 255 / 0.15000000596046448);
+  --color-components-features-challenges-fade-25: rgb(0 221 255 / 0.25);
+  --color-components-features-challenges-fade-50: rgb(0 221 255 / 0.5);
+  --color-components-features-challenges-bg-100: var(--color-semantic-layer-100);
+  --color-components-features-challenges-bg-200: var(--color-semantic-layer-200);
+  --color-components-features-missions-100: var(--color-semantic-brand-100);
+  --color-components-features-missions-200: var(--color-semantic-brand-200);
+  --color-components-features-missions-300: var(--color-semantic-brand-300);
+  --color-components-features-missions-000: var(--color-semantic-brand-000);
+  --color-components-features-missions-bg-100: var(--color-semantic-layer-200);
+  --color-components-features-missions-bg-200: var(--color-semantic-layer-300);
+  --color-components-features-missions-stroke-100: var(--color-semantic-stroke-000);
+  --color-components-features-missions-stroke-200: var(--color-semantic-stroke-100);
+  --color-components-features-missions-fade-00: rgb(28 209 124 / 0);
+  --color-components-features-missions-fade-10: rgb(28 209 124 / 0.10000000149011612);
+  --color-components-features-missions-fade-40: rgb(28 209 124 / 0.4000000059604645);
+  --color-components-features-missions-border: 8px;
+  --color-components-features-streamer-primary: #c360fd;
+  --color-components-features-streamer-fade-50: rgb(195 96 253 / 0.5);
+  --color-components-features-streamer-fade-25: rgb(195 96 253 / 0.25);
+  --color-components-features-streamer-fade-15: rgb(195 96 253 / 0.15000000596046448);
+  --color-components-features-streamer-fade-00: rgb(195 96 253 / 0);
+  --color-components-features-streamer-bg-100: var(--color-semantic-layer-100);
+  --color-components-features-streamer-bg-200: var(--color-semantic-layer-200);
+  --color-components-features-wheel-text: rgb(255 255 255 / 0.699999988079071);
+  --color-components-features-wheel-line: rgb(255 255 255 / 0.20000000298023224);
+  --color-components-features-wheel-accent-100: #1cd17c;
+  --color-components-features-wheel-accent-200: #78f6bb;
+  --color-components-features-wheel-accent-050: rgb(28 209 124 / 0.5);
+  --color-components-features-wheel-accent-030: rgb(28 209 124 / 0.30000001192092896);
+  --color-components-features-wheel-slice-1: #16304a;
+  --color-components-features-wheel-slice-2: #12263a;
+  --color-components-features-wheel-middle: #0c1d2d;
+  --color-components-features-wheel-gradient-start: #12253a;
+  --color-components-features-wheel-gradient-end: #0b1c2b;
+  --color-components-features-jackpot-gold: var(--color-semantic-colors-gold);
+  --color-components-features-jackpot-bg-widget: var(--color-semantic-layer-200);
+  --color-components-features-jackpot-gradient-1-start: #ffffff;
+  --color-components-features-jackpot-gradient-1-end: #ffffff;
+  --color-components-features-jackpot-gradient-2-start: #ffffff;
+  --color-components-features-jackpot-gradient-2-end: #ffffff;
+  --color-components-features-calendar-halloween-050: #ffffff;
+  --color-components-features-calendar-halloween-100: #ffffff;
+  --color-components-features-calendar-halloween-200: #ffffff;
+  --color-components-features-calendar-christmas-050: #ffffff;
+  --color-components-features-calendar-christmas-100: #ffffff;
+  --color-components-features-calendar-christmas-200: #ffffff;
+  --color-components-features-nova-badge-bg: rgb(11 25 38 / 0.699999988079071);
+  --color-semantic-layer-100: var(--color-primitive-surface-100);
+  --color-semantic-layer-200: var(--color-primitive-surface-200);
+  --color-semantic-layer-300: var(--color-primitive-surface-300);
+  --color-semantic-layer-000: var(--color-primitive-surface-000);
+  --color-semantic-stroke-100: var(--color-primitive-surface-500);
+  --color-semantic-stroke-200: var(--color-primitive-surface-600);
+  --color-semantic-stroke-000: var(--color-primitive-surface-400);
+  --color-semantic-brand-100: var(--color-primitive-primary-100);
+  --color-semantic-brand-200: var(--color-primitive-primary-200);
+  --color-semantic-brand-300: var(--color-primitive-primary-300);
+  --color-semantic-brand-400: var(--color-primitive-primary-400);
+  --color-semantic-brand-000: var(--color-primitive-primary-000);
+  --color-semantic-brand-fade-00: rgb(28 209 124 / 0);
+  --color-semantic-brand-fade-50: rgb(28 209 124 / 0.5);
+  --color-semantic-status-neutral-lightest: var(--color-primitive-neutral-800);
+  --color-semantic-status-neutral-lighter: var(--color-primitive-neutral-600);
+  --color-semantic-status-neutral-normal: var(--color-primitive-neutral-400);
+  --color-semantic-status-neutral-darker: var(--color-primitive-neutral-200);
+  --color-semantic-status-neutral-darkest: var(--color-primitive-neutral-000);
+  --color-semantic-status-success-lightest: var(--color-primitive-green-800);
+  --color-semantic-status-success-lightest-00: rgb(210 249 231 / 0);
+  --color-semantic-status-success-lighter: var(--color-primitive-green-600);
+  --color-semantic-status-success-lighter-00: rgb(125 232 182 / 0);
+  --color-semantic-status-success-normal: var(--color-primitive-green-400);
+  --color-semantic-status-success-normal-00: rgb(32 232 138 / 0);
+  --color-semantic-status-success-darker: var(--color-primitive-green-200);
+  --color-semantic-status-success-darker-00: rgb(26 122 77 / 0);
+  --color-semantic-status-success-darkest: var(--color-primitive-green-000);
+  --color-semantic-status-warning-lightest: var(--color-primitive-yellow-800);
+  --color-semantic-status-warning-lighter: var(--color-primitive-yellow-600);
+  --color-semantic-status-warning-normal: var(--color-primitive-yellow-400);
+  --color-semantic-status-warning-darker: var(--color-primitive-yellow-200);
+  --color-semantic-status-warning-darkest: var(--color-primitive-yellow-000);
+  --color-semantic-status-danger-lightest: var(--color-primitive-red-800);
+  --color-semantic-status-danger-lighter: var(--color-primitive-red-600);
+  --color-semantic-status-danger-normal: var(--color-primitive-red-400);
+  --color-semantic-status-danger-darker: var(--color-primitive-red-200);
+  --color-semantic-status-danger-darkest: var(--color-primitive-red-000);
+  --color-semantic-fill-interact-100: var(--color-semantic-fill-lighter-100);
+  --color-semantic-fill-interact-200: var(--color-semantic-fill-lighter-200);
+  --color-semantic-fill-interact-000: var(--color-semantic-fill-lighter-000);
+  --color-semantic-fill-lighter-100: rgb(255 255 255 / 0.07000000029802322);
+  --color-semantic-fill-lighter-200: rgb(255 255 255 / 0.10000000149011612);
+  --color-semantic-fill-lighter-000: rgb(255 255 255 / 0.03999999910593033);
+  --color-semantic-fill-darker-100: rgb(0 0 0 / 0.20000000298023224);
+  --color-semantic-fill-darker-200: rgb(0 0 0 / 0.30000001192092896);
+  --color-semantic-fill-darker-000: rgb(0 0 0 / 0.10000000149011612);
+  --color-semantic-colors-gold: #f6c742;
+  --color-semantic-colors-gold-fade-50: rgb(246 199 66 / 0.5);
+  --color-semantic-colors-silver: #e3e3e3;
+  --color-semantic-colors-silver-fade-50: rgb(227 227 227 / 0.5);
+  --color-semantic-colors-bronze: #d7691b;
+  --color-semantic-colors-bronze-fade-50: rgb(215 105 27 / 0.5);
+  --color-primitive-surface-100: #0b1926;
+  --color-primitive-surface-200: #0e1f2f;
+  --color-primitive-surface-300: #102437;
+  --color-primitive-surface-400: #213244;
+  --color-primitive-surface-500: #25394c;
+  --color-primitive-surface-600: #283e52;
+  --color-primitive-surface-000: #081521;
+  --color-primitive-green-100: #346a51;
+  --color-primitive-green-200: #1a7a4d;
+  --color-primitive-green-300: #23a468;
+  --color-primitive-green-400: #20e88a;
+  --color-primitive-green-500: #51e19e;
+  --color-primitive-green-600: #7de8b6;
+  --color-primitive-green-700: #a8f0ce;
+  --color-primitive-green-800: #d2f9e7;
+  --color-primitive-green-900: #e9fcf3;
+  --color-primitive-green-000: #234837;
+  --color-primitive-yellow-100: #93691f;
+  --color-primitive-yellow-200: #946500;
+  --color-primitive-yellow-300: #c78800;
+  --color-primitive-yellow-400: #f6c53c;
+  --color-primitive-yellow-500: #f7cc55;
+  --color-primitive-yellow-600: #ffd866;
+  --color-primitive-yellow-700: #ffe599;
+  --color-primitive-yellow-800: #fff6cc;
+  --color-primitive-yellow-900: #fffbe5;
+  --color-primitive-yellow-000: #644a1d;
+  --color-primitive-red-100: #813631;
+  --color-primitive-red-200: #a92014;
+  --color-primitive-red-300: #d62919;
+  --color-primitive-red-400: #f2695a;
+  --color-primitive-red-500: #f59489;
+  --color-primitive-red-600: #f99d94;
+  --color-primitive-red-700: #fbbcb6;
+  --color-primitive-red-800: #ffd2cc;
+  --color-primitive-red-900: #ffe8e5;
+  --color-primitive-red-000: #562c2a;
+  --color-primitive-neutral-100: #324b67;
+  --color-primitive-neutral-200: #3e5d74;
+  --color-primitive-neutral-300: #467091;
+  --color-primitive-neutral-400: #6b9ab8;
+  --color-primitive-neutral-500: #8db2c8;
+  --color-primitive-neutral-600: #9fb5c6;
+  --color-primitive-neutral-700: #bfced9;
+  --color-primitive-neutral-800: #c9d9e9;
+  --color-primitive-neutral-900: #dbe5f0;
+  --color-primitive-neutral-000: #2a3f56;
+  --color-primitive-primary-100: #14995b;
+  --color-primitive-primary-200: #1cd17c;
+  --color-primitive-primary-300: #55eda5;
+  --color-primitive-primary-400: #8cf3c2;
+  --color-primitive-primary-000: #027941;
+  --color-primitive-secondary-100: #a21a79;
+  --color-primitive-secondary-200: #ba3691;
+  --color-primitive-secondary-300: #cb57a8;
+  --color-primitive-secondary-400: #d16bb2;
+  --color-primitive-secondary-000: #841562;
+  --color-primitive-tertiary-100: #ffffff;
+  --color-primitive-tertiary-200: #ffffff;
+  --color-primitive-tertiary-300: #ffffff;
+  --color-primitive-tertiary-400: #ffffff;
+  --color-primitive-tertiary-000: #ffffff;
+  /* Theme typography — generated from figma-to-css/betpanda/theme-typography.css */
+  --typography-heading-font: Aeonik;
+  --typography-heading-spacing: 0;
+  --typography-heading-weight: 700;
+  --typography-paragraph-font: Inter;
+  --typography-paragraph-spacing: 0;
+  --typography-paragraph-weight: 400;
+  --typography-title-font: var(--typography-heading-font);
+  --typography-title-spacing: 0;
+  --typography-title-weight: 600;
+  --typography-bold-font: var(--typography-paragraph-font);
+  --typography-bold-spacing: 0;
+  --typography-bold-weight: 600;
+}
+
+/* Betpanda — grid-layout alignment override (TEST)
+ *
+ * Layer this file AFTER betpanda's live CSS (bp-live-v5.css, which @imports
+ * betpanda2/bp26v1.css) on a staging/mirror site to preview the new
+ * player-frontend grid layout WITHOUT editing the operator's live file.
+ * It neutralises the now-redundant header-clearance offsets so the grid
+ * shell drives layout. !important is used only where the live rule is
+ * itself !important.
+ *
+ * This is the layered-test equivalent of the changes documented in
+ * betpanda-required-changes.md — for go-live, betpanda should apply those
+ * changes in bp-live-v5.css (and clean bp26v1.css) rather than ship this
+ * override. Backgrounds (#081521) are intentionally left untouched.
+ */
+
+/* 1. Desktop content — drop the ~92px header-clearance padding (grid reserves it). */
+div.menu-layout.fixed .menu-layout-content {
+  padding-top: 0 !important;
+}
+
+/* 2. Mobile content — 86px was header clearance; 20px is the intended spacing.
+ *    Live rule is !important, so the reset must be too. */
+div.menu-layout.absolute .menu-layout-content:not(.game-inview) {
+  padding-top: 20px !important;
+}
+
+/* 3. Sportsbook content — drop the 64px header-clearance padding. overflow-y is
+ *    left as-is; re-check `width: calc(100% - 70px)` on staging — the grid
+ *    content column already accounts for the sidebar, so it may over-narrow. */
+.pn-sportsbook .menu-layout.fixed .menu-layout-content {
+  padding-top: 0 !important;
+}
+
+@media (max-width: 576px) {
+  .menu-layout.absolute .sidemenu-container.sidemenu-container-expanded {
+    width: 100dvw !important;
+  }
+}
+
+.menu-layout.fixed .styled-text-list.html-hero-banner:first-child {
+  margin-top: 24px;
+}
+
+.pn-sportsbook .menu-layout.absolute .menu-layout-content:not(.game-inview) {
+  width: revert !important;
+  overflow-y: revert !important;
+  padding-top: 0 !important;
+}
+
+.pn-sportsbook .menu-layout.fixed .menu-layout-content.expanded {
+  width: revert !important;
+}
+.account-page-container.container {
+  margin-top: var(--account-page-container-spacing-top) !important;
+}
+
+div.menu-layout.absolute .menu-layout-content:not(.game-inview),
+body.pn-originals .menu-layout.absolute .menu-layout-content:not(.game-inview) {
+  padding-top: 0 !important;
+}
+
+@media screen and (max-width: 1049px) {
+  .menu-layout .menu-layout-content {
+    z-index: 1 !important;
+  }
+}
+
+body.pn-sportsbook .menu-layout.absolute .menu-layout-content:not(.game-inview) {
+  padding-top: 0 !important;
+}
+
+body .casino-container {
+  margin-top: 20px !important;
+}
+
+.landingPage {
+  margin-top: 0 !important;
+}
+
+.hero-logged-in-banner {
+  margin-top: 0 !important;
+}
+
+#gameHeadWrapper {
+  margin-top: 0 !important;
+}
+
+// Nova injects this drop-code claim bar into the rewards page at runtime, so
+// there is no markup for it in the app. It is not ready for players yet — keep
+// it out of the layout until it is.
+#nova-drop-code-claim-rewards-container {
+  display: none !important;
+}
+
+// The header is sticky in normal flow and its height comes from content that
+// arrives late (the user panel, the logo image), so without a floor the page
+// jumps down when the header fills in. Each value is the smallest steady
+// height of that header across logged-in and logged-out, so a loaded header
+// is never made taller than it already is.
+#mainNav.main-menu-container.mobile {
+  min-height: 66px;
+}
+
+#mainNav.main-menu-container:not(.mobile) {
+  min-height: 65px;
+}
+
+// Below 1050px the logged-in desktop header grows to 73px (the chat launcher
+// slot), so the logged-out height becomes the smaller one.
+@media (max-width: 1049px) {
+  #mainNav.main-menu-container:not(.mobile) {
+    min-height: 67px;
+  }
+}

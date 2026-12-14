@@ -1,0 +1,8 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M16.00 8.40 C23.92 1.40 29.20 8.60 29.20 13.00 C29.20 18.00 21.54 21.40 16.00 28.80 C10.46 21.40 2.80 18.00 2.80 13.00 C2.80 8.60 8.08 1.40 16.00 8.40 Z" fill="none" stroke="url(#paint0_linear_heart_outline)" stroke-width="2.2" stroke-linejoin="round"/>
+<defs>
+<linearGradient id="paint0_linear_heart_outline" x1="16" y1="2" x2="16" y2="30" gradientUnits="userSpaceOnUse">
+<stop stop-color="#79898F"/><stop offset="1" stop-color="#79898F"/>
+</linearGradient>
+</defs>
+</svg>

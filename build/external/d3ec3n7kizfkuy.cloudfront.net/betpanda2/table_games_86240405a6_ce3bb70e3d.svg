@@ -1,0 +1,9 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M16.00 2.50 C8.30 10.20 2.00 15.10 2.00 20.00 C2.00 25.18 8.30 26.58 12.92 23.50 C12.08 26.58 10.12 28.54 8.30 29.80 L23.70 29.80 C21.88 28.54 19.92 26.58 19.08 23.50 C23.70 26.58 30.00 25.18 30.00 20.00 C30.00 15.10 23.70 10.20 16.00 2.50 Z" fill="url(#paint0_linear_spade)"/>
+<defs>
+<linearGradient id="paint0_linear_spade" x1="16" y1="2" x2="16" y2="30" gradientUnits="userSpaceOnUse">
+<stop stop-color="#96ACC1"/>
+<stop offset="1" stop-color="#96ACC1"/>
+</linearGradient>
+</defs>
+</svg>

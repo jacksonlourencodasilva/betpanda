@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head><link rel="preconnect" href="https://d3ec3n7kizfkuy.cloudfront.net">
+<link rel="preconnect" href="https://d3ec3n7kizfkuy.cloudfront.net" crossorigin>
+<link rel="dns-prefetch" href="https://d3ec3n7kizfkuy.cloudfront.net">
+<script>
+          (function () {
+    if (!localStorage.getItem('rc-referrer')) {
+        const referrer = document.referrer;
+        let referrerValue = 'direct';
+
+        if (referrer && referrer.trim() !== '') {
+            try {
+                const referrerDomain = new URL(referrer).hostname;
+                // Only update if we have a valid, non-empty domain that's different from ours
+                if (referrerDomain &&
+                    referrerDomain.trim() !== '' &&
+                    referrerDomain !== window.location.hostname) {
+                    referrerValue = referrerDomain;
+                }
+            } catch (error) {
+                console.log('Referrer parsing error:', error);
+            }
+        }
+
+        localStorage.setItem('rc-referrer', referrerValue);
+        localStorage.setItem('rc-first-visit-on', new Date().toISOString());
+    }
+})();
+(function () {
+    // Function to send tracking data
+    function sendTrackingData(userId) {
+        // Check if already posted
+        if (localStorage.getItem('rc-cable-post-on')) {
+            console.info('🔦 Tracking data already sent, skipping');
+            return;
+        }
+
+        console.info('🔦 Pulse RC down the cable')
+        fetch('https://cable.' + window.location.hostname.replace(/^www./, '') + '/cable/user-event', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                userId: userId,
+                registeredOn: new Date().toISOString(),
+                firstVisitOn: localStorage.getItem('rc-first-visit-on'),
+                referrer: localStorage.getItem('rc-referrer')
+            })
+        }).catch(function (error) {
+            console.error('Failed to send tracking data:', error);
+        });
+
+        localStorage.setItem('rc-cable-post-on', new Date().toISOString());
+    }
+
+    window.addEventListener("message", (event) => {
+        if (event.origin && event.data && event.data.type) {
+            var data = { ...event.data, event: event.data.type };
+            if (event.data.type == "LOGIN") {
+                //do something
+            } else if (event.data.type == "REGISTER") {
+                sendTrackingData(localStorage.getItem('userId'))
+            } else if (event.data.type == "DEPOSIT") {
+                //do something
+            } else if (event.data.type == "WITHDRAW_REQUESTED") {
+                //do something
+            } else if (event.data.type == "WITHDRAW_APPROVED") {
+                //do something
+            }
+        }
+    }, false);
+})();
+        </script>
+    <!-- Placeholder for adding elements to header from container variables-->
+    <link rel="preconnect" href="https://js.betpanda.cloud" crossorigin/><link rel="preconnect" href="https://cdn.betpanda.cloud" crossorigin/><link rel="preconnect"   href="https://data.betpanda.io" crossorigin/><link rel="preload" as="script" href="https://js.betpanda.cloud/live/bp/lobby.js"/>
+    <script type="application/javascript">
+      // Hold the Prerender.io crawler snapshot until the app signals its per-page <head> is
+      // ready; set here, before the bundle, so the flag is never undefined when the edge looks.
+      window.prerenderReady = false;
+      var GLOBAL_LOADER_IMAGE = "https://d3ec3n7kizfkuy.cloudfront.net/betpanda2/beat_glitch_2503593a86.png";
+      var GLOBAL_LOADER_WIDTH = "64px";
+      var GLOBAL_METAMAP_SCRIPT_URL = "https://web-button.getmati.com/button.js";
+      var GLOBAL_CLOUDWATCH_APP_ID = "1610d6c0-851d-4616-872b-d1e234bc5765";
+      var GLOBAL_CLOUDWATCH_IDENTITY_POOL_ID = "eu-west-1:6d112649-3978-47f7-a42f-3b0a41b34d21";
+      var GLOBAL_CLOUDWATCH_REGION = "eu-west-1";
+      var GLOBAL_CLOUDWATCH_SAMPLE_RATE = "0.1";
+      var GLOBAL_FLIPT_URL = "https://flags.betpanda.io";
+      var GLOBAL_FLIPT_ENVIRONMENT = "betpanda";
+    </script>
+    <link
+      rel="preload"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons&display=block"
+      as="style"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      "
+      crossorigin
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/icon?family=Material+Icons&display=block"
+        crossorigin
+      />
+    </noscript>
+    <link
+      rel="dns-prefetch"
+      href="https://cdn.contentful.com"
+      crossorigin="anonymous"
+      media="all"
+    />
+    <link
+      rel="preconnect"
+      href="https://cdn.contentful.com"
+      crossorigin="anonymous"
+      media="all"
+    />
+    <link
+      rel="dns-prefetch"
+      href="https://storage.googleapis.com"
+      crossorigin="anonymous"
+      media="all"
+    />
+    <link
+      rel="preconnect"
+      href="https://storage.googleapis.com"
+      crossorigin="anonymous"
+      media="all"
+    />
+    <link
+      rel="dns-prefetch"
+      href="https://fonts.googleapis.com"
+      crossorigin="anonymous"
+      media="all"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+      crossorigin="anonymous"
+      media="all"
+    />
+    <meta charset="utf-8" />
+    <meta
+      name="mobile-web-app-capable"
+      content="yes"
+    />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black"
+    />
+    <link
+      rel="shortcut icon"
+      href=""
+      media="all"
+    />
+    <link
+      rel="manifest"
+      href="/rest/properties/manifest"
+      crossorigin="use-credentials"
+      media="all"
+    />
+    <meta
+      name="viewport"
+      id="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <meta
+      name="theme-color"
+      content="#000000"
+    />
+    <title></title>
+
+    <style>
+      :root {
+        --primary-loading-background: #081521;
+      }
+      body {
+        background: var(--primary-loading-background);
+        margin: 0;
+      }
+
+      body,
+      #root {
+        /* Fallback for browsers that don't support dvh (specifically Firefox) */
+        min-height: 100vh;
+        /* Modern browsers that support dvh */
+        min-height: 100dvh;
+      }
+
+      .lds-facebook {
+        background-color: transparent;
+        display: inline-block;
+        position: relative;
+        width: 80px;
+        height: 80px;
+      }
+      .lds-facebook div {
+        display: inline-block;
+        position: absolute;
+        left: 8px;
+        width: 16px;
+        background: #fff;
+        animation: lds-facebook 1.2s cubic-bezier(0, 0.5, 0.5, 1) infinite;
+      }
+      .lds-facebook div:nth-child(1) {
+        left: 8px;
+        animation-delay: -0.24s;
+      }
+      .lds-facebook div:nth-child(2) {
+        left: 32px;
+        animation-delay: -0.12s;
+      }
+      .lds-facebook div:nth-child(3) {
+        left: 56px;
+        animation-delay: 0;
+      }
+      @keyframes lds-facebook {
+        0% {
+          top: 8px;
+          height: 64px;
+        }
+        50%,
+        100% {
+          top: 24px;
+          height: 32px;
+        }
+      }
+
+      .js-loader {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        background-color: transparent;
+        z-index: 1;
+        pointer-events: none;
+        transition: opacity 0.3s ease-out;
+      }
+
+      .js-loader.hidden {
+        opacity: 0;
+      }
+
+      .js-loader img {
+        height: auto;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-Co_Ub5Te.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CAryhttM.css">
+  <link rel="alternate" href="https://betpanda1.io/pt/index.html" hreflang="pt" data-injected="worker-hreflang-fix"></head>
+  <body class="geo-br">
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div
+      id="jsLoader"
+      class="js-loader"
+    >
+      <img
+        id="site-loader"
+        src="https://d3ec3n7kizfkuy.cloudfront.net/betpanda2/beat_glitch_2503593a86.png"
+        width="64px"
+      />
+    </div>
+    <main id="root"></main>
+  </body>
+</html>

@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        
+
+
+        <title>Build Your First AI Chatbot Free | ChatBot.com</title>
+        <meta name="description" content="AI platform to build and launch chatbots without coding. Sign up for a free trial to scale your support services and drive online sales.">
+
+        
+        <link rel="canonical" href="https://www.chatbot.com/signup/">
+
+        
+        <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph":[{"@id":"https://www.text.com/#organization","@type":"Corporation","address":{"@type":"PostalAddress","addressCountry":"US","addressLocality":"Boston","addressRegion":"Massachusetts","postalCode":"02110","streetAddress":"101 Arch Street, 8th Floor"},"alternateName":["Text","Text HQ","LiveChat, Inc."],"areaServed":"Worldwide","brand":{"@id":"https://www.chatbot.com/#brand"},"contactPoint":[{"@type":"ContactPoint","areaServed":"Worldwide","availableLanguage":["en"],"contactType":"customer support","email":"support@text.com"},{"@type":"ContactPoint","areaServed":"Worldwide","availableLanguage":["en"],"contactType":"sales","email":"sales@text.com"}],"description":"Text, Inc. develops AI-powered customer service software, including LiveChat, ChatBot, HelpDesk, KnowledgeBase, OpenWidget, and Text. Used by tens of thousands of businesses worldwide to automate support and turn service into revenue.","foundingDate":"2023","image":{"@id":"https://www.text.com/#logo"},"legalName":"Text, Inc.","logo":{"@id":"https://www.text.com/#logo","@type":"ImageObject","caption":"Text","contentUrl":"https://www.text.com/og_logo.png","height":150,"url":"https://www.text.com/og_logo.png","width":150},"name":"Text, Inc.","parentOrganization":{"@id":"https://investor.text.com/#parent","@type":"Corporation","address":{"@type":"PostalAddress","addressCountry":"PL","addressLocality":"Wrocław","addressRegion":"dolnośląskie","postalCode":"53-033","streetAddress":"Zwycięska 47"},"name":"Text S.A.","tickerSymbol":"WSE:TXT","url":"https://investor.text.com/"},"sameAs":["https://www.facebook.com/TextHQ/","https://www.instagram.com/text_hq/","https://www.linkedin.com/company/text/","https://x.com/text_hq","https://www.youtube.com/@Text_HQ","https://www.wikidata.org/wiki/Q6658155","https://en.wikipedia.org/wiki/Text_(company)"],"url":"https://www.text.com/"},{"@id":"https://www.chatbot.com/#website","@type":"WebSite","alternateName":["ChatBot.com","ChatBot®","ChatBot by Text"],"copyrightHolder":{"@id":"https://www.text.com/#organization"},"description":"ChatBot by Text is AI chatbot software that helps, converts, and sells. AI agents trained on your business data resolve customer queries 24/7 across website, Messenger, and SMS.","inLanguage":"en","name":"ChatBot","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":{"@type":"EntryPoint","urlTemplate":"https://www.chatbot.com/help/search/?query={search_term_string}"}},"publisher":{"@id":"https://www.text.com/#organization"},"url":"https://www.chatbot.com/"},{"@id":"https://www.chatbot.com/signup/#webpage","@type":"WebPage","description":"AI platform to build and launch chatbots without coding. Sign up for a free trial to scale your support services and drive online sales.","inLanguage":"en","isPartOf":{"@id":"https://www.chatbot.com/#website"},"name":"Build Your First AI Chatbot Free | ChatBot.com","url":"https://www.chatbot.com/signup/"}]}
+</script>
+
+        
+
+        <link rel="icon" href="/favicon.ico">
+
+        <link rel="preconnect" href="https://www.googletagmanager.com">
+        <link rel="preconnect" href="https://cdn.livechatinc.com">
+        <link rel="preconnect" href="https://js-eu1.hs-scripts.com">
+        <link rel="dns-prefetch" href="https://www.clarity.ms">
+
+        <meta property="og:locale" content="en_US" />
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content="Build Your First AI Chatbot Free | ChatBot.com" />
+        <meta property="og:description" content="AI platform to build and launch chatbots without coding. Sign up for a free trial to scale your support services and drive online sales." />
+        <meta property="og:url" content="https://www.chatbot.com/signup/" />
+        <meta property="og:site_name" content="ChatBot.com" />
+
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:description" content="AI platform to build and launch chatbots without coding. Sign up for a free trial to scale your support services and drive online sales." />
+        <meta name="twitter:title" content="Build Your First AI Chatbot Free | ChatBot.com" />
+        <meta name="twitter:site" content="@Chatbotcom" />
+
+        
+            
+
+            
+
+            <meta property="og:image" content="https://www.chatbot.com/signup/og-image-chatbot.9600aead9db3cf6ee5dfea2c9beab8bed6518feab0a04737c0b3883092e41c64.png"/>
+            <meta name="twitter:image" content="https://www.chatbot.com/signup/og-image-chatbot.9600aead9db3cf6ee5dfea2c9beab8bed6518feab0a04737c0b3883092e41c64.png"/>
+        
+
+        
+            
+                <script type="text/javascript" src="https://cdn.livechatinc.com/partners/tracking/track.js" async="async"></script>
+            
+        
+
+        <script>
+                scrollOffsetFunction = function () {
+                    var navElements = document.getElementsByClassName("c-navbar");
+                    if (typeof navElements[0] !== "undefined") {
+                        var navRect = navElements[0].getBoundingClientRect();
+                        var navStyle = getComputedStyle(navElements[0]);
+                        if (navStyle.position === "sticky" || navStyle.position === "fixed") {
+                            return navRect.bottom - navRect.top + 30;
+                        }
+                    }
+                    return 0;
+                }
+            </script>
+
+        
+            
+            <script type="text/javascript" id="hs-script-loader" async defer src="//js-eu1.hs-scripts.com/26269451.js?businessUnitId=17147142"></script>
+            
+        
+
+        
+            
+            <script type="text/javascript">
+                
+                
+                (function(c,l,a,r,i){
+                    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+                    var load=function(){
+                        var t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+                        var y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+                    };
+                    if("requestIdleCallback"in c){c.requestIdleCallback(load,{timeout:3000});}
+                    
+                    else if(l.readyState==="complete"){load();}
+                    else{c.addEventListener("load",load);}
+                })(window, document, "clarity", "script", "tfnh5hzu4y");
+            </script>
+            
+        
+
+        <script>
+                (function (w, d, s, l, i) {
+                    w[l] = w[l] || [];
+                    w[l].push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+                    var f = d.getElementsByTagName(s)[0],
+                        j = d.createElement(s),
+                        dl = l != 'dataLayer'
+                            ? '&l=' + l
+                            : '';
+                    j.async = true;
+                    j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+                    f.parentNode.insertBefore(j, f);
+                })(window, document, 'script', 'dataLayer', 'GTM-NQCSXSR');
+            </script>
+
+        
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,700&display=swap&subset=latin-ext" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,700&display=swap&subset=latin-ext"></noscript>
+
+
+        
+            
+                <link rel="preload" as="style" href="/dist/css/main.3bcfb1ff069975372b40d606092ab178c4dcee548b64c441303ed6a7d1777e6d.css">
+                <link rel="stylesheet" href="/dist/css/main.3bcfb1ff069975372b40d606092ab178c4dcee548b64c441303ed6a7d1777e6d.css">
+            
+            
+        
+
+        
+    </head>
+
+    <body class="">
+
+        
+            <noscript>
+                <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NQCSXSR" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+            </noscript>
+
+        
+            
+        
+
+        
+    
+    
+        
+    
+    
+
+<div class="c-navbar u-border-b u-border-gray-900">
+    <div class="c-navbar__content">
+        <a href="/" class="c-navbar__logo"><img src="/chatbot-logo.svg" width="141" height="58" alt="ChatBot.com logo"></a>
+        <div class="u-hidden sm:u-block">
+            <a
+                href="https://accounts.livechat.com/signin?client_id=92418ea187dd3c572383cbf56f015b6c&amp;response_type=token&amp;redirect_uri=https%3A%2F%2Fapp.chatbot.com%2Fstories&amp;source_type=website&amp;source_id=header_login&amp;source_url=https%3A%2F%2Fwww.chatbot.com%2Fsignup%2F"
+                class="c-btn v--secondary v--sm u-border-white hover:u-bg-gray-900 hover:u-border-gray-900 hover:u-text-black"
+                data-controller="events"
+                data-events-event="button"
+                data-events-content1="Top Nav"
+                data-events-content2="Log in"
+                data-action="click->events#send">Log in</a>
+            
+            
+                
+                    
+                
+            
+            <a
+  href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&response_type=token&source_id=header_cta&source_url=https%3A%2F%2Fwww.chatbot.com%2Fsignup%2F&source_type=website"
+  class="c-btn v--signup v--secondary v--sm"
+  data-controller="events"
+  data-events-event="button register_redirect" data-events-content1="Top Nav"
+  data-events-content2="Sign up free"
+  data-events-source-id="header_cta"
+  data-action="click->events#send"
+>
+  Sign up free
+</a>
+
+        </div>
+    </div>
+</div>
+
+
+    <main>
+    <div class="o-wrapper">
+        <section class="u-Pt-lg u-Pb-xl lg:u-Pb-2xl o-wrapper-y">
+  <div class="o-container u-relative">
+    <div class="o-decor">
+      <picture>
+              <source type="image/webp" srcset='/signup/decor1_hu_8530e3508fea9717.webp 360w, /signup/decor1_hu_1cc8f41b7598bd3f.webp 388w, /signup/decor1_hu_d3174d923d4177bf.webp 416w, /signup/decor1_hu_e8cb6b752a05ed2b.webp 444w, /signup/decor1_hu_1913ff860e38d8c4.webp 472w'>
+              <img
+                  src='/signup/decor1.93e9389a589de0d39c4edb73d99eb524f6c0dec7f2cce07fadb780c0d574fc3d.png'
+                  srcset='/signup/decor1_hu_d48a7f3b9fe9e84c.png 360w, /signup/decor1_hu_a1f88781dc3e6660.png 388w, /signup/decor1_hu_a36ae3bf1dab6e56.png 416w, /signup/decor1_hu_820031bc83e98f18.png 444w, /signup/decor1_hu_d4e723681a6a9fce.png 472w'
+                  
+                  alt=''
+                  class='u-hidden lg:u-block o-decor__item u-w-auto v--left u-Ml-lg u-Mt-sm'
+                  width='228'
+                  height='249'
+                  
+                  
+                  
+                  
+                  style='width:228px;'>
+          </picture>
+      <img
+              src='/signup/decor2.6d0622a6774c96eadcf6f17ef83c69c6fe274ecbe034f9872e0fa285294d6272.svg'
+              alt=''
+              class='u-hidden lg:u-block o-decor__item u-w-auto v--right u-Mr-xl'
+              width='264'
+              height='186'
+              
+              
+              
+              
+              >
+    </div>
+    <div>
+      <h1 class="u-text-p1 u-Mb-sm md:u-Mb-md u-text-center u-maxw-8 u-mx-auto">Create your custom AI chatbot in minutes</h1>
+
+      <!-- promo campaign -->
+
+      <div class="o-container u-text-center" data-controller="campaign">
+        <div data-campaign-target="info infoStandard">
+          <p class="u-text-p4 u-Mb-sm u-maxw-10 u-mx-auto t-signup-paragraph">Sign up now and get 14 days of ChatBot.com for free.</p>
+        </div>
+        <div data-campaign-target="info infoExtendedTrial" hidden>
+          <h2 class="u-text-p4 u-text-normal u-Mb-sm">Sign up now and get <span class="b--u-text-bold u-text-mark u-text-nowrap"><span data-campaign-target="trialDuration">14</span>-day free</span> ChatBot.com trial!</h2>
+        </div>
+        <div data-campaign-target="info infoDiscounted" hidden>
+          <h2 class="u-text-p4 u-text-normal u-mb-2xs">Get <span class="b--u-text-bold" data-campaign-target="discountValue"></span> off <span data-campaign-target="discountDuration"></span>.</h2>
+          <h3 class="u-text-p6 u-Mb-sm">Your discount will be redeemed after the&nbsp;<span class="u-text-mark u-text-nowrap">free <span data-campaign-target="trialDuration">14</span>-day trial.</span></h3>
+        </div>
+      </div>
+
+      <!-- end of promo campaign -->
+
+      <div class="">
+        <div class="c-signup-cta-group u-maxw-6 u-mx-auto">
+          <a href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token&amp;source_id=hero&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.chatbot.com%2Fsignup%2F" class="c-btn v--signup c-signup-cta" data-controller="events" data-events-event="register_redirect" data-events-content1="Create your custom AI chatbot in minutes" data-events-content2="Start free trial" data-events-source-id="hero" data-action="click->events#send">Start free trial</a>
+      
+        </div>
+      </div>
+
+      <p class="u-maxw-8 u-mx-auto u-pb-0 u-mb-0 u-text-p6 u-Mt-2xs u-text-center u-Mt-2xs ">
+          <span class="u-inline-block u-mr-md">
+              <span class="u-mr-xs">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10">
+                      <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor"></path>
+                  </svg>
+              </span>
+              <span>No credit card required</span>
+          </span>
+      
+          <span class="u-inline-block u-mr-md">
+              <span class="u-mr-xs">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10">
+                      <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor"></path>
+                  </svg>
+              </span>
+              <span>No tech skills needed</span>
+          </span>
+      
+          
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<section class="o-container u-relative u-Pb-xl lg:u-Pb-2xl o-wrapper-y">
+  <div class="o-decor">
+    <picture>
+            <source type="image/webp" srcset='/signup/decor3_hu_e1202386538e856e.webp 360w, /signup/decor3_hu_7de5459428462402.webp 375w, /signup/decor3_hu_55b185c008a21894.webp 390w, /signup/decor3_hu_c68ddf849da9d7f7.webp 405w, /signup/decor3_hu_bee14ece4567b135.webp 420w'>
+            <img
+                src='/signup/decor3.497fd03b08cc3517aba77a4c597ab3a452e7ccff3a33dc9f1f184e9975c6ad42.png'
+                srcset='/signup/decor3_hu_733b502aae12d67e.png 360w, /signup/decor3_hu_e9e64b7aeecc1f9b.png 375w, /signup/decor3_hu_2b2c8d2da0ecafe2.png 390w, /signup/decor3_hu_8d1e9578afa9a183.png 405w, /signup/decor3_hu_9352eb3fa434411a.png 420w'
+                
+                alt=''
+                class='u-hidden lg:u-block o-decor__item v--left u--Ml-lg u-Mt-md v--under'
+                width='197'
+                height='292'
+                
+                
+                
+                
+                style='width:197px;'>
+        </picture>
+    <picture>
+            <source type="image/webp" srcset='/signup/decor4_hu_7c2bc6b85555881b.webp 360w, /signup/decor4_hu_a3c35f465011e313.webp 368w, /signup/decor4_hu_16fa59d1d05b5fda.webp 376w, /signup/decor4_hu_1be53d742844c1c2.webp 384w, /signup/decor4_hu_5bb5ea0e468ba5dd.webp 392w'>
+            <img
+                src='/signup/decor4.f9ac5722cd2e7c323318e8b27f43146f7c9e17e89aa4ceed72b589df8cfae39c.png'
+                srcset='/signup/decor4_hu_99765e84b59854e.png 360w, /signup/decor4_hu_c143bbd668504326.png 368w, /signup/decor4_hu_3d45f0289027d8de.png 376w, /signup/decor4_hu_561ca839c0a493f.png 384w, /signup/decor4_hu_594f0d14e696e4af.png 392w'
+                
+                alt=''
+                class='u-hidden lg:u-block o-decor__item v--right v--top u--Mt-3xl'
+                width='210'
+                height='317'
+                
+                
+                
+                
+                style='width:210px;'>
+        </picture>
+  </div>
+  <div class="u-relative">
+    <h2 class="u-text-p2 u-Mb-sm u-text-center u-maxw-11 u-mx-auto">Industry leaders automate customer service with ChatBot.com</h2>
+    <p class="u-text-p5 u-Mb-sm u-text-center">They all started with a free ChatBot.com trial.</p>
+    <img
+            src='/signup/customers.4343bc28ebdd35e2d5bb991a028a61bdc2b19fc2cd4e8c7f4c96391ccfc4fb26.svg'
+            alt='ChatBot.com customers'
+            class='u-hidden md:u-block u-maxw-10 u-mx-auto'
+            width='736'
+            height='118'
+            
+            
+            
+            
+            >
+    <img
+            src='/signup/customers-mobile.1d1f2e98a3734be873a0521a6dcf94e0f3c139764aaac2de38ef9e57ca99a66b.svg'
+            alt='ChatBot.com customers'
+            class='u-block md:u-hidden u-maxw-8 u-mx-auto'
+            width='460'
+            height='328'
+            
+            
+            
+            
+            >
+  </div>
+</section>
+
+    </div>
+    </main>
+
+    
+    
+
+    
+        
+        
+        
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer data-target="helpcenter-footer" class="u-bg-gray-900 b--u-pt-6">
+        <div class="u-border-b">
+            <div class="o-container-xl">
+                <nav class="u-flex u-flex-wrap b--u-mb-8 b--md:u-mb-6 b--lg:u-mb-4">
+                        
+                        <div class="u-flex-1 u-basis-6 sm:u-basis-4 lg:u-basis-2 b--u-mb-3 b--u-pr-1 b--sm:u-pr-0.25">
+                            <p class="b--u-text-xs b--u-text-bold b--u-mb-2 b--u-text-black-900">Product</p>
+                            
+                            <ul class="u-p-0 u-m-0">
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/pricing/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Product" data-events-content2="getFromContent" data-action="click->events#send" >Pricing</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/ai/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Product" data-events-content2="getFromContent" data-action="click->events#send" >AI Features</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/ai-customer-service-agent/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Product" data-events-content2="getFromContent" data-action="click->events#send" >AI Customer Service Agent</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/features/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Product" data-events-content2="getFromContent" data-action="click->events#send" >Features</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/features/ai-chatbot-builder/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Product" data-events-content2="getFromContent" data-action="click->events#send" >AI Chatbot Builder</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/features/analytics/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Product" data-events-content2="getFromContent" data-action="click->events#send" >Analytics</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/chatbot-demo/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Product" data-events-content2="getFromContent" data-action="click->events#send" >Product Demo</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/solutions/ai-customer-service-software/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Product" data-events-content2="getFromContent" data-action="click->events#send" >AI Customer Service Software</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/solutions/ai-shopping-assistant/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Product" data-events-content2="getFromContent" data-action="click->events#send" >AI Shopping Assistant</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/solutions/wismo/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Product" data-events-content2="getFromContent" data-action="click->events#send" >WISMO</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/solutions/sms-chatbot/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Product" data-events-content2="getFromContent" data-action="click->events#send" >SMS Chatbot</a>
+                                    </li>
+                                
+                            </ul>
+                        </div>
+                        
+                    
+                        
+                        <div class="u-flex-1 u-basis-6 sm:u-basis-4 lg:u-basis-2 b--u-mb-3 b--u-pr-1 b--sm:u-pr-0.25">
+                            <p class="b--u-text-xs b--u-text-bold b--u-mb-2 b--u-text-black-900">Solutions</p>
+                            
+                            <ul class="u-p-0 u-m-0">
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/solutions/chatbot-for-sales/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Solutions" data-events-content2="getFromContent" data-action="click->events#send" >Sales</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/solutions/chatbot-for-support/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Solutions" data-events-content2="getFromContent" data-action="click->events#send" >Customer Support</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/solutions/chatbot-for-marketing/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Solutions" data-events-content2="getFromContent" data-action="click->events#send" >Marketing</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/solutions/ai-chatbot-for-ecommerce/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Solutions" data-events-content2="getFromContent" data-action="click->events#send" >eCommerce</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/solutions/ai-chatbot-for-retail/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Solutions" data-events-content2="getFromContent" data-action="click->events#send" >Retail</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/solutions/chatbot-for-education/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Solutions" data-events-content2="getFromContent" data-action="click->events#send" >Education</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/chatbot-for-enterprise/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Solutions" data-events-content2="getFromContent" data-action="click->events#send" >Enterprise</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/chatbot-for-healthcare/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Solutions" data-events-content2="getFromContent" data-action="click->events#send" >Healthcare</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/solutions/ai-chatbot-for-banking/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Solutions" data-events-content2="getFromContent" data-action="click->events#send" >Banking</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/solutions/ai-chatbot-for-small-business/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Solutions" data-events-content2="getFromContent" data-action="click->events#send" >Small Business</a>
+                                    </li>
+                                
+                            </ul>
+                        </div>
+                        
+                    
+                        
+                        <div class="u-flex-1 u-basis-6 sm:u-basis-4 lg:u-basis-2 b--u-mb-3 b--u-pr-1 b--sm:u-pr-0.25">
+                            <p class="b--u-text-xs b--u-text-bold b--u-mb-2 b--u-text-black-900">Integrations</p>
+                            
+                            <ul class="u-p-0 u-m-0">
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/integrations/chat-widget/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Integrations" data-events-content2="getFromContent" data-action="click->events#send" >Chat Widget</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/integrations/livechat/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Integrations" data-events-content2="getFromContent" data-action="click->events#send" >LiveChat</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/integrations/helpdesk/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Integrations" data-events-content2="getFromContent" data-action="click->events#send" >HelpDesk.com</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/integrations/facebook-messenger/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Integrations" data-events-content2="getFromContent" data-action="click->events#send" >Facebook Messenger</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/integrations/whatsapp/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Integrations" data-events-content2="getFromContent" data-action="click->events#send" >WhatsApp</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/integrations/shopify/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Integrations" data-events-content2="getFromContent" data-action="click->events#send" >Shopify</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/integrations/woocommerce/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Integrations" data-events-content2="getFromContent" data-action="click->events#send" >WooCommerce</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/integrations/slack/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Integrations" data-events-content2="getFromContent" data-action="click->events#send" >Slack</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/integrations/zapier/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Integrations" data-events-content2="getFromContent" data-action="click->events#send" >Zapier</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/integrations/wordpress/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Integrations" data-events-content2="getFromContent" data-action="click->events#send" >WordPress</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/integrations/webflow/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Integrations" data-events-content2="getFromContent" data-action="click->events#send" >Webflow</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/integrations/klaviyo/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Integrations" data-events-content2="getFromContent" data-action="click->events#send" >Klaviyo</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/integrations/twilio/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Integrations" data-events-content2="getFromContent" data-action="click->events#send" >Twilio SMS</a>
+                                    </li>
+                                
+                            </ul>
+                        </div>
+                        
+                    
+                        
+                        <div class="u-flex-1 u-basis-6 sm:u-basis-4 lg:u-basis-2 b--u-mb-3 b--u-pr-1 b--sm:u-pr-0.25">
+                            <p class="b--u-text-xs b--u-text-bold b--u-mb-2 b--u-text-black-900">ChatBot.com Templates</p>
+                            
+                            <ul class="u-p-0 u-m-0">
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/chatbot-templates/marketing/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="ChatBot.com Templates" data-events-content2="getFromContent" data-action="click->events#send" >Marketing Templates</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/chatbot-templates/sales/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="ChatBot.com Templates" data-events-content2="getFromContent" data-action="click->events#send" >Sales Templates</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/chatbot-templates/support/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="ChatBot.com Templates" data-events-content2="getFromContent" data-action="click->events#send" >Support Templates</a>
+                                    </li>
+                                
+                            </ul>
+                        </div>
+                        
+                    
+                        
+                        <div class="u-flex-1 u-basis-6 sm:u-basis-4 lg:u-basis-2 b--u-mb-3 b--u-pr-1 b--sm:u-pr-0.25">
+                            <p class="b--u-text-xs b--u-text-bold b--u-mb-2 b--u-text-black-900">Resources</p>
+                            
+                            <ul class="u-p-0 u-m-0">
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/help/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Resources" data-events-content2="getFromContent" data-action="click->events#send" >Help Center</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="https://platform.text.com/?internal_campaign=footer" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Resources" data-events-content2="getFromContent" data-action="click->events#send"  target="_blank" rel="noopener" >API & Developers</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/help/connect-chatgpt-or-claude-to-your-chats-with-mcp/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Resources" data-events-content2="getFromContent" data-action="click->events#send" >Model Context Protocol (MCP)</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/academy/chatbot-designer-free-course/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Resources" data-events-content2="getFromContent" data-action="click->events#send" >ChatBot.com Academy</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/blog/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Resources" data-events-content2="getFromContent" data-action="click->events#send" >Blog</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/chatbot-best-practices/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Resources" data-events-content2="getFromContent" data-action="click->events#send" >Chatbot Best Practices</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="https://status.chatbot.com/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Resources" data-events-content2="getFromContent" data-action="click->events#send"  target="_blank" rel="noopener" >System Status</a>
+                                    </li>
+                                
+                            </ul>
+                        </div>
+                        
+                    
+                        
+                        <div class="u-flex-1 u-basis-6 sm:u-basis-4 lg:u-basis-2 b--u-mb-3 b--u-pr-1 b--sm:u-pr-0.25">
+                            <p class="b--u-text-xs b--u-text-bold b--u-mb-2 b--u-text-black-900">Company</p>
+                            
+                            <ul class="u-p-0 u-m-0">
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="https://www.text.com/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Company" data-events-content2="getFromContent" data-action="click->events#send"  target="_blank" rel="noopener" >About <span class='b--u-text-bold'>text|</span></a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="https://www.text.com/partners/?internal_campaign=footer" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Company" data-events-content2="getFromContent" data-action="click->events#send"  target="_blank" rel="noopener" >Partner Program</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="https://www.text.com/partners/find-a-partner/?internal_campaign=footer" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Company" data-events-content2="getFromContent" data-action="click->events#send"  target="_blank" rel="noopener" >Find a Partner</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="https://www.livechat.com/press/?internal_campaign=footer" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Company" data-events-content2="getFromContent" data-action="click->events#send"  target="_blank" rel="noopener" >Press</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="https://www.livechat.com/careers/?internal_campaign=footer" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Company" data-events-content2="getFromContent" data-action="click->events#send"  target="_blank" rel="noopener" >Careers</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="https://incubator.livechat.com/?internal_campaign=footer" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Company" data-events-content2="getFromContent" data-action="click->events#send"  target="_blank" rel="noopener" >LiveChat Incubator</a>
+                                    </li>
+                                
+                                    <li class="b--u-mb-2 b--lg:u-mb-1">
+                                        <a href="/legal/" class="b--u-text-xs c-link v--reset" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Company" data-events-content2="getFromContent" data-action="click->events#send" >Legal</a>
+                                    </li>
+                                
+                            </ul>
+                        </div>
+                        
+                    
+                </nav>
+
+                <div class="u-flex sm:u-items-center lg:u-justify-between u-flex-col lg:u-flex-row b--u-mb-6 b--md:u-mb-12 b--lg:u-mb-8">
+                    <div class="u-hidden md:u-flex u-items-center u-flex-col md:u-flex-row b--u-mb-4 b--lg:u-mb-0.25">
+                        <p class="b--u-text-sm b--u-text-bold b--u-mb-3 b--md:u-mb-0.25 b--u-mr-4">Start your free trial</p>
+                        <a
+  href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&response_type=token&source_id=footer_cta&source_url=https%3A%2F%2Fwww.chatbot.com%2Fsignup%2F&source_type=website"
+  class="c-btn v--signup v--sm v--signup"
+  data-controller="events"
+  data-events-event="button register_redirect" data-events-content1="Footer"
+  data-events-content2="Sign up free"
+  data-events-source-id="footer_cta"
+  data-action="click->events#send"
+>
+  Sign up free
+</a>
+
+                    </div>
+
+                    <div class="md:u-hidden u-flex u-items-center u-justify-center u-flex-col b--u-mb-6 b--md:u-mb-0.25">
+                        <p class="b--u-text-sm b--u-text-bold b--u-mb-3 b--md:u-mb-0.25">Start your free trial</p>
+                        <a
+  href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&response_type=token&source_id=footer_cta&source_url=https%3A%2F%2Fwww.chatbot.com%2Fsignup%2F&source_type=website"
+  class="c-btn v--signup v--signup u-w-full u-maxw-3 u-mx-auto"
+  data-controller="events"
+  data-events-event="button register_redirect" data-events-content1="Footer"
+  data-events-content2="Sign up free"
+  data-events-source-id="footer_cta"
+  data-action="click->events#send"
+>
+  Sign up free
+</a>
+
+                    </div>
+
+                    <div class="u-maxw-5 u-mx-auto lg:u-mr-0">
+                        <div class="b--o-grid b--o-grid--gap-6 b--md:o-grid--gap-4 b--o-grid--3 b--sm:o-grid--6">
+                            
+                                
+                                <a href="https://twitter.com/ChatBotCom" aria-label="Twitter icon" class="u-text-gray-100 hover:u-text-gray-300"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M21.2 5a5 5 0 0 0 2.1-2.6c-1 .5-2 1-3 1.2a5 5 0 0 0-8.6 3.3l.1 1.2A14 14 0 0 1 1.7 2.9a5 5 0 0 0 1.5 6.6c-.8 0-1.6-.3-2.2-.6a5 5 0 0 0 4 4.9 5 5 0 0 1-2.3 0 5 5 0 0 0 4.6 3.5 9.9 9.9 0 0 1-7.3 2A14 14 0 0 0 21.5 6.8 10 10 0 0 0 24 4.4c-.9.4-1.8.7-2.8.8Z" fill="currentColor"/></svg></a>
+                            
+                                
+                                <a href="https://www.linkedin.com/showcase/chatbotcom/" aria-label="LinkedIn icon" class="u-text-gray-100 hover:u-text-gray-300"><svg width="24" height="24" xmlns="http://www.w3.org/2000/svg"><path d="M20.45 20.45H16.9v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.95v5.66H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM3.55 20.45h3.57V9H3.55v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z" fill="currentColor" fill-rule="evenodd"/></svg>
+</a>
+                            
+                                
+                                <a href="https://www.facebook.com/chatbotcom" aria-label="Facebook icon" class="u-text-gray-100 hover:u-text-gray-300"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M24 12a12 12 0 1 0-13.9 12v-8.5h-3v-3.4h3V9.4c0-3 1.8-4.6 4.6-4.6l2.6.2v3h-1.5c-1.5 0-2 .9-2 1.8v2.3h3.4l-.5 3.4h-2.8V24A12 12 0 0 0 24 12.1Z" fill="currentColor"/></svg></a>
+                            
+                                
+                                <a href="https://www.youtube.com/livechat?sub_confirmation=1" aria-label="YouTube icon" class="u-text-gray-100 hover:u-text-gray-300"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M9.5 15.6V8.8l6.5 3.4-6.5 3.4Zm14.3-8s-.3-1.6-1-2.3c-1-1-2-1-2.4-1C17 4 12 4 12 4s-5 0-8.4.2c-.5.1-1.5.1-2.4 1-.7.8-1 2.5-1 2.5L0 11.5v1.9c0 2 .2 3.9.2 3.9s.3 1.6 1 2.4c1 1 2.1.9 2.6 1 2 .2 8.2.2 8.2.2s5 0 8.4-.2c.5 0 1.5 0 2.4-1 .7-.8 1-2.4 1-2.4l.2-4v-1.8l-.2-3.8Z" fill="currentColor"/></svg></a>
+                            
+                                
+                                <a href="https://www.producthunt.com/posts/chatbot-2" aria-label="Product Hunt icon" class="u-text-gray-100 hover:u-text-gray-300"><svg width="24" height="24" xmlns="http://www.w3.org/2000/svg"><path d="M13.6 8.4a1.8 1.8 0 1 1 0 3.6h-3.4V8.4h3.4zm0 6a4.2 4.2 0 1 0 0-8.4H7.8v12h2.4v-3.6h3.4zM12 0a12 12 0 1 1 0 24 12 12 0 0 1 0-24z" fill="currentColor" fill-rule="evenodd"/></svg>
+</a>
+                            
+                                
+                                <a href="https://github.com/ChatBotCom" aria-label="GitHub icon" class="u-text-gray-100 hover:u-text-gray-300"><svg width="25" height="24" xmlns="http://www.w3.org/2000/svg"><path d="M23.2 6.1A12.3 12.3 0 0 0 12.4 0 12.3 12.3 0 0 0 1.7 6.1 12 12 0 0 0 0 12.3c0 2.7.8 5 2.4 7.2C4 21.7 6 23.2 8.5 24l.6-.1c.2-.2.3-.3.3-.5a365.7 365.7 0 0 0 0-2.3H9l-1 .1a7 7 0 0 1-1-.1c-.4 0-.8-.2-1.1-.5a2 2 0 0 1-.8-1l-.1-.3a4 4 0 0 0-.5-.8 2 2 0 0 0-.7-.7h-.1a1.2 1.2 0 0 1-.4-.5v-.1L4 17h.3l.8.4c.3.2.6.5.8.9.2.4.5.7.9 1 .3.2.7.3 1 .3h1l.7-.3c0-.7.3-1.3.8-1.7-.7 0-1.2-.1-1.7-.3-.5 0-1-.3-1.5-.6a4.3 4.3 0 0 1-2.2-2.7 8 8 0 0 1-.3-2.4c0-1.3.4-2.4 1.3-3.3-.4-1-.4-2.1 0-3.3.4-.1.9 0 1.5.2a9.8 9.8 0 0 1 2 1 11.6 11.6 0 0 1 6.2 0l.7-.3 1.4-.7c.6-.2 1-.3 1.4-.2.4 1.2.5 2.3 0 3.3 1 .9 1.4 2 1.4 3.3A8 8 0 0 1 20 14a5 5 0 0 1-.8 1.7l-1.3 1c-.6.3-1 .5-1.6.6-.5.2-1 .3-1.6.3.5.5.8 1.3.8 2.3v3.4c0 .2 0 .3.2.5h.7a12.2 12.2 0 0 0 8.5-11.6 12 12 0 0 0-1.7-6.2z" fill="currentColor" fill-rule="evenodd"/></svg>
+</a>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="o-container-xl u-text-gray-400 b--u-pb-16">
+            <div class="b--u-py-3">
+    <p class="u-text-p9 u-mb-0 u-pb-0" style="color: inherit;">Copyright &copy;
+        2026
+        Text, Inc. All rights reserved</p>
+
+    <div class="b--u-pt-3">
+    <p class="u-text-p9 u-mb-0 u-pb-0" style="color: inherit;">
+        We use cookies and similar technologies to enhance your interactions with our website and Services, including when you reach out to us on chat. This comprises traffic analysis, delivering personalized content, and supporting our marketing efforts. By
+        accessing our website, interacting with our Services, you agree to let us and our partners employ cookies and similar technologies on your computer or devices. Click the
+        <a href="/legal/cookie-policy/" class="b--u-text-bold" style="color: inherit;">Cookie Policy</a>
+        to check how you can control the use of them through your device. To understand how we process your data, including through cookies, and different forms of interactions with us, please read our 
+        <a href="/legal/privacy-policy/" class="b--u-text-bold" style="color: inherit;">Privacy Policy</a>.
+    </p>
+
+    
+</div>
+
+    
+
+
+</div>
+
+        </div>
+    </footer>
+
+
+    
+
+
+        
+            
+        
+
+        
+
+        
+        
+
+        
+                
+                <script async="async" defer="defer" src="/dist/js/main.0abfd738053a4760221816126d52e5fd3a59ffa6e745fc524ad2d3b65ea40edb.js"></script>
+            
+            
+            <script>
+                
+                window.addEventListener('load', function () {
+                    window.__lc = window.__lc || {};
+                    window.__lc.license = 19196658;
+                    window.__lc.integration_name = "manual_channels";
+                    window.__lc.product_name = "livechat";
+                    (function (n, t, c) {
+                        function i(n) {
+                            return e._h ? e._h.apply(null, n) : e._q.push(n);
+                        }
+                        var e = {
+                            _q: [],
+                            _h: null,
+                            _v: "2.0",
+                            on: function () {
+                                i(["on", c.call(arguments)]);
+                            },
+                            once: function () {
+                                i(["once", c.call(arguments)]);
+                            },
+                            off: function () {
+                                i(["off", c.call(arguments)]);
+                            },
+                            get: function () {
+                                if (!e._h)
+                                    throw new Error(
+                                        "[LiveChatWidget] You can't use getters before load."
+                                    );
+                                return i(["get", c.call(arguments)]);
+                            },
+                            call: function () {
+                                i(["call", c.call(arguments)]);
+                            },
+                            init: function () {
+                                var n = t.createElement("script");
+                                (n.async = !0),
+                                    (n.type = "text/javascript"),
+                                    (n.src = "https://cdn.livechatinc.com/tracking.js"),
+                                    t.head.appendChild(n);
+                            },
+                        };
+                        !n.__lc.asyncInit && e.init(),
+                            (n.LiveChatWidget = n.LiveChatWidget || e);
+                    })(window, document, [].slice);
+
+                    const checkIfMobile = () => {
+                        const userAgent =
+                            navigator.userAgent || navigator.vendor || window.opera;
+
+                        
+                        const mobileRegex =
+                            /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i;
+
+                        
+                        const hasTouchSupport =
+                            "ontouchstart" in window ||
+                            navigator.maxTouchPoints > 0 ||
+                            navigator.msMaxTouchPoints > 0;
+
+                        
+                        const isIPad =
+                            navigator.platform === "MacIntel" && hasTouchSupport;
+
+                        return (
+                            (mobileRegex.test(userAgent) || isIPad) && hasTouchSupport
+                        );
+                    };
+
+                    window.LiveChatWidget.on("ready", () => {
+                        const customerData = LiveChatWidget.get("customer_data");
+
+                        let updatedSessionVariables = {
+                            visitor_id: customerData.id,
+                            og_cv_is_mobile: checkIfMobile(),
+                            og_cv_is_returning: customerData.isReturning
+                                ? "true"
+                                : "false",
+                        };
+
+                        updatedSessionVariables.og_cv_account_type =
+                            customerData.sessionVariables.og_cv_account_type ?? "-";
+
+                        window.LiveChatWidget.call(
+                            "update_session_variables",
+                            updatedSessionVariables
+                        );
+                    });
+
+                    window.LiveChatWidget.on("visibility_changed", ({ visibility }) => {
+                        if (visibility === "maximized") {
+                            
+                            window.dataLayer = window.dataLayer || [];
+                            window.dataLayer.push({
+                                event: "widget",
+                                section: "chat",
+                                content1: "Chat Widget",
+                            });
+                        }
+                    });
+                });
+            </script>
+            <noscript
+                ><a
+                    href="https://www.livechat.com/chat-with/19196658/"
+                    rel="nofollow"
+                    >Chat with us</a
+                >, powered by
+                <a
+                    href="https://www.livechat.com/?welcome"
+                    rel="noopener nofollow"
+                    target="_blank"
+                    >LiveChat</a
+                ></noscript
+            >
+            
+        
+        <script defer src="https://www.dwin1.com/75384.js" type="text/javascript" fetchpriority="low"></script>
+    </body>
+</html>

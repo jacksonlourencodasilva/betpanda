@@ -1,0 +1,73 @@
+/* ========================================
+   NOVA BRAND TOKENS FOR BETPANDA
+   Only Nova-owned (--nova-*) variables live here. All --color-*, --typography-*
+   and --config-* tokens are inherited from the parent app (nano-skins).
+   ======================================== */
+
+/* Wager races podium font (Dongle: position numbers) */
+@import url('https://fonts.googleapis.com/css2?family=Dongle:wght@400;700&display=swap');
+
+:root {
+
+    /* Challenges banner fill (no parent equivalent) */
+    --nova-color-challenges-fill: #00424C;
+
+    /* Layout */
+    --nova-max-width: 1154px;
+    --nova-container-padding: 16px;
+    --nova-container-padding-mobile: 24px;
+    --nova-container-padding-top: 24px;
+
+    /* Pill radius (parent has no corners-full variant) */
+    --nova-corners-full: 4px;
+
+    /* CTA overrides requested by Betpanda (green gradient hover + glow + dark text)
+     * on top of the parent button tokens */
+    --nova-cta-hover: linear-gradient(180deg, #1FE88A 0%, #1AC173 100%);
+    --nova-cta-hover-shadow: 0 0 7px #1FE88A;
+    --nova-cta-text: #000000;
+
+    /* ========================================
+     * NOVA LEADERBOARD PROMO GRADIENT
+     * ======================================== */
+    --nova-leaderboard-promo-gradient: radial-gradient(117.15% 141.42% at 0% -0.07%, rgba(28, 209, 124, 0.40) 0%, rgba(28, 209, 124, 0.00) 64.56%);
+    --nova-leaderboard-gradient-color: #1CD17C;
+
+    /* ========================================
+     * CUSTOM ICONS (BETPANDA BRANDING)
+     * ======================================== */
+
+    /* BetPanda Custom Icon Paths - Operators can customize these paths
+     * The CDN base URL is prepended dynamically by cdn-icon-service.ts
+     * based on the deployment stage (development, staging, production) */
+    --nova-icon-prize-path: /assets/themes/betpanda/icons/prizeicon.png;
+    --nova-icon-wager-race-path: /assets/themes/default/icons/race.png;
+    --nova-icon-missions-path: /assets/themes/default/icons/missions.png;
+    --nova-icon-missions-promo-path: /assets/themes/default/icons/missions-promo.png;
+    --nova-icon-raffle-ticket-path: /assets/themes/betpanda/icons/raffleticketicon.svg;
+    --nova-icon-user-ticket-path: /assets/themes/betpanda/icons/ticketicon.svg;
+
+    /* Races page banner (desktop): the Betpanda cup of the raffle page header, undimmed, in
+     * the same 123x110 box bleeding 47px over the left edge and centred on the banner's height. */
+    --nova-races-banner-image-path: /assets/themes/betpanda/icons/prizeicon.png;
+    --nova-races-banner-opacity: 1;
+    --nova-races-banner-saturate: 1;
+    --nova-races-banner-image-left: -47px;
+    --nova-races-banner-image-top: 50%;
+    --nova-races-banner-image-bottom: auto;
+    --nova-races-banner-image-position: center;
+    --nova-races-banner-image-fit: contain;
+    --nova-races-banner-image-width: 123px;
+    --nova-races-banner-image-height: 110px;
+    --nova-races-banner-image-transform: translateY(-50%);
+    --nova-races-banner-content-padding-left: 88px;
+    /* The compact race card reuses the banner art in place of the default medal, with the medal's
+     * own blend and dimming; the cup only needs to keep its proportions. */
+    --nova-promo-icon-fit: contain;
+
+    /* Spin the Wheel: operator logo in the wheel hub (nova-spin-wheel) */
+    --nova-spin-wheel-logo-path: /assets/themes/betpanda/icons/wheel_logo.svg;
+    --nova-spin-wheel-logo-size: 54%; /* of the hub; the export includes its glow padding */
+    --nova-spin-wheel-logo-shadow: none; /* the export already bakes in its own glow */
+
+}

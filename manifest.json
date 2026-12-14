@@ -1,0 +1,903 @@
+{
+  "generated": "2026-12-14T04:12:14.812Z",
+  "maps": [
+    {
+      "map": "assets/ArticleView-DNj6ulLK.js.map",
+      "sources": 2,
+      "written": 2
+    },
+    {
+      "map": "assets/BrandStyles-D5bIy3xx.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/CasinoGameView-CRnPK8sW.js.map",
+      "sources": 10,
+      "written": 10
+    },
+    {
+      "map": "assets/CasinoPage-BcyMxXDc.js.map",
+      "sources": 16,
+      "written": 16
+    },
+    {
+      "map": "assets/CasinoSearch-Dl5B-Fn3.js.map",
+      "sources": 4,
+      "written": 4
+    },
+    {
+      "map": "assets/ChooseScreenNameView-Flejg9pL.js.map",
+      "sources": 2,
+      "written": 2
+    },
+    {
+      "map": "assets/ColorPromotionText-DYp-UGIL.js.map",
+      "sources": 2,
+      "written": 2
+    },
+    {
+      "map": "assets/DynamicLandingPage-C7Zfk6r4.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/ExitCasinoGame-CUHd8d1r.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/ExitPayment-BAOf_BAU.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/ExitPoker-D91niz6y.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/ExitSports-DobTSZee.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/GlifeAppLogin-DI1q-MKG.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/GlifeExternalLinkView-C2LQH3U8.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/GlifeView-CXGYjQ5e.js.map",
+      "sources": 2,
+      "written": 2
+    },
+    {
+      "map": "assets/index-Co_Ub5Te.js.map",
+      "sources": 264,
+      "written": 264
+    },
+    {
+      "map": "assets/InfoPageView-CTCTQqbc.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/LandingPage-CGlb5BKa.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/LandingPageComponent-O1YKEnR-.js.map",
+      "sources": 6,
+      "written": 6
+    },
+    {
+      "map": "assets/load-CzN9YOby.js.map",
+      "sources": 1074,
+      "written": 1074
+    },
+    {
+      "map": "assets/Maintenance-DmfzGwWb.js.map",
+      "sources": 9,
+      "written": 9
+    },
+    {
+      "map": "assets/maintenance-on-load-DzkQUlU7.js.map",
+      "sources": 2,
+      "written": 2
+    },
+    {
+      "map": "assets/MayaMiniAppView-BoDffsFO.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/MfaPage-DpeaNYIO.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/NewsPage-BMcoEpCt.js.map",
+      "sources": 3,
+      "written": 3
+    },
+    {
+      "map": "assets/NotFoundPage-B-M7OErz.js.map",
+      "sources": 2,
+      "written": 2
+    },
+    {
+      "map": "assets/OnboardingAppView--HvHBaOx.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/PaymentIQPaymentComponent-O3UI8w5o.js.map",
+      "sources": 2,
+      "written": 2
+    },
+    {
+      "map": "assets/PlayPoker-RLUOhT6t.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/PokerDesktop-B5p5uPEg.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/PokerView-SfhNvkmI.js.map",
+      "sources": 5,
+      "written": 5
+    },
+    {
+      "map": "assets/ProductMaintenance-BvsQICDA.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/PromoPageView-BmrC_LhB.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/RacingView-DOOOJzoF.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/RegisterSuccess-Dc4g41wZ.js.map",
+      "sources": 1,
+      "written": 1
+    },
+    {
+      "map": "assets/ResetPasswordPage-B9hbediw.js.map",
+      "sources": 3,
+      "written": 3
+    },
+    {
+      "map": "assets/SsoHandler-8xbjo3Sr.js.map",
+      "sources": 6,
+      "written": 6
+    },
+    {
+      "map": "assets/useNews-DPLNExS2.js.map",
+      "sources": 7,
+      "written": 7
+    },
+    {
+      "map": "assets/WidgetMessageListener-xNB7nzXL.js.map",
+      "sources": 5,
+      "written": 5
+    },
+    {
+      "map": "assets/Withdraw-BsJiKvqa.js.map",
+      "sources": 11,
+      "written": 11
+    }
+  ],
+  "topDirs": {
+    "src": {
+      "files": 685,
+      "bytes": 2795967
+    },
+    "node_modules/react-bootstrap": {
+      "files": 43,
+      "bytes": 95472
+    },
+    "node_modules/react-infinite-scroller": {
+      "files": 1,
+      "bytes": 7013
+    },
+    "node_modules/axios": {
+      "files": 50,
+      "bytes": 104299
+    },
+    "node_modules/js-cookie": {
+      "files": 1,
+      "bytes": 3475
+    },
+    "node_modules/fast-copy": {
+      "files": 1,
+      "bytes": 11938
+    },
+    "node_modules/es-errors": {
+      "files": 7,
+      "bytes": 524
+    },
+    "__vite-browser-external": {
+      "files": 1,
+      "bytes": 17
+    },
+    "node_modules/object-inspect": {
+      "files": 1,
+      "bytes": 19059
+    },
+    "node_modules/side-channel-list": {
+      "files": 1,
+      "bytes": 3391
+    },
+    "node_modules/es-object-atoms": {
+      "files": 1,
+      "bytes": 67
+    },
+    "node_modules/math-intrinsics": {
+      "files": 8,
+      "bytes": 781
+    },
+    "node_modules/gopd": {
+      "files": 2,
+      "bytes": 303
+    },
+    "node_modules/es-define-property": {
+      "files": 1,
+      "bytes": 288
+    },
+    "node_modules/has-symbols": {
+      "files": 2,
+      "bytes": 2369
+    },
+    "node_modules/get-proto": {
+      "files": 3,
+      "bytes": 1127
+    },
+    "node_modules/function-bind": {
+      "files": 2,
+      "bytes": 2169
+    },
+    "node_modules/call-bind-apply-helpers": {
+      "files": 5,
+      "bytes": 1119
+    },
+    "node_modules/dunder-proto": {
+      "files": 1,
+      "bytes": 980
+    },
+    "node_modules/hasown": {
+      "files": 1,
+      "bytes": 206
+    },
+    "node_modules/get-intrinsic": {
+      "files": 1,
+      "bytes": 14439
+    },
+    "node_modules/call-bound": {
+      "files": 1,
+      "bytes": 687
+    },
+    "node_modules/side-channel-map": {
+      "files": 1,
+      "bytes": 1981
+    },
+    "node_modules/side-channel-weakmap": {
+      "files": 1,
+      "bytes": 2708
+    },
+    "node_modules/side-channel": {
+      "files": 1,
+      "bytes": 1189
+    },
+    "node_modules/qs": {
+      "files": 5,
+      "bytes": 32126
+    },
+    "node_modules/lodash.isstring": {
+      "files": 1,
+      "bytes": 2302
+    },
+    "node_modules/p-throttle": {
+      "files": 1,
+      "bytes": 1938
+    },
+    "node_modules/lodash.isplainobject": {
+      "files": 1,
+      "bytes": 3673
+    },
+    "node_modules/contentful-sdk-core": {
+      "files": 1,
+      "bytes": 36874
+    },
+    "node_modules/contentful": {
+      "files": 15,
+      "bytes": 49692
+    },
+    "node_modules/json-stringify-safe": {
+      "files": 1,
+      "bytes": 907
+    },
+    "node_modules/contentful-resolve-response": {
+      "files": 1,
+      "bytes": 7787
+    },
+    "node_modules/@babel": {
+      "files": 21,
+      "bytes": 6762
+    },
+    "node_modules/i18next": {
+      "files": 1,
+      "bytes": 103392
+    },
+    "node_modules/i18next-http-backend": {
+      "files": 4,
+      "bytes": 14331
+    },
+    "node_modules/cross-fetch": {
+      "files": 1,
+      "bytes": 15491
+    },
+    "node_modules/@flipt-io": {
+      "files": 1,
+      "bytes": 435973
+    },
+    "node_modules/aws-rum-web": {
+      "files": 39,
+      "bytes": 234793
+    },
+    "node_modules/uuid": {
+      "files": 4,
+      "bytes": 3124
+    },
+    "node_modules/ua-parser-js": {
+      "files": 2,
+      "bytes": 76207
+    },
+    "node_modules/shimmer": {
+      "files": 1,
+      "bytes": 2943
+    },
+    "node_modules/@smithy": {
+      "files": 38,
+      "bytes": 40440
+    },
+    "node_modules/@aws-crypto": {
+      "files": 10,
+      "bytes": 23721
+    },
+    "node_modules/@aws-sdk": {
+      "files": 5,
+      "bytes": 3310
+    },
+    "node_modules/web-vitals": {
+      "files": 1,
+      "bytes": 12507
+    },
+    "node_modules/reflect-metadata": {
+      "files": 1,
+      "bytes": 64201
+    },
+    "node_modules/react-device-detect": {
+      "files": 1,
+      "bytes": 34224
+    },
+    "node_modules/use-sync-external-store": {
+      "files": 4,
+      "bytes": 5148
+    },
+    "node_modules/react-redux": {
+      "files": 22,
+      "bytes": 49137
+    },
+    "node_modules/react-is": {
+      "files": 2,
+      "bytes": 2750
+    },
+    "node_modules/hoist-non-react-statics": {
+      "files": 1,
+      "bytes": 2743
+    },
+    "node_modules/prop-types": {
+      "files": 3,
+      "bytes": 2663
+    },
+    "node_modules/resolve-pathname": {
+      "files": 1,
+      "bytes": 1765
+    },
+    "node_modules/value-equal": {
+      "files": 1,
+      "bytes": 860
+    },
+    "node_modules/tiny-invariant": {
+      "files": 1,
+      "bytes": 452
+    },
+    "node_modules/history": {
+      "files": 1,
+      "bytes": 28728
+    },
+    "node_modules/isarray": {
+      "files": 1,
+      "bytes": 120
+    },
+    "node_modules/react-router": {
+      "files": 2,
+      "bytes": 42790
+    },
+    "node_modules/react-router-dom": {
+      "files": 1,
+      "bytes": 10791
+    },
+    "node_modules/reselect": {
+      "files": 1,
+      "bytes": 21982
+    },
+    "node_modules/clsx": {
+      "files": 1,
+      "bytes": 388
+    },
+    "node_modules/react-phone-input-2": {
+      "files": 1,
+      "bytes": 55887
+    },
+    "node_modules/react-notifications-component": {
+      "files": 1,
+      "bytes": 21165
+    },
+    "node_modules/dompurify": {
+      "files": 1,
+      "bytes": 62341
+    },
+    "node_modules/classnames": {
+      "files": 1,
+      "bytes": 1530
+    },
+    "node_modules/uncontrollable": {
+      "files": 2,
+      "bytes": 4308
+    },
+    "node_modules/dom-helpers": {
+      "files": 24,
+      "bytes": 10980
+    },
+    "node_modules/react-transition-group": {
+      "files": 5,
+      "bytes": 33047
+    },
+    "node_modules/@restart": {
+      "files": 14,
+      "bytes": 10281
+    },
+    "node_modules/react-overlays": {
+      "files": 16,
+      "bytes": 60343
+    },
+    "node_modules/@popperjs": {
+      "files": 52,
+      "bytes": 65324
+    },
+    "node_modules/warning": {
+      "files": 1,
+      "bytes": 1772
+    },
+    "node_modules/prop-types-extra": {
+      "files": 1,
+      "bytes": 916
+    },
+    "node_modules/react-markdown": {
+      "files": 6,
+      "bytes": 23946
+    },
+    "node_modules/is-buffer": {
+      "files": 1,
+      "bytes": 301
+    },
+    "node_modules/unist-util-stringify-position": {
+      "files": 1,
+      "bytes": 2123
+    },
+    "node_modules/vfile-message": {
+      "files": 1,
+      "bytes": 5697
+    },
+    "node_modules/vfile": {
+      "files": 5,
+      "bytes": 28472
+    },
+    "node_modules/bail": {
+      "files": 1,
+      "bytes": 207
+    },
+    "node_modules/extend": {
+      "files": 1,
+      "bytes": 3321
+    },
+    "node_modules/is-plain-obj": {
+      "files": 1,
+      "bytes": 344
+    },
+    "node_modules/trough": {
+      "files": 1,
+      "bytes": 4995
+    },
+    "node_modules/unified": {
+      "files": 1,
+      "bytes": 14084
+    },
+    "node_modules/mdast-util-to-string": {
+      "files": 1,
+      "bytes": 2607
+    },
+    "node_modules/micromark-util-chunked": {
+      "files": 1,
+      "bytes": 2306
+    },
+    "node_modules/micromark-util-combine-extensions": {
+      "files": 1,
+      "bytes": 3337
+    },
+    "node_modules/micromark-util-character": {
+      "files": 2,
+      "bytes": 8723
+    },
+    "node_modules/micromark-factory-space": {
+      "files": 1,
+      "bytes": 1592
+    },
+    "node_modules/micromark": {
+      "files": 9,
+      "bytes": 42009
+    },
+    "node_modules/micromark-util-classify-character": {
+      "files": 1,
+      "bytes": 830
+    },
+    "node_modules/micromark-util-resolve-all": {
+      "files": 1,
+      "bytes": 899
+    },
+    "node_modules/micromark-core-commonmark": {
+      "files": 22,
+      "bytes": 118886
+    },
+    "node_modules/decode-named-character-reference": {
+      "files": 1,
+      "bytes": 1036
+    },
+    "node_modules/micromark-util-subtokenize": {
+      "files": 1,
+      "bytes": 6261
+    },
+    "node_modules/micromark-factory-destination": {
+      "files": 1,
+      "bytes": 4545
+    },
+    "node_modules/micromark-factory-label": {
+      "files": 1,
+      "bytes": 3458
+    },
+    "node_modules/micromark-factory-title": {
+      "files": 1,
+      "bytes": 3203
+    },
+    "node_modules/micromark-factory-whitespace": {
+      "files": 1,
+      "bytes": 1275
+    },
+    "node_modules/micromark-util-normalize-identifier": {
+      "files": 1,
+      "bytes": 1298
+    },
+    "node_modules/micromark-util-html-tag-name": {
+      "files": 1,
+      "bytes": 1666
+    },
+    "node_modules/micromark-util-decode-numeric-character-reference": {
+      "files": 1,
+      "bytes": 1092
+    },
+    "node_modules/micromark-util-decode-string": {
+      "files": 1,
+      "bytes": 1155
+    },
+    "node_modules/mdast-util-from-markdown": {
+      "files": 1,
+      "bytes": 34963
+    },
+    "node_modules/remark-parse": {
+      "files": 1,
+      "bytes": 942
+    },
+    "node_modules/mdast-util-to-hast": {
+      "files": 29,
+      "bytes": 52229
+    },
+    "node_modules/micromark-util-sanitize-uri": {
+      "files": 1,
+      "bytes": 3164
+    },
+    "node_modules/unist-util-position": {
+      "files": 1,
+      "bytes": 1853
+    },
+    "node_modules/trim-lines": {
+      "files": 1,
+      "bytes": 1530
+    },
+    "node_modules/unist-util-is": {
+      "files": 1,
+      "bytes": 7924
+    },
+    "node_modules/unist-util-visit-parents": {
+      "files": 1,
+      "bytes": 7404
+    },
+    "node_modules/unist-util-visit": {
+      "files": 1,
+      "bytes": 5467
+    },
+    "node_modules/unist-util-generated": {
+      "files": 1,
+      "bytes": 859
+    },
+    "node_modules/mdast-util-definitions": {
+      "files": 1,
+      "bytes": 1515
+    },
+    "node_modules/remark-rehype": {
+      "files": 1,
+      "bytes": 2338
+    },
+    "node_modules/property-information": {
+      "files": 18,
+      "bytes": 33694
+    },
+    "node_modules/hast-util-whitespace": {
+      "files": 1,
+      "bytes": 891
+    },
+    "node_modules/space-separated-tokens": {
+      "files": 1,
+      "bytes": 551
+    },
+    "node_modules/comma-separated-tokens": {
+      "files": 1,
+      "bytes": 1592
+    },
+    "node_modules/inline-style-parser": {
+      "files": 1,
+      "bytes": 5093
+    },
+    "node_modules/style-to-object": {
+      "files": 1,
+      "bytes": 1030
+    },
+    "node_modules/redux": {
+      "files": 1,
+      "bytes": 27273
+    },
+    "node_modules/@redux-devtools": {
+      "files": 1,
+      "bytes": 1146
+    },
+    "node_modules/redux-thunk": {
+      "files": 1,
+      "bytes": 1304
+    },
+    "node_modules/@contentful": {
+      "files": 3,
+      "bytes": 36736
+    },
+    "node_modules/micromark-extension-gfm-autolink-literal": {
+      "files": 1,
+      "bytes": 20846
+    },
+    "node_modules/micromark-extension-gfm-footnote": {
+      "files": 1,
+      "bytes": 13076
+    },
+    "node_modules/micromark-extension-gfm-strikethrough": {
+      "files": 1,
+      "bytes": 5547
+    },
+    "node_modules/micromark-extension-gfm-table": {
+      "files": 3,
+      "bytes": 27985
+    },
+    "node_modules/micromark-extension-gfm-task-list-item": {
+      "files": 1,
+      "bytes": 3655
+    },
+    "node_modules/micromark-extension-gfm": {
+      "files": 1,
+      "bytes": 2004
+    },
+    "node_modules/ccount": {
+      "files": 1,
+      "bytes": 619
+    },
+    "node_modules/mdast-util-find-and-replace": {
+      "files": 2,
+      "bytes": 9079
+    },
+    "node_modules/mdast-util-gfm-autolink-literal": {
+      "files": 1,
+      "bytes": 6645
+    },
+    "node_modules/mdast-util-to-markdown": {
+      "files": 12,
+      "bytes": 19253
+    },
+    "node_modules/mdast-util-gfm-footnote": {
+      "files": 1,
+      "bytes": 5308
+    },
+    "node_modules/mdast-util-gfm-strikethrough": {
+      "files": 1,
+      "bytes": 2651
+    },
+    "node_modules/markdown-table": {
+      "files": 1,
+      "bytes": 10178
+    },
+    "node_modules/mdast-util-gfm-table": {
+      "files": 1,
+      "bytes": 8543
+    },
+    "node_modules/mdast-util-gfm-task-list-item": {
+      "files": 1,
+      "bytes": 3932
+    },
+    "node_modules/mdast-util-gfm": {
+      "files": 1,
+      "bytes": 1920
+    },
+    "node_modules/remark-gfm": {
+      "files": 1,
+      "bytes": 929
+    },
+    "node_modules/react-fast-marquee": {
+      "files": 1,
+      "bytes": 7122
+    },
+    "node_modules/big.js": {
+      "files": 1,
+      "bytes": 24311
+    },
+    "node_modules/mobile-detect": {
+      "files": 1,
+      "bytes": 70168
+    },
+    "node_modules/swiper": {
+      "files": 12,
+      "bytes": 220393
+    },
+    "node_modules/react-hook-form": {
+      "files": 1,
+      "bytes": 103654
+    },
+    "node_modules/moment": {
+      "files": 1,
+      "bytes": 156326
+    },
+    "node_modules/react-ga4": {
+      "files": 4,
+      "bytes": 25509
+    },
+    "node_modules/react-side-effect": {
+      "files": 1,
+      "bytes": 3603
+    },
+    "node_modules/react-fast-compare": {
+      "files": 1,
+      "bytes": 4823
+    },
+    "node_modules/object-assign": {
+      "files": 1,
+      "bytes": 2108
+    },
+    "node_modules/react-helmet": {
+      "files": 1,
+      "bytes": 35321
+    },
+    "node_modules/react-flag-kit": {
+      "files": 1,
+      "bytes": 1818
+    },
+    "node_modules/qrcode": {
+      "files": 27,
+      "bytes": 72625
+    },
+    "node_modules/dijkstrajs": {
+      "files": 1,
+      "bytes": 5206
+    },
+    "node_modules/base64-js": {
+      "files": 1,
+      "bytes": 3932
+    },
+    "node_modules/ieee754": {
+      "files": 1,
+      "bytes": 2154
+    },
+    "node_modules/buffer": {
+      "files": 1,
+      "bytes": 58353
+    },
+    "node_modules/jssha": {
+      "files": 1,
+      "bytes": 23448
+    },
+    "node_modules/js-sha512": {
+      "files": 1,
+      "bytes": 35293
+    },
+    "node_modules/multicoin-address-validator": {
+      "files": 33,
+      "bytes": 151087
+    },
+    "node_modules/browserify-bignum": {
+      "files": 1,
+      "bytes": 56118
+    },
+    "node_modules/base-x": {
+      "files": 1,
+      "bytes": 4301
+    },
+    "node_modules/cbor-js": {
+      "files": 1,
+      "bytes": 12482
+    },
+    "node_modules/crc": {
+      "files": 39,
+      "bytes": 38462
+    },
+    "node_modules/lodash.isequal": {
+      "files": 1,
+      "bytes": 49598
+    },
+    "node_modules/tslib": {
+      "files": 1,
+      "bytes": 17648
+    },
+    "node_modules/@fingerprintjs": {
+      "files": 2,
+      "bytes": 137932
+    },
+    "node_modules/react": {
+      "files": 4,
+      "bytes": 8193
+    },
+    "node_modules/scheduler": {
+      "files": 2,
+      "bytes": 4433
+    },
+    "node_modules/react-dom": {
+      "files": 3,
+      "bytes": 133667
+    },
+    "node_modules/react-paginate": {
+      "files": 1,
+      "bytes": 15152
+    },
+    "node_modules/paymentiq-cashier-bootstrapper": {
+      "files": 1,
+      "bytes": 48374
+    }
+  }
+}

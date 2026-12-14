@@ -1,0 +1,16 @@
+fl=728f169
+h=betpanda1.io
+ip=2804:5d30:4001:9800:bc80:be8e:468d:3ee2
+ts=1797221469.000
+visit_scheme=https
+uag=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Freebuff/0.0.211 Chrome/156.0.8078.109 Electron/45.5.0 Safari/537.36
+colo=GRU
+sliver=050-tier1
+http=http/2
+loc=BR
+tls=TLSv1.3
+sni=plaintext
+warp=off
+gateway=off
+rbi=off
+kex=X25519MLKEM768

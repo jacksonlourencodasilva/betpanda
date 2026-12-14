@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        
+
+
+        <title>Powered by ChatBot: the software behind that chat</title>
+        <meta name="description" content="The Powered by ChatBot badge means the site you just chatted with runs on Text. See what its AI agent was doing, or start your own free trial.">
+
+        
+        <link rel="canonical" href="https://www.chatbot.com/powered-by-chatbot/">
+
+        
+        <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph":[{"@id":"https://www.text.com/#organization","@type":"Corporation","address":{"@type":"PostalAddress","addressCountry":"US","addressLocality":"Boston","addressRegion":"Massachusetts","postalCode":"02110","streetAddress":"101 Arch Street, 8th Floor"},"alternateName":["Text","Text HQ","LiveChat, Inc."],"areaServed":"Worldwide","brand":{"@id":"https://www.chatbot.com/#brand"},"contactPoint":[{"@type":"ContactPoint","areaServed":"Worldwide","availableLanguage":["en"],"contactType":"customer support","email":"support@text.com"},{"@type":"ContactPoint","areaServed":"Worldwide","availableLanguage":["en"],"contactType":"sales","email":"sales@text.com"}],"description":"Text, Inc. develops AI-powered customer service software, including LiveChat, ChatBot, HelpDesk, KnowledgeBase, OpenWidget, and Text. Used by tens of thousands of businesses worldwide to automate support and turn service into revenue.","foundingDate":"2023","image":{"@id":"https://www.text.com/#logo"},"legalName":"Text, Inc.","logo":{"@id":"https://www.text.com/#logo","@type":"ImageObject","caption":"Text","contentUrl":"https://www.text.com/og_logo.png","height":150,"url":"https://www.text.com/og_logo.png","width":150},"name":"Text, Inc.","parentOrganization":{"@id":"https://investor.text.com/#parent","@type":"Corporation","address":{"@type":"PostalAddress","addressCountry":"PL","addressLocality":"Wrocław","addressRegion":"dolnośląskie","postalCode":"53-033","streetAddress":"Zwycięska 47"},"name":"Text S.A.","tickerSymbol":"WSE:TXT","url":"https://investor.text.com/"},"sameAs":["https://www.facebook.com/TextHQ/","https://www.instagram.com/text_hq/","https://www.linkedin.com/company/text/","https://x.com/text_hq","https://www.youtube.com/@Text_HQ","https://www.wikidata.org/wiki/Q6658155","https://en.wikipedia.org/wiki/Text_(company)"],"url":"https://www.text.com/"},{"@id":"https://www.chatbot.com/#website","@type":"WebSite","alternateName":["ChatBot.com","ChatBot®","ChatBot by Text"],"copyrightHolder":{"@id":"https://www.text.com/#organization"},"description":"ChatBot by Text is AI chatbot software that helps, converts, and sells. AI agents trained on your business data resolve customer queries 24/7 across website, Messenger, and SMS.","inLanguage":"en","name":"ChatBot","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":{"@type":"EntryPoint","urlTemplate":"https://www.chatbot.com/help/search/?query={search_term_string}"}},"publisher":{"@id":"https://www.text.com/#organization"},"url":"https://www.chatbot.com/"},{"@id":"https://www.chatbot.com/powered-by-chatbot/#webpage","@type":"WebPage","description":"The Powered by ChatBot badge means the site you just chatted with runs on Text. See what its AI agent was doing, or start your own free trial.","inLanguage":"en","isPartOf":{"@id":"https://www.chatbot.com/#website"},"name":"Powered by ChatBot: the software behind that chat","url":"https://www.chatbot.com/powered-by-chatbot/"},{"@id":"https://www.chatbot.com/powered-by-chatbot/#faq","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"The company you were chatting with runs its website chat on Text. The Powered by ChatBot badge sits in the chat window automatically, so it just tells you which software their team used to answer you."},"name":"Why did the chat I just used say Powered by ChatBot?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"That company. Text is the software their team and their AI agent work in, so we cannot see your conversation, your order, or your account. To reach them, go back to their website and open the chat again, or use the contact options on their site."},"name":"Was I talking to Text or to that company?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"That depends on how the company set it up. An AI agent handles questions it can answer from the content the company gave it, and passes the conversation to a teammate when it cannot answer or when you ask for a person. The whole conversation moves across with it, so you do not have to start over."},"name":"Was I talking to a real person or to an AI agent?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Open the chat window on that company\u0026rsquo;s website again and your conversation is still there. If the question needs longer follow-up, the chat becomes a ticket that carries the conversation with it, and their team replies by email."},"name":"How do I follow up on what I asked?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. Every Text account starts with a free trial and no card up front. You add the widget with Google Tag Manager, Shopify, Webflow, WordPress, or a code snippet, point the AI agent at your own content, and go live. Most teams are running in under an hour."},"name":"Can I get this for my own website?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Whatever you give it. Add your website and choose the whole site, a section, or single pages, upload files such as PDF, DOCX, TXT, CSV, and MD, or write articles directly in Text. It replies from those sources and nothing else, and you can set its tone, its answer length, and what it must never say."},"name":"What does the AI agent answer from?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Website chat, email, WhatsApp, Messenger, and SMS through Twilio all arrive in one inbox, handled by the same team and the same AI agent. Email arrives as tickets, so longer cases keep their history in one thread."},"name":"Which channels land in the same inbox?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. Text ties orders back to the conversation that produced them, during the chat and for thirty days after, and splits out what the AI agent handled from what your team did. Revenue closed, leads captured, and customers served sit at the top of the app as they land."},"name":"Can I see whether the conversations make money?"}]}]}
+</script>
+
+        
+
+        <link rel="icon" href="/favicon.ico">
+
+        <link rel="preconnect" href="https://www.googletagmanager.com">
+        <link rel="preconnect" href="https://cdn.livechatinc.com">
+        <link rel="preconnect" href="https://js-eu1.hs-scripts.com">
+        <link rel="dns-prefetch" href="https://www.clarity.ms">
+
+        <meta property="og:locale" content="en_US" />
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content="Powered by ChatBot: the software behind that chat" />
+        <meta property="og:description" content="The Powered by ChatBot badge means the site you just chatted with runs on Text. See what its AI agent was doing, or start your own free trial." />
+        <meta property="og:url" content="https://www.chatbot.com/powered-by-chatbot/" />
+        <meta property="og:site_name" content="ChatBot.com" />
+
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:description" content="The Powered by ChatBot badge means the site you just chatted with runs on Text. See what its AI agent was doing, or start your own free trial." />
+        <meta name="twitter:title" content="Powered by ChatBot: the software behind that chat" />
+        <meta name="twitter:site" content="@Chatbotcom" />
+
+        
+            
+
+            
+
+            
+            
+        
+
+        
+            
+                <script type="text/javascript" src="https://cdn.livechatinc.com/partners/tracking/track.js" async="async"></script>
+            
+        
+
+        <script>
+                scrollOffsetFunction = function () {
+                    var navElements = document.getElementsByClassName("c-navbar");
+                    if (typeof navElements[0] !== "undefined") {
+                        var navRect = navElements[0].getBoundingClientRect();
+                        var navStyle = getComputedStyle(navElements[0]);
+                        if (navStyle.position === "sticky" || navStyle.position === "fixed") {
+                            return navRect.bottom - navRect.top + 30;
+                        }
+                    }
+                    return 0;
+                }
+            </script>
+
+        
+            
+            <script type="text/javascript" id="hs-script-loader" async defer src="//js-eu1.hs-scripts.com/26269451.js?businessUnitId=17147142"></script>
+            
+        
+
+        
+            
+            <script type="text/javascript">
+                
+                
+                (function(c,l,a,r,i){
+                    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+                    var load=function(){
+                        var t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+                        var y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+                    };
+                    if("requestIdleCallback"in c){c.requestIdleCallback(load,{timeout:3000});}
+                    
+                    else if(l.readyState==="complete"){load();}
+                    else{c.addEventListener("load",load);}
+                })(window, document, "clarity", "script", "tfnh5hzu4y");
+            </script>
+            
+        
+
+        <script>
+                (function (w, d, s, l, i) {
+                    w[l] = w[l] || [];
+                    w[l].push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+                    var f = d.getElementsByTagName(s)[0],
+                        j = d.createElement(s),
+                        dl = l != 'dataLayer'
+                            ? '&l=' + l
+                            : '';
+                    j.async = true;
+                    j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+                    f.parentNode.insertBefore(j, f);
+                })(window, document, 'script', 'dataLayer', 'GTM-NQCSXSR');
+            </script>
+
+        
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,700&display=swap&subset=latin-ext" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,700&display=swap&subset=latin-ext"></noscript>
+
+
+        
+            
+                <link rel="preload" as="style" href="/dist/css/main.3bcfb1ff069975372b40d606092ab178c4dcee548b64c441303ed6a7d1777e6d.css">
+                <link rel="stylesheet" href="/dist/css/main.3bcfb1ff069975372b40d606092ab178c4dcee548b64c441303ed6a7d1777e6d.css">
+            
+            
+        
+
+        
+    </head>
+
+    <body class="">
+
+        
+            <noscript>
+                <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NQCSXSR" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+            </noscript>
+
+        
+            
+        
+
+        
+    
+    
+        
+    
+    <section class="u-maxw-14 u-mx-auto">
+    <div class="u-flex u-Pt-md u-mx-md">
+        <a href="/" class="logotype"><img src="/chatbot-logo.svg" width="141" height="58" alt="ChatBot.com logo"></a>
+    </div>
+</section>
+
+
+    <main>
+    <div class="o-wrapper">
+        
+<div data-controller="disclose">
+<section class="o-container-xl b--u-pt-8 b--u-pb-6 b--md:u-pb-8 b--lg:u-pb-10 u-text-center">
+  <div class="u-maxw-10 u-mx-auto">
+    <h1 class="b--u-text-4xl b--u-text-medium u-my-0 b--u-mb-3 u-text-balance" data-controller="powered-by"><span data-powered-by-target="domain">The site you just chatted with</span> runs on Text</h1>
+    <p class="b--u-text-lg b--u-text-black-700 u-maxw-8 u-mx-auto b--u-mb-4">You clicked the Powered by ChatBot badge in that chat window. Text is the AI customer service and sales platform behind that conversation.</p>
+    <div class="t-pbc__fork u-flex u-flex-wrap u-justify-center u-gap-sm">
+      <button type="button" class="c-btn v--secondary" data-controller="events" data-events-event="button" data-events-content1="The site you just chatted with runs on Text" data-events-content2="I need help from that company" data-action="click->events#send click->disclose#toggle" aria-expanded="false" aria-controls="for-help-seekers">I need help from that company</button>
+      <a href="#for-businesses" class="c-btn v--primary-black" data-controller="events" data-events-event="anchor" data-events-content1="The site you just chatted with runs on Text" data-events-content2="I want an AI agent on my site" data-action="click->events#send">I want an AI agent on my site</a>
+    </div>
+  </div>
+  <div class="b--u-mt-6 b--md:u-mt-8">
+    <picture>
+            <source type="image/webp" srcset='/powered-by-chatbot/hero-desktop_hu_aba34902627ef9bc.webp 360w, /powered-by-chatbot/hero-desktop_hu_589f07f079cf20e4.webp 830w, /powered-by-chatbot/hero-desktop_hu_4f09832bdb3f0de0.webp 1300w, /powered-by-chatbot/hero-desktop_hu_d697ca436c01dfe6.webp 1770w, /powered-by-chatbot/hero-desktop_hu_f39d221bac9122c.webp 2240w' sizes='(min-width: 1200px) 1120px, 96vw'>
+            <img
+                src='/powered-by-chatbot/hero-desktop.c3ef0c872dfe4062c4be7d14585985de6a84144bb56997f5ad8635dde9067ae3.jpg'
+                srcset='/powered-by-chatbot/hero-desktop_hu_94b0207e13770f45.jpg 360w, /powered-by-chatbot/hero-desktop_hu_8d9004b96f1f687b.jpg 830w, /powered-by-chatbot/hero-desktop_hu_aa59bb1902552276.jpg 1300w, /powered-by-chatbot/hero-desktop_hu_e073f9ee6c179f00.jpg 1770w, /powered-by-chatbot/hero-desktop_hu_5cd5854cea2dc2c5.jpg 2240w'
+                sizes='(min-width: 1200px) 1120px, 96vw'
+                alt='An AI agent inside a website chat widget recommending products to a shopper and reading buying signals to guide the sale'
+                class='u-hidden md:u-block t-rounded-xl u-w-full'
+                width='2240'
+                height='1120'
+                loading='eager'
+                fetchpriority='high'
+                
+                
+                >
+        </picture>
+    <picture>
+            <source type="image/webp" srcset='/powered-by-chatbot/hero-mobile_hu_2bafca6c74913969.webp 360w, /powered-by-chatbot/hero-mobile_hu_d25e81b186a0f924.webp 550w, /powered-by-chatbot/hero-mobile_hu_51c3756bc648e92.webp 740w, /powered-by-chatbot/hero-mobile_hu_4bf106472ea8b512.webp 930w, /powered-by-chatbot/hero-mobile_hu_fa0e3687ca53b426.webp 1120w' sizes='100vw'>
+            <img
+                src='/powered-by-chatbot/hero-mobile.bb44229d8a9b3125c64004bb0a9077c6e60b5b30a809d6f303d4f2248839eb70.jpg'
+                srcset='/powered-by-chatbot/hero-mobile_hu_dbe310d1967e459f.jpg 360w, /powered-by-chatbot/hero-mobile_hu_7527f76604623492.jpg 550w, /powered-by-chatbot/hero-mobile_hu_3222163b5e3a948b.jpg 740w, /powered-by-chatbot/hero-mobile_hu_e230763caf0cd82e.jpg 930w, /powered-by-chatbot/hero-mobile_hu_87ba901b7e55ac53.jpg 1120w'
+                sizes='100vw'
+                alt='An AI agent inside a website chat widget recommending products to a shopper on a phone screen'
+                class='u-block md:u-hidden t-rounded-xl u-w-full'
+                width='1120'
+                height='1120'
+                loading='eager'
+                fetchpriority='high'
+                
+                
+                >
+        </picture>
+  </div>
+</section>
+
+<section id="for-help-seekers" class="o-container-xl b--u-pb-16" data-disclose-target="panel" hidden>
+  <div class="t-pbc__offramp b--u-bg-black-50">
+    <h2 class="b--u-text-2xl b--u-text-medium u-my-0 b--u-mb-3" data-disclose-target="heading" tabindex="-1">Looking for help from that company?</h2>
+    <p class="b--u-text-base b--u-text-black-700 u-maxw-9 b--u-mb-6">Text is the software their team uses to answer you. We are not their support team, and we cannot see your chat, your order, or your account. Here is the fastest way to reach them.</p>
+    <div class="b--o-grid b--o-grid--1 b--md:o-grid--3 b--o-grid--gap-4">
+      <div>
+        <span class="t-pbc__step-number">1</span>
+        <h3 class="b--u-text-lg b--u-text-medium u-my-0 b--u-mb-2">Reopen the chat on their site</h3>
+        <p class="b--u-text-base b--u-text-black-700 u-mb-0">Go back to the website you were on and open the chat window again. Your conversation is still there, so you will not have to explain it twice.</p>
+      </div>
+      <div>
+        <span class="t-pbc__step-number">2</span>
+        <h3 class="b--u-text-lg b--u-text-medium u-my-0 b--u-mb-2">Or use their other contact options</h3>
+        <p class="b--u-text-base b--u-text-black-700 u-mb-0">Look for an email address, a contact form, or a phone number on the company's own website.</p>
+      </div>
+      <div>
+        <span class="t-pbc__step-number">3</span>
+        <h3 class="b--u-text-lg b--u-text-medium u-my-0 b--u-mb-2">Your case stays with them</h3>
+        <p class="b--u-text-base b--u-text-black-700 u-mb-0">Only the company you contacted can look up your order, your refund, or your account. Text has no access to any of it.</p>
+      </div>
+    </div>
+    <p class="b--u-text-base b--u-text-black-500 b--u-mt-6 u-mb-0">Curious what their team saw on the other side of that chat? Keep scrolling.</p>
+  </div>
+</section>
+</div>
+
+<section id="for-businesses" class="o-container-xl b--u-pb-6 u-text-center">
+  <h2 class="b--u-text-3xl b--u-text-medium u-maxw-8 u-mx-auto u-my-0 b--u-mb-3 u-text-balance">You just saw AI sales in action</h2>
+  <p class="b--u-text-lg b--u-text-black-700 u-maxw-9 u-mx-auto b--u-mb-4">Text spots visitors who are ready to act and starts conversations at the right moment. The AI agent removes blockers, recommends the right product or plan, and turns interest into a sale or a qualified lead.</p>
+  <a href="https://accounts.livechat.com/signup?source_id=pbc-what-happened&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.chatbot.com%2Fpowered-by-chatbot%2F&amp;client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token" class="c-btn v--primary-black" data-controller="events" data-events-event="button register_redirect" data-events-content1="Powered by ChatBot: the software behind that chat" data-events-content2="Put chat on your website" data-events-source-id="pbc-what-happened" data-action="click->events#send">Put chat on your website</a>
+
+  <p class="u-maxw-8 u-mx-auto u-pb-0 u-mb-0 u-text-p6 u-Mt-2xs u-text-center">
+      <span class="u-inline-block u-mr-md">
+          <span class="u-mr-xs">
+              <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10">
+                  <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor"></path>
+              </svg>
+          </span>
+          <span>Free 14-day trial</span>
+      </span>
+  
+      <span class="u-inline-block u-mr-md">
+          <span class="u-mr-xs">
+              <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10">
+                  <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor"></path>
+              </svg>
+          </span>
+          <span>No credit card required</span>
+      </span>
+  
+      
+      <span class="u-inline-block">
+          <span class="u-mr-xs">
+              <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10">
+                  <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor"></path>
+              </svg>
+          </span>
+          <span>AI agent included</span>
+      </span>
+      
+  </p>
+
+
+  <div class="u-overflow-hidden t-rounded-xl b--u-mt-8 b--md:u-mt-12">
+    <picture>
+            <source type="image/webp" srcset='/powered-by-chatbot/ai-agent-desktop_hu_6b929d62995d5930.webp 360w, /powered-by-chatbot/ai-agent-desktop_hu_5344ab9b9f45894b.webp 830w, /powered-by-chatbot/ai-agent-desktop_hu_d9f746211f58e021.webp 1300w, /powered-by-chatbot/ai-agent-desktop_hu_ad7c30816034d038.webp 1770w, /powered-by-chatbot/ai-agent-desktop_hu_26c597123c9ff78a.webp 2240w' sizes='(min-width: 1200px) 1120px, 92vw'>
+            <img
+                src='/powered-by-chatbot/ai-agent-desktop.e6809cbf35689f5e41fd2afaf895a2507c23c1ff873617c1e0393a8f5984e651.png'
+                srcset='/powered-by-chatbot/ai-agent-desktop_hu_3f59bd10754e0370.png 360w, /powered-by-chatbot/ai-agent-desktop_hu_e5a940f9c4c93ff1.png 830w, /powered-by-chatbot/ai-agent-desktop_hu_fcdf698316dc9640.png 1300w, /powered-by-chatbot/ai-agent-desktop_hu_dc190a84755af7b7.png 1770w, /powered-by-chatbot/ai-agent-desktop_hu_43b1631a2fc8013f.png 2240w'
+                sizes='(min-width: 1200px) 1120px, 92vw'
+                alt='An AI agent recommending products with add-to-cart inside a store&#39;s chat window'
+                class='u-w-full u-hidden md:u-block'
+                width='1120'
+                height='400'
+                loading='lazy'
+                
+                
+                
+                >
+        </picture>
+    <picture>
+            <source type="image/webp" srcset='/powered-by-chatbot/ai-agent-mobile_hu_6848fa641cb12215.webp 360w, /powered-by-chatbot/ai-agent-mobile_hu_b3c740ab7357a8cf.webp 470w, /powered-by-chatbot/ai-agent-mobile_hu_a83230e6adfcdbc9.webp 580w, /powered-by-chatbot/ai-agent-mobile_hu_f36fbb046c57945f.webp 690w, /powered-by-chatbot/ai-agent-mobile_hu_c2fe950c1874633f.webp 800w' sizes='100vw'>
+            <img
+                src='/powered-by-chatbot/ai-agent-mobile.686727f2402812059496644014feda03cdb667f7f743985726667acdc2b7d851.png'
+                srcset='/powered-by-chatbot/ai-agent-mobile_hu_68e015f25b7161f3.png 360w, /powered-by-chatbot/ai-agent-mobile_hu_cfd934e8e1635afc.png 470w, /powered-by-chatbot/ai-agent-mobile_hu_ef1f19492fdab1d0.png 580w, /powered-by-chatbot/ai-agent-mobile_hu_646cd7464d922eff.png 690w, /powered-by-chatbot/ai-agent-mobile_hu_bfb011ef95aab755.png 800w'
+                sizes='100vw'
+                alt='An AI agent recommending products with add-to-cart inside a store&#39;s chat window on a phone'
+                class='u-w-full u-block md:u-hidden'
+                width='400'
+                height='400'
+                loading='lazy'
+                
+                
+                
+                >
+        </picture>
+  </div>
+</section>
+
+<section class="o-container-xl b--u-pb-6">
+  <div class="u-text-center">
+      <p class="pricing-new__brands-title u-m-0 u-mb-xl u-text-p6 u-text-gray-100">
+          Text products are trusted by <strong>35,000+ leading brands</strong>
+      </p><div
+          class="pricing-new__brands-grid u-grid u-items-center"
+          style="--brands-columns-desktop: 6; --brands-columns-mobile: 3;"><img src="/logotypes/logotype-toyota.svg" alt="Toyota" loading="lazy"><img src="/logotypes/logotype-sp-global.svg" alt="S&amp;P Global" loading="lazy"><img src="/logotypes/logotype-unilever.svg" alt="Unilever" loading="lazy"><img src="/logotypes/logotype-huawei.svg" alt="Huawei" loading="lazy"><img src="/logotypes/logotype-motorola-solutions.svg" alt="Motorola Solutions" loading="lazy"><img src="/logotypes/logotype-adobe.svg" alt="Adobe" loading="lazy"><img src="/logotypes/logotype-paypal.svg" alt="PayPal" loading="lazy"><img src="/logotypes/logotype-kpmg.svg" alt="KPMG" loading="lazy"><img src="/logotypes/logotype-hyundai.svg" alt="Hyundai" loading="lazy"><img src="/logotypes/logotype-lg.svg" alt="LG" loading="lazy"><img src="/logotypes/logotype-mcdonalds.svg" alt="McDonald&#39;s" loading="lazy"><img src="/logotypes/logotype-mercedes-benz.svg" alt="Mercedes-Benz" loading="lazy"></div></div>
+</section>
+
+<section class="o-container-xl b--u-pt-8 b--u-pb-16">
+  <div class="u-text-center b--u-mb-6 b--md:u-mb-10">
+    <h2 class="b--u-text-3xl b--u-text-medium u-maxw-8 u-mx-auto u-my-0 u-text-balance">What was running behind that chat window</h2>
+  </div>
+
+  <div class="t-pbc__feature-row b--u-mb-8 b--md:u-mb-10">
+    <div class="t-pbc__feature-media">
+      <picture>
+              <source type="image/webp" srcset='/powered-by-chatbot/selling-powered-by_hu_47351353ae977450.webp 360w, /powered-by-chatbot/selling-powered-by_hu_780bf089601c8f7e.webp 480w, /powered-by-chatbot/selling-powered-by_hu_da87395ca3bb5fdf.webp 600w, /powered-by-chatbot/selling-powered-by_hu_e92b0649995041a0.webp 720w, /powered-by-chatbot/selling-powered-by_hu_920fb9778a0629b3.webp 840w' sizes='(min-width: 1024px) 36rem, 92vw'>
+              <img
+                  src='/powered-by-chatbot/selling-powered-by.6c6aa5bbf87e75a2317c7e4e65992623431ed848834e7de8d939deddfb161b9b.png'
+                  srcset='/powered-by-chatbot/selling-powered-by_hu_f7886e3a55402776.png 360w, /powered-by-chatbot/selling-powered-by_hu_1383a7be30a5553b.png 480w, /powered-by-chatbot/selling-powered-by_hu_f48ceb68ea1df5d7.png 600w, /powered-by-chatbot/selling-powered-by_hu_de1f777e8568447a.png 720w, /powered-by-chatbot/selling-powered-by_hu_ea96e943899a79b.png 840w'
+                  sizes='(min-width: 1024px) 36rem, 92vw'
+                  alt='Product cards with prices and an add to cart button inside a chat conversation'
+                  class='u-w-full t-rounded-xl'
+                  width='840'
+                  height='840'
+                  loading='lazy'
+                  
+                  
+                  
+                  >
+          </picture>
+    </div>
+    <div class="t-pbc__feature-copy">
+      <h3 class="b--u-text-2xl b--u-text-medium u-my-0 b--u-mb-2">It sells without sending anyone to another tab</h3>
+      <p class="b--u-text-base b--u-text-black-700 u-mb-0">Ask what fits and the agent answers with real products, real prices, and an add-to-cart button. Pick the size, pick the color, buy it in the chat window.</p>
+    </div>
+  </div>
+
+  <div class="t-pbc__feature-row v--media-right b--u-mb-8 b--md:u-mb-10">
+    <div class="t-pbc__feature-media">
+      <picture>
+              <source type="image/webp" srcset='/powered-by-chatbot/know-every-visitor_hu_5d8ce94db9f46b52.webp 360w, /powered-by-chatbot/know-every-visitor_hu_2cd28aeff388587a.webp 590w, /powered-by-chatbot/know-every-visitor_hu_c7348c2304e5fb28.webp 820w, /powered-by-chatbot/know-every-visitor_hu_fb6aa325f49618.webp 1050w, /powered-by-chatbot/know-every-visitor_hu_a755ff4a0ab3e317.webp 1280w' sizes='(min-width: 1024px) 36rem, 92vw'>
+              <img
+                  src='/powered-by-chatbot/know-every-visitor.fe6379dc22394582c713209847298ca9752ba92e03716d271bf7455b01ed30d1.png'
+                  srcset='/powered-by-chatbot/know-every-visitor_hu_894e768a259f777c.png 360w, /powered-by-chatbot/know-every-visitor_hu_884a8753ec773cf6.png 590w, /powered-by-chatbot/know-every-visitor_hu_21c9a4a230e6cc4e.png 820w, /powered-by-chatbot/know-every-visitor_hu_2c52ff9fb30dc94f.png 1050w, /powered-by-chatbot/know-every-visitor_hu_a83dbd7ffd5be74c.png 1280w'
+                  sizes='(min-width: 1024px) 36rem, 92vw'
+                  alt='A customer profile in Text showing contact details, lifetime spend, order count, and recent conversations'
+                  class='u-w-full t-rounded-xl'
+                  width='1280'
+                  height='928'
+                  loading='lazy'
+                  
+                  
+                  
+                  >
+          </picture>
+    </div>
+    <div class="t-pbc__feature-copy">
+      <h3 class="b--u-text-2xl b--u-text-medium u-my-0 b--u-mb-2">It reads the page you are on</h3>
+      <p class="b--u-text-base b--u-text-black-700 u-mb-0">Open the chat on a pricing page and the AI agent offers pricing questions. Open it on a product page and the questions change. It draws them from the content that company gave it, which is why the chat you used already knew what you were looking at.</p>
+    </div>
+  </div>
+
+  <div class="t-pbc__feature-row b--u-mb-8 b--md:u-mb-10">
+    <div class="t-pbc__feature-media">
+      <picture>
+              <source type="image/webp" srcset='/powered-by-chatbot/knowledge-sources_hu_db550dedb966179d.webp 360w, /powered-by-chatbot/knowledge-sources_hu_57c2648a235bde9e.webp 526w, /powered-by-chatbot/knowledge-sources_hu_fb0b1a12bbffeca5.webp 692w, /powered-by-chatbot/knowledge-sources_hu_536eddf503219c3d.webp 858w, /powered-by-chatbot/knowledge-sources_hu_4e2387ce828fbcf3.webp 1024w' sizes='(min-width: 1024px) 36rem, 92vw'>
+              <img
+                  src='/powered-by-chatbot/knowledge-sources.f0f3f0a1fe26526da4e1e027e17a0fb07f6da5e2c81561b1dcbcc2816b6e2156.png'
+                  srcset='/powered-by-chatbot/knowledge-sources_hu_495b0bb55ec30605.png 360w, /powered-by-chatbot/knowledge-sources_hu_e8d5c1611408dc24.png 526w, /powered-by-chatbot/knowledge-sources_hu_8f7c3bee848a78ba.png 692w, /powered-by-chatbot/knowledge-sources_hu_aa561b1eac174a6b.png 858w, /powered-by-chatbot/knowledge-sources_hu_a13398d2fd208e6f.png 1024w'
+                  sizes='(min-width: 1024px) 36rem, 92vw'
+                  alt='Knowledge sources in Text listing a website, uploaded files, and articles the AI agent answers from'
+                  class='u-w-full t-rounded-xl'
+                  width='1024'
+                  height='928'
+                  loading='lazy'
+                  
+                  
+                  
+                  >
+          </picture>
+    </div>
+    <div class="t-pbc__feature-copy">
+      <h3 class="b--u-text-2xl b--u-text-medium u-my-0 b--u-mb-2">It answers from your content, not from guesses</h3>
+      <p class="b--u-text-base b--u-text-black-700 u-mb-0">Point it at your website, upload your PDFs and docs, or write articles straight into the app. It replies from those sources. You set its tone, how long its answers run, and what it must never say.</p>
+    </div>
+  </div>
+
+  <div class="t-pbc__feature-row v--media-right b--u-mb-8 b--md:u-mb-10">
+    <div class="t-pbc__feature-media">
+      <picture>
+              <source type="image/webp" srcset='/powered-by-chatbot/human-handoff-chat_hu_fb56142528847bbc.webp 360w, /powered-by-chatbot/human-handoff-chat_hu_811b5710b6eabadc.webp 526w, /powered-by-chatbot/human-handoff-chat_hu_7f39493fb007bc62.webp 692w, /powered-by-chatbot/human-handoff-chat_hu_91c1fa3dbe3b950a.webp 858w, /powered-by-chatbot/human-handoff-chat_hu_7d8d7c704eddd504.webp 1024w' sizes='(min-width: 1024px) 36rem, 92vw'>
+              <img
+                  src='/powered-by-chatbot/human-handoff-chat.d589ae1d82e56d46a0804926a12bb53c2f5f5c19f82149cd3a260e1654f4fec1.png'
+                  srcset='/powered-by-chatbot/human-handoff-chat_hu_3d07784ae5dd1154.png 360w, /powered-by-chatbot/human-handoff-chat_hu_11fe7f37009e4d90.png 526w, /powered-by-chatbot/human-handoff-chat_hu_89f67094bcb5b707.png 692w, /powered-by-chatbot/human-handoff-chat_hu_f9b9af5034178ec9.png 858w, /powered-by-chatbot/human-handoff-chat_hu_1dbc87cb83e48198.png 1024w'
+                  sizes='(min-width: 1024px) 36rem, 92vw'
+                  alt='A chat moving from the AI agent to a human teammate with the conversation history attached'
+                  class='u-w-full t-rounded-xl'
+                  width='1024'
+                  height='928'
+                  loading='lazy'
+                  
+                  
+                  
+                  >
+          </picture>
+    </div>
+    <div class="t-pbc__feature-copy">
+      <h3 class="b--u-text-2xl b--u-text-medium u-my-0 b--u-mb-2">It knows when to get a person</h3>
+      <p class="b--u-text-base b--u-text-black-700 u-mb-0">When the agent cannot answer, or someone just asks for a human, the chat moves to the right team with the whole conversation attached. Send a photo of what arrived damaged and the agent reads the image, then passes on what it understood.</p>
+    </div>
+  </div>
+
+  <div class="t-pbc__feature-row">
+    <div class="t-pbc__feature-media">
+      <picture>
+              <source type="image/webp" srcset='/powered-by-chatbot/revenue-reports_hu_3248ef2a5921f34.webp 360w, /powered-by-chatbot/revenue-reports_hu_ade1bcdd6cef758c.webp 526w, /powered-by-chatbot/revenue-reports_hu_da78a18b05fbe9ce.webp 692w, /powered-by-chatbot/revenue-reports_hu_d8fc7c23d4859736.webp 858w, /powered-by-chatbot/revenue-reports_hu_b07fdebe7460c071.webp 1024w' sizes='(min-width: 1024px) 36rem, 92vw'>
+              <img
+                  src='/powered-by-chatbot/revenue-reports.2c77b30bcc7c944efe59be2f923466184fb8a6b32a9561ca61d33631d812d8d8.png'
+                  srcset='/powered-by-chatbot/revenue-reports_hu_ea2a666f038e8af1.png 360w, /powered-by-chatbot/revenue-reports_hu_ad3d19c051f13c94.png 526w, /powered-by-chatbot/revenue-reports_hu_1d6517d52b3a0eb1.png 692w, /powered-by-chatbot/revenue-reports_hu_1909db53ec6d0e08.png 858w, /powered-by-chatbot/revenue-reports_hu_fc1c178ff9464198.png 1024w'
+                  sizes='(min-width: 1024px) 36rem, 92vw'
+                  alt='A revenue report in Text showing orders and value attributed to conversations'
+                  class='u-w-full t-rounded-xl'
+                  width='1024'
+                  height='928'
+                  loading='lazy'
+                  
+                  
+                  
+                  >
+          </picture>
+    </div>
+    <div class="t-pbc__feature-copy">
+      <h3 class="b--u-text-2xl b--u-text-medium u-my-0 b--u-mb-2">Service reported as money</h3>
+      <p class="b--u-text-base b--u-text-black-700 b--u-mb-4">Revenue closed, leads captured, customers served. Text ties orders back to the conversation that produced them, during the chat and for thirty days after it ends.</p>
+      <a href="https://accounts.livechat.com/signup?source_id=pbc-product-story&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.chatbot.com%2Fpowered-by-chatbot%2F&amp;client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token" class="c-btn v--primary-black" data-controller="events" data-events-event="button register_redirect" data-events-content1="Powered by ChatBot: the software behind that chat" data-events-content2="Start your free trial" data-events-source-id="pbc-product-story" data-action="click->events#send">Start your free trial</a>
+
+    </div>
+  </div>
+</section>
+
+<section class="o-container-xl b--u-pb-16">
+  <div class="t-pbc__proof b--u-bg-blue-50">
+    <div class="t-pbc__proof-head">
+      <div class="t-pbc__proof-copy">
+        <h2 class="b--u-text-3xl b--u-text-medium u-my-0 b--u-mb-3 u-text-balance">The visitors who chat are the ones who buy</h2>
+        <p class="b--u-text-base b--u-text-black-700 u-mb-0">Across Shopify stores running Text's AI agent, the visit-to-order rate runs 266% higher for visits with a chat than for visits without one. Your own number rides on your traffic and your offer.</p>
+      </div>
+      <p class="t-pbc__proof-stat u-my-0">
+        <span class="t-pbc__stat-value">266%</span>
+        <span class="t-pbc__stat-label">higher visit-to-order rate on average when visitors chat</span>
+      </p>
+    </div>
+    <div class="t-pbc__proof-cta">
+      <div class="u-maxw-7 u-mx-auto">
+        <div class="c-signup-cta-group u-maxw-6 u-mx-auto">
+          <a href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token&amp;source_id=pbc-cta-mid&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.chatbot.com%2Fpowered-by-chatbot%2F" class="c-btn v--signup c-signup-cta" data-controller="events" data-events-event="register_redirect" data-events-content1="Powered by ChatBot: the software behind that chat" data-events-content2="Start free trial" data-events-source-id="pbc-cta-mid" data-action="click->events#send">Start free trial</a>
+      
+        </div>
+      </div>
+
+      <p class="u-maxw-8 u-mx-auto u-pb-0 u-mb-0 u-text-p6 u-Mt-2xs u-text-center">
+          <span class="u-inline-block u-mr-md">
+              <span class="u-mr-xs">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10">
+                      <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor"></path>
+                  </svg>
+              </span>
+              <span>Free 14-day trial</span>
+          </span>
+      
+          <span class="u-inline-block u-mr-md">
+              <span class="u-mr-xs">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10">
+                      <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor"></path>
+                  </svg>
+              </span>
+              <span>No credit card required</span>
+          </span>
+      
+          
+          <span class="u-inline-block">
+              <span class="u-mr-xs">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10">
+                      <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor"></path>
+                  </svg>
+              </span>
+              <span>AI agent included</span>
+          </span>
+          
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<section class="o-container-xl b--u-pb-16">
+  <div class="u-text-center b--u-mb-8 b--md:u-mb-10">
+    <h2 class="b--u-text-3xl b--u-text-medium u-maxw-8 u-mx-auto u-my-0 u-text-balance">The chat window is the front door</h2>
+  </div>
+
+  <div class="t-pbc__feature-row v--front-door b--u-mb-8 b--md:u-mb-10">
+    <div class="t-pbc__feature-media">
+      <picture>
+              <source type="image/webp" srcset='/powered-by-chatbot/live-supervision-desktop_hu_97c8896037ddfc56.webp 360w, /powered-by-chatbot/live-supervision-desktop_hu_8b2241a23b6aae07.webp 695w, /powered-by-chatbot/live-supervision-desktop_hu_e9464ddd1a68f44e.webp 1030w, /powered-by-chatbot/live-supervision-desktop_hu_4cd9b230f1d58f74.webp 1365w, /powered-by-chatbot/live-supervision-desktop_hu_c7fb7f56b7882530.webp 1700w' sizes='(min-width: 1024px) 46rem, 92vw'>
+              <img
+                  src='/powered-by-chatbot/live-supervision-desktop.480d62ae5708f1d6edc452a325bf2e9980d0fdd6978f961669fbaed4d7cce88f.jpg'
+                  srcset='/powered-by-chatbot/live-supervision-desktop_hu_6a8624a2c6686d3d.jpg 360w, /powered-by-chatbot/live-supervision-desktop_hu_89126e9f7df5aac2.jpg 695w, /powered-by-chatbot/live-supervision-desktop_hu_b7b77ceb142683e9.jpg 1030w, /powered-by-chatbot/live-supervision-desktop_hu_b26cd3dada4c3783.jpg 1365w, /powered-by-chatbot/live-supervision-desktop_hu_44c80b20d30ed0e3.jpg 1700w'
+                  sizes='(min-width: 1024px) 46rem, 92vw'
+                  alt='A teammate supervising a live AI agent chat in Text'
+                  class='u-w-full t-rounded-xl'
+                  width='1702'
+                  height='1000'
+                  loading='lazy'
+                  
+                  
+                  
+                  >
+          </picture>
+    </div>
+    <div class="t-pbc__feature-copy">
+      <h3 class="b--u-text-2xl b--u-text-medium u-my-0 b--u-mb-2">Your team decides how much the AI handles</h3>
+      <p class="b--u-text-base b--u-text-black-700 b--u-mb-4">Let the agent answer first and your team picks up what is left, or keep it as backup that only steps in when everyone is busy. You set that per team, watch any live conversation as it happens, and take one over mid-sentence.</p>
+      <a href="https://accounts.livechat.com/signup?source_id=pbc-handoff&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.chatbot.com%2Fpowered-by-chatbot%2F&amp;client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token" class="c-btn v--primary-black" data-controller="events" data-events-event="button register_redirect" data-events-content1="Powered by ChatBot: the software behind that chat" data-events-content2="Start your free trial" data-events-source-id="pbc-handoff" data-action="click->events#send">Start your free trial</a>
+
+    </div>
+  </div>
+
+  <div class="t-pbc__feature-row v--front-door v--media-right b--u-mb-8 b--md:u-mb-10">
+    <div class="t-pbc__feature-media">
+      <picture>
+              <source type="image/webp" srcset='/home__tools_hu_3abd4b325e059c1b.webp 360w, /home__tools_hu_3cafc205ae6ec56e.webp 593w, /home__tools_hu_820615b4f2c8c215.webp 826w, /home__tools_hu_dee9365d0c81106d.webp 1059w, /home__tools_hu_a19d2307367e3b7.webp 1292w' sizes='(min-width: 1024px) 27rem, 92vw'>
+              <img
+                  src='/home__tools.e5fa099b5a8f13549c809a27b378371cc08925d9d2f45c01ff1e190309767059.png'
+                  srcset='/home__tools_hu_f2d36463ddcd6664.png 360w, /home__tools_hu_24ca0d2f69da5250.png 593w, /home__tools_hu_1ecd2b98d85aa552.png 826w, /home__tools_hu_aacf06578c0a8150.png 1059w, /home__tools_hu_8f736f6223680ae3.png 1292w'
+                  sizes='(min-width: 1024px) 27rem, 92vw'
+                  alt='Built-in tools and integrations feeding customer support workflows in one place'
+                  class='u-w-full'
+                  width='1295'
+                  height='1498'
+                  loading='lazy'
+                  
+                  
+                  
+                  >
+          </picture>
+    </div>
+    <div class="t-pbc__feature-copy">
+      <h3 class="b--u-text-2xl b--u-text-medium u-my-0 b--u-mb-2">Every channel lands in one inbox</h3>
+      <p class="b--u-text-base b--u-text-black-700 b--u-mb-4">Website chat, email, WhatsApp, Messenger, and <a href="/solutions/sms-chatbot/">SMS</a> all arrive in the same place, handled by the same team and the same AI agent. Nobody watches five tabs.</p>
+      <a href="https://accounts.livechat.com/signup?source_id=pbc-one-inbox&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.chatbot.com%2Fpowered-by-chatbot%2F&amp;client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token" class="c-btn v--primary-black" data-controller="events" data-events-event="button register_redirect" data-events-content1="Powered by ChatBot: the software behind that chat" data-events-content2="Start your free trial" data-events-source-id="pbc-one-inbox" data-action="click->events#send">Start your free trial</a>
+
+    </div>
+  </div>
+
+  <div class="t-pbc__feature-row v--front-door">
+    <div class="t-pbc__feature-media">
+      <picture>
+              <source type="image/webp" srcset='/powered-by-chatbot/customer-profiles-desktop_hu_555e5750312ba415.webp 360w, /powered-by-chatbot/customer-profiles-desktop_hu_c270146a7eb1b459.webp 695w, /powered-by-chatbot/customer-profiles-desktop_hu_140063f43bda4660.webp 1030w, /powered-by-chatbot/customer-profiles-desktop_hu_916dd00c3a724180.webp 1365w, /powered-by-chatbot/customer-profiles-desktop_hu_fe609e59ab21e05d.webp 1700w' sizes='(min-width: 1024px) 46rem, 92vw'>
+              <img
+                  src='/powered-by-chatbot/customer-profiles-desktop.3295ae58c7247eb57b34d41795b8850e55c40ead1936250d8924b414e991acc7.png'
+                  srcset='/powered-by-chatbot/customer-profiles-desktop_hu_6036d34ba6c1768b.png 360w, /powered-by-chatbot/customer-profiles-desktop_hu_586a0dbc6847772.png 695w, /powered-by-chatbot/customer-profiles-desktop_hu_fd35adb6c71d6671.png 1030w, /powered-by-chatbot/customer-profiles-desktop_hu_2f63aaaf6717c315.png 1365w, /powered-by-chatbot/customer-profiles-desktop_hu_c1f95443b16e1eab.png 1700w'
+                  sizes='(min-width: 1024px) 46rem, 92vw'
+                  alt='A customer profile in Text showing contact details, cart activity, visit information, and recently visited pages'
+                  class='u-w-full t-rounded-xl'
+                  width='1702'
+                  height='1000'
+                  loading='lazy'
+                  
+                  
+                  
+                  >
+          </picture>
+    </div>
+    <div class="t-pbc__feature-copy">
+      <h3 class="b--u-text-2xl b--u-text-medium u-my-0 b--u-mb-2">Long cases keep their history</h3>
+      <p class="b--u-text-base b--u-text-black-700 b--u-mb-4">When a question needs days rather than minutes, the chat becomes a ticket that carries the conversation with it. The summary sits at the top and one click goes back to what the customer actually said.</p>
+      <a href="https://accounts.livechat.com/signup?source_id=pbc-tickets&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.chatbot.com%2Fpowered-by-chatbot%2F&amp;client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token" class="c-btn v--primary-black" data-controller="events" data-events-event="button register_redirect" data-events-content1="Powered by ChatBot: the software behind that chat" data-events-content2="Start your free trial" data-events-source-id="pbc-tickets" data-action="click->events#send">Start your free trial</a>
+
+    </div>
+  </div>
+</section>
+
+<section class="o-container-xl b--u-pb-6 b--lg:u-pb-8">
+  <div class="t-pbc__affiliate b--u-bg-black-50">
+    <div>
+      <h2 class="b--u-text-2xl b--u-text-medium u-my-0 b--u-mb-3">Know a team that should be selling through chat?</h2>
+      <p class="b--u-text-base b--u-text-black-700 u-mb-0">If you would rather recommend Text than run it yourself, the partner program pays a recurring commission for every account you refer.</p>
+    </div>
+    <a href="https://www.text.com/partners/?internal_campaign=powered-by-chatbot" target="_blank" rel="noopener" class="c-btn v--secondary u-shrink-0" data-controller="events" data-events-event="button" data-events-content1="Know a team that should be selling through chat?" data-events-content2="Explore the partner program" data-action="click->events#send">Explore the partner program</a>
+  </div>
+</section>
+
+<section class="b--u-py-6 b--lg:u-py-8 b--u-bg-black-50">
+  <div class="o-container">
+    <div data-controller="show-more-elements">
+        <h2 class="b--u-text-2xl b--u-mb-6 u-text-center" id="faq">Powered by ChatBot FAQ</h2>
+        <div class="faq b--o-grid b--o-grid--1 b--md:o-grid--2 b--o-grid--gap-0 b--md:o-grid--gap-4">
+            <div>
+                
+                    
+                        
+                            <div class="c-faq-entry u-bg-white u-rounded-md u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+                                <h3 class="u-my-0"><button type="button" aria-expanded="false" data-action="click->events#send click->accordion-tile#toggleAnswer" data-controller="events" data-events-event="accordion" data-events-content1="getFromContent" class="c-faq-entry-question b--u-text-base u-py-0 u-my-0 b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">Why did the chat I just used say Powered by ChatBot?</button></h3>
+                                <div class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">The company you were chatting with runs its website chat on Text. The Powered by ChatBot badge sits in the chat window automatically, so it just tells you which software their team used to answer you.</div>
+                            </div>
+                            
+                    
+                
+                    
+                
+                    
+                        
+                            <div class="c-faq-entry u-bg-white u-rounded-md u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+                                <h3 class="u-my-0"><button type="button" aria-expanded="false" data-action="click->events#send click->accordion-tile#toggleAnswer" data-controller="events" data-events-event="accordion" data-events-content1="getFromContent" class="c-faq-entry-question b--u-text-base u-py-0 u-my-0 b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">Was I talking to a real person or to an AI agent?</button></h3>
+                                <div class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">That depends on how the company set it up. An AI agent handles questions it can answer from the content the company gave it, and passes the conversation to a teammate when it cannot answer or when you ask for a person. The whole conversation moves across with it, so you do not have to start over.</div>
+                            </div>
+                            
+                    
+                
+                    
+                
+                    
+                        
+                            <div class="c-faq-entry u-bg-white u-rounded-md u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+                                <h3 class="u-my-0"><button type="button" aria-expanded="false" data-action="click->events#send click->accordion-tile#toggleAnswer" data-controller="events" data-events-event="accordion" data-events-content1="getFromContent" class="c-faq-entry-question b--u-text-base u-py-0 u-my-0 b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">Can I get this for my own website?</button></h3>
+                                <div class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">Yes. Every Text account starts with a free trial and no card up front. You add the widget with Google Tag Manager, Shopify, Webflow, WordPress, or a code snippet, point the AI agent at your own content, and go live. Most teams are running in under an hour.</div>
+                            </div>
+                            
+                    
+                
+                    
+                
+                    
+                        
+                            <div class="c-faq-entry u-bg-white u-rounded-md u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+                                <h3 class="u-my-0"><button type="button" aria-expanded="false" data-action="click->events#send click->accordion-tile#toggleAnswer" data-controller="events" data-events-event="accordion" data-events-content1="getFromContent" class="c-faq-entry-question b--u-text-base u-py-0 u-my-0 b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">Which channels land in the same inbox?</button></h3>
+                                <div class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">Website chat, email, WhatsApp, Messenger, and SMS through Twilio all arrive in one inbox, handled by the same team and the same AI agent. Email arrives as tickets, so longer cases keep their history in one thread.</div>
+                            </div>
+                            
+                    
+                
+                    
+                
+            </div>
+            <div>
+                
+                    
+                
+                    
+    
+                        
+                            <div class="c-faq-entry u-bg-white u-rounded-md u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+                                <h3 class="u-my-0"><button type="button" aria-expanded="false" data-action="click->events#send click->accordion-tile#toggleAnswer" data-controller="events" data-events-event="accordion" data-events-content1="getFromContent" class="c-faq-entry-question b--u-text-base u-py-0 u-my-0 b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">Was I talking to Text or to that company?</button></h3>
+                                <div class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">That company. Text is the software their team and their AI agent work in, so we cannot see your conversation, your order, or your account. To reach them, go back to their website and open the chat again, or use the contact options on their site.</div>
+                            </div>
+                            
+                    
+                
+                    
+                
+                    
+    
+                        
+                            <div class="c-faq-entry u-bg-white u-rounded-md u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+                                <h3 class="u-my-0"><button type="button" aria-expanded="false" data-action="click->events#send click->accordion-tile#toggleAnswer" data-controller="events" data-events-event="accordion" data-events-content1="getFromContent" class="c-faq-entry-question b--u-text-base u-py-0 u-my-0 b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">How do I follow up on what I asked?</button></h3>
+                                <div class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">Open the chat window on that company's website again and your conversation is still there. If the question needs longer follow-up, the chat becomes a ticket that carries the conversation with it, and their team replies by email.</div>
+                            </div>
+                            
+                    
+                
+                    
+                
+                    
+    
+                        
+                            <div class="c-faq-entry u-bg-white u-rounded-md u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+                                <h3 class="u-my-0"><button type="button" aria-expanded="false" data-action="click->events#send click->accordion-tile#toggleAnswer" data-controller="events" data-events-event="accordion" data-events-content1="getFromContent" class="c-faq-entry-question b--u-text-base u-py-0 u-my-0 b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">What does the AI agent answer from?</button></h3>
+                                <div class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">Whatever you give it. Add your website and choose the whole site, a section, or single pages, upload files such as PDF, DOCX, TXT, CSV, and MD, or write articles directly in Text. It replies from those sources and nothing else, and you can set its tone, its answer length, and what it must never say.</div>
+                            </div>
+                            
+                    
+                
+                    
+                
+                    
+    
+                        
+                            <div class="c-faq-entry u-bg-white u-rounded-md u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+                                <h3 class="u-my-0"><button type="button" aria-expanded="false" data-action="click->events#send click->accordion-tile#toggleAnswer" data-controller="events" data-events-event="accordion" data-events-content1="getFromContent" class="c-faq-entry-question b--u-text-base u-py-0 u-my-0 b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">Can I see whether the conversations make money?</button></h3>
+                                <div class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">Yes. Text ties orders back to the conversation that produced them, during the chat and for thirty days after, and splits out what the AI agent handled from what your team did. Revenue closed, leads captured, and customers served sit at the top of the app as they land.</div>
+                            </div>
+                            
+                    
+                
+            </div>
+        </div>
+        
+    </div>
+
+  </div>
+</section>
+
+<section class="o-container-xl b--u-pt-6 b--lg:u-pt-8 b--u-pb-2">
+  <div class="t-pbc__cta b--u-bg-black-50 u-text-center">
+    <h2 class="b--u-text-3xl b--u-text-medium u-maxw-10 u-mx-auto u-my-0 b--u-mb-4 u-text-balance">See what your own visitors are trying to tell you</h2>
+    <div class="u-maxw-7 u-mx-auto">
+      <div class="c-signup-cta-group u-maxw-6 u-mx-auto">
+        <a href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token&amp;source_id=pbc-cta-bottom&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.chatbot.com%2Fpowered-by-chatbot%2F" class="c-btn v--signup c-signup-cta" data-controller="events" data-events-event="register_redirect" data-events-content1="Powered by ChatBot: the software behind that chat" data-events-content2="Start free trial" data-events-source-id="pbc-cta-bottom" data-action="click->events#send">Start free trial</a>
+    
+      </div>
+    </div>
+
+    <p class="u-maxw-8 u-mx-auto u-pb-0 u-mb-0 u-text-p6 u-Mt-2xs u-text-center">
+        <span class="u-inline-block u-mr-md">
+            <span class="u-mr-xs">
+                <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10">
+                    <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor"></path>
+                </svg>
+            </span>
+            <span>Free 14-day trial</span>
+        </span>
+    
+        <span class="u-inline-block u-mr-md">
+            <span class="u-mr-xs">
+                <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10">
+                    <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor"></path>
+                </svg>
+            </span>
+            <span>No credit card required</span>
+        </span>
+    
+        
+        <span class="u-inline-block">
+            <span class="u-mr-xs">
+                <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10">
+                    <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor"></path>
+                </svg>
+            </span>
+            <span>AI agent included</span>
+        </span>
+        
+    </p>
+
+  </div>
+</section>
+
+    </div>
+    </main>
+
+    
+    
+
+    
+        
+        
+            
+        
+        
+
+
+
+
+<footer class="u-Pt-md b--u-pb-16">
+    <div class="o-container">
+        <div class="u-flex u-justify-between u-flex-col md:u-flex-row">
+            <div class="u-flex u-items-center u-Mb-xs">
+                <div class="u-Mr-md u-text-gray-400">
+                    <div class="b--u-py-3">
+    <p class="u-text-p9 u-mb-0 u-pb-0" style="color: inherit;">Copyright &copy;
+        2026
+        Text, Inc. All rights reserved</p>
+
+    <div class="b--u-pt-3">
+    <p class="u-text-p9 u-mb-0 u-pb-0" style="color: inherit;">
+        We use cookies and similar technologies to enhance your interactions with our website and Services, including when you reach out to us on chat. This comprises traffic analysis, delivering personalized content, and supporting our marketing efforts. By
+        accessing our website, interacting with our Services, you agree to let us and our partners employ cookies and similar technologies on your computer or devices. Click the
+        <a href="/legal/cookie-policy/" class="b--u-text-bold" style="color: inherit;">Cookie Policy</a>
+        to check how you can control the use of them through your device. To understand how we process your data, including through cookies, and different forms of interactions with us, please read our 
+        <a href="/legal/privacy-policy/" class="b--u-text-bold" style="color: inherit;">Privacy Policy</a>.
+    </p>
+
+    
+</div>
+
+    
+
+
+</div>
+
+                </div>
+            </div>
+
+            <div class="u-flex u-items-center u-Mb-xs u-justify-between u-w-full u-maxw-3">
+                
+                    
+                    <a href="https://twitter.com/ChatBotCom" class="u-text-gray-100 hover:u-text-gray-300" rel="noopener noreferrer" target="_blank"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M21.2 5a5 5 0 0 0 2.1-2.6c-1 .5-2 1-3 1.2a5 5 0 0 0-8.6 3.3l.1 1.2A14 14 0 0 1 1.7 2.9a5 5 0 0 0 1.5 6.6c-.8 0-1.6-.3-2.2-.6a5 5 0 0 0 4 4.9 5 5 0 0 1-2.3 0 5 5 0 0 0 4.6 3.5 9.9 9.9 0 0 1-7.3 2A14 14 0 0 0 21.5 6.8 10 10 0 0 0 24 4.4c-.9.4-1.8.7-2.8.8Z" fill="currentColor"/></svg></a>
+                
+                    
+                    <a href="https://www.linkedin.com/showcase/chatbotcom/" class="u-text-gray-100 hover:u-text-gray-300" rel="noopener noreferrer" target="_blank"><svg width="24" height="24" xmlns="http://www.w3.org/2000/svg"><path d="M20.45 20.45H16.9v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.95v5.66H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM3.55 20.45h3.57V9H3.55v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z" fill="currentColor" fill-rule="evenodd"/></svg>
+</a>
+                
+                    
+                    <a href="https://www.facebook.com/chatbotcom" class="u-text-gray-100 hover:u-text-gray-300" rel="noopener noreferrer" target="_blank"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M24 12a12 12 0 1 0-13.9 12v-8.5h-3v-3.4h3V9.4c0-3 1.8-4.6 4.6-4.6l2.6.2v3h-1.5c-1.5 0-2 .9-2 1.8v2.3h3.4l-.5 3.4h-2.8V24A12 12 0 0 0 24 12.1Z" fill="currentColor"/></svg></a>
+                
+                    
+                    <a href="https://www.youtube.com/livechat?sub_confirmation=1" class="u-text-gray-100 hover:u-text-gray-300" rel="noopener noreferrer" target="_blank"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M9.5 15.6V8.8l6.5 3.4-6.5 3.4Zm14.3-8s-.3-1.6-1-2.3c-1-1-2-1-2.4-1C17 4 12 4 12 4s-5 0-8.4.2c-.5.1-1.5.1-2.4 1-.7.8-1 2.5-1 2.5L0 11.5v1.9c0 2 .2 3.9.2 3.9s.3 1.6 1 2.4c1 1 2.1.9 2.6 1 2 .2 8.2.2 8.2.2s5 0 8.4-.2c.5 0 1.5 0 2.4-1 .7-.8 1-2.4 1-2.4l.2-4v-1.8l-.2-3.8Z" fill="currentColor"/></svg></a>
+                
+                    
+                    <a href="https://www.producthunt.com/posts/chatbot-2" class="u-text-gray-100 hover:u-text-gray-300" rel="noopener noreferrer" target="_blank"><svg width="24" height="24" xmlns="http://www.w3.org/2000/svg"><path d="M13.6 8.4a1.8 1.8 0 1 1 0 3.6h-3.4V8.4h3.4zm0 6a4.2 4.2 0 1 0 0-8.4H7.8v12h2.4v-3.6h3.4zM12 0a12 12 0 1 1 0 24 12 12 0 0 1 0-24z" fill="currentColor" fill-rule="evenodd"/></svg>
+</a>
+                
+                    
+                    <a href="https://github.com/ChatBotCom" class="u-text-gray-100 hover:u-text-gray-300" rel="noopener noreferrer" target="_blank"><svg width="25" height="24" xmlns="http://www.w3.org/2000/svg"><path d="M23.2 6.1A12.3 12.3 0 0 0 12.4 0 12.3 12.3 0 0 0 1.7 6.1 12 12 0 0 0 0 12.3c0 2.7.8 5 2.4 7.2C4 21.7 6 23.2 8.5 24l.6-.1c.2-.2.3-.3.3-.5a365.7 365.7 0 0 0 0-2.3H9l-1 .1a7 7 0 0 1-1-.1c-.4 0-.8-.2-1.1-.5a2 2 0 0 1-.8-1l-.1-.3a4 4 0 0 0-.5-.8 2 2 0 0 0-.7-.7h-.1a1.2 1.2 0 0 1-.4-.5v-.1L4 17h.3l.8.4c.3.2.6.5.8.9.2.4.5.7.9 1 .3.2.7.3 1 .3h1l.7-.3c0-.7.3-1.3.8-1.7-.7 0-1.2-.1-1.7-.3-.5 0-1-.3-1.5-.6a4.3 4.3 0 0 1-2.2-2.7 8 8 0 0 1-.3-2.4c0-1.3.4-2.4 1.3-3.3-.4-1-.4-2.1 0-3.3.4-.1.9 0 1.5.2a9.8 9.8 0 0 1 2 1 11.6 11.6 0 0 1 6.2 0l.7-.3 1.4-.7c.6-.2 1-.3 1.4-.2.4 1.2.5 2.3 0 3.3 1 .9 1.4 2 1.4 3.3A8 8 0 0 1 20 14a5 5 0 0 1-.8 1.7l-1.3 1c-.6.3-1 .5-1.6.6-.5.2-1 .3-1.6.3.5.5.8 1.3.8 2.3v3.4c0 .2 0 .3.2.5h.7a12.2 12.2 0 0 0 8.5-11.6 12 12 0 0 0-1.7-6.2z" fill="currentColor" fill-rule="evenodd"/></svg>
+</a>
+                
+            </div>
+        </div>
+    </div>
+</footer>
+
+    
+
+
+        
+            
+        
+
+        
+
+        
+        
+
+        
+                
+                <script async="async" defer="defer" src="/dist/js/main.0abfd738053a4760221816126d52e5fd3a59ffa6e745fc524ad2d3b65ea40edb.js"></script>
+            
+            
+            <script>
+                
+                window.addEventListener('load', function () {
+                    window.__lc = window.__lc || {};
+                    window.__lc.license = 19196658;
+                    window.__lc.integration_name = "manual_channels";
+                    window.__lc.product_name = "livechat";
+                    (function (n, t, c) {
+                        function i(n) {
+                            return e._h ? e._h.apply(null, n) : e._q.push(n);
+                        }
+                        var e = {
+                            _q: [],
+                            _h: null,
+                            _v: "2.0",
+                            on: function () {
+                                i(["on", c.call(arguments)]);
+                            },
+                            once: function () {
+                                i(["once", c.call(arguments)]);
+                            },
+                            off: function () {
+                                i(["off", c.call(arguments)]);
+                            },
+                            get: function () {
+                                if (!e._h)
+                                    throw new Error(
+                                        "[LiveChatWidget] You can't use getters before load."
+                                    );
+                                return i(["get", c.call(arguments)]);
+                            },
+                            call: function () {
+                                i(["call", c.call(arguments)]);
+                            },
+                            init: function () {
+                                var n = t.createElement("script");
+                                (n.async = !0),
+                                    (n.type = "text/javascript"),
+                                    (n.src = "https://cdn.livechatinc.com/tracking.js"),
+                                    t.head.appendChild(n);
+                            },
+                        };
+                        !n.__lc.asyncInit && e.init(),
+                            (n.LiveChatWidget = n.LiveChatWidget || e);
+                    })(window, document, [].slice);
+
+                    const checkIfMobile = () => {
+                        const userAgent =
+                            navigator.userAgent || navigator.vendor || window.opera;
+
+                        
+                        const mobileRegex =
+                            /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i;
+
+                        
+                        const hasTouchSupport =
+                            "ontouchstart" in window ||
+                            navigator.maxTouchPoints > 0 ||
+                            navigator.msMaxTouchPoints > 0;
+
+                        
+                        const isIPad =
+                            navigator.platform === "MacIntel" && hasTouchSupport;
+
+                        return (
+                            (mobileRegex.test(userAgent) || isIPad) && hasTouchSupport
+                        );
+                    };
+
+                    window.LiveChatWidget.on("ready", () => {
+                        const customerData = LiveChatWidget.get("customer_data");
+
+                        let updatedSessionVariables = {
+                            visitor_id: customerData.id,
+                            og_cv_is_mobile: checkIfMobile(),
+                            og_cv_is_returning: customerData.isReturning
+                                ? "true"
+                                : "false",
+                        };
+
+                        updatedSessionVariables.og_cv_account_type =
+                            customerData.sessionVariables.og_cv_account_type ?? "-";
+
+                        window.LiveChatWidget.call(
+                            "update_session_variables",
+                            updatedSessionVariables
+                        );
+                    });
+
+                    window.LiveChatWidget.on("visibility_changed", ({ visibility }) => {
+                        if (visibility === "maximized") {
+                            
+                            window.dataLayer = window.dataLayer || [];
+                            window.dataLayer.push({
+                                event: "widget",
+                                section: "chat",
+                                content1: "Chat Widget",
+                            });
+                        }
+                    });
+                });
+            </script>
+            <noscript
+                ><a
+                    href="https://www.livechat.com/chat-with/19196658/"
+                    rel="nofollow"
+                    >Chat with us</a
+                >, powered by
+                <a
+                    href="https://www.livechat.com/?welcome"
+                    rel="noopener nofollow"
+                    target="_blank"
+                    >LiveChat</a
+                ></noscript
+            >
+            
+        
+        <script defer src="https://www.dwin1.com/75384.js" type="text/javascript" fetchpriority="low"></script>
+    </body>
+</html>

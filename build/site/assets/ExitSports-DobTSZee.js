@@ -1,0 +1,2 @@
+import{r as o,j as r}from"./Maintenance-DmfzGwWb.js";import{a2 as s}from"./load-CzN9YOby.js";import"./index-Co_Ub5Te.js";class n extends o.Component{componentDidMount(){window.parent.parent.postMessage({action:"exitSportsbook"},"*");try{window.location!==window.parent.location||this.props.history?.push("/")}catch{}}render(){return r.jsx("div",{})}}const c=s(n);export{c as default};
+//# sourceMappingURL=ExitSports-DobTSZee.js.map

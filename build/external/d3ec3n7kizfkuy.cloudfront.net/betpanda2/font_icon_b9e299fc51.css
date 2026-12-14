@@ -1,0 +1,46 @@
+@font-face {
+	font-family: "nano-icons";
+	src: url('https://d3ec3n7kizfkuy.cloudfront.net/betpanda2/nano_icons_5fb8c4eefc_c5cacfe915.woff2') format("woff2"),
+       url('https://d3ec3n7kizfkuy.cloudfront.net/betpanda2/nano_icons_4d930d868a_1e844e7e4c.woff') format("woff");
+	font-weight: normal;
+	font-style: normal;
+}
+
+	
+i[class^="tag-"], [class*=" tag-"] {
+  font-family: 'nano-icons' !important;
+  font-size: 22px !important;
+  font-style:normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.studio-logo.tag-SA,
+.studio-logo.tag-bonus_20,
+.studio-logo.tag-cashback_excluded,
+.studio-logo.tag-evo_qtech,
+.studio-logo.tag-Dragon,
+.studio-logo.tag-hilo,
+.studio-logo.tag-Sic,
+.studio-logo.tag-fantan,
+.studio-logo.tag-evolution1
+ {
+	all: unset;
+	display: inline-block;
+	color: #fff;
+	background-color: transparent !important;
+}
+
+.tag-SA::before { content: '\e83e'; }
+.tag-bonus_20::before { content: '\e83f'; }
+.tag-cashback_excluded::before { content: '\e804'; }
+.tag-evo_qtech::before { content: '\e800'; }
+.tag-Dragon::before { content: '\e805'; }
+.tag-hilo::before { content: '\e84e'; }
+.tag-Sic::before { content: '\e837'; }
+.tag-fantan::before { content: '\e82f'; }
+.tag-evolution1::before { content: '\e83a'; }

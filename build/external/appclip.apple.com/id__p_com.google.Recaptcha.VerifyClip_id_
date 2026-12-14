@@ -1,0 +1,1509 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>App Clip</title>
+    <script>
+        const queryString = window.location.search;
+        var ignoreTimeZone = false;
+        var appClipBundleID;
+        var overrideLanguage;
+        var overrideRegion;
+        if ('URLSearchParams' in window) {
+            const urlParams = new URLSearchParams(queryString);
+            appClipBundleID = urlParams.get('p');
+            overrideLanguage = urlParams.get('l');
+            overrideRegion = urlParams.get('r');
+            if (overrideRegion && overrideRegion === '0') {
+                overrideRegion = null;
+                ignoreTimeZone = true;
+            }
+        } else {
+            const allParams = queryString.split('?')[1];
+            if (allParams) {
+                const parameters = allParams.split('&');
+                for (const parameter of parameters) {
+                    const [name, value] = parameter.split('=');
+                    if (name === 'p') {
+                        appClipBundleID = value;
+                    }
+                    if (name === 'l') {
+                        overrideLanguage = value;
+                    }
+                    if (name === 'r') {
+                        if (value === '0') {
+                            ignoreTimeZone = true;
+                        } else {
+                            overrideRegion = value;
+                        }
+                    }
+                }
+            }
+        }
+        var meta = document.createElement('meta');
+        meta.name = "apple-itunes-app";
+        meta.content = "app-clip-bundle-id=" + appClipBundleID + ", app-clip-display=card";
+        document.getElementsByTagName('head')[0].appendChild(meta);
+
+        var link = document.createElement('link');
+        link.rel = "canonical";
+        link.href = window.location;
+        document.getElementsByTagName('head')[0].appendChild(link);
+    </script>
+    <link rel="stylesheet"
+        href="https://www.apple.com/wss/fonts/?families=SF+Pro,v3|SF+Pro+Icons,v3|SF+Pro+Display,v3" />
+</head>
+
+<body>
+    <style>
+        html {
+            height: -webkit-fill-available;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Icons', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            min-height: -webkit-fill-available;
+        }
+
+        footer {
+            margin-bottom: 30pt;
+            text-align: center;
+            margin-left: 35pt;
+            margin-right: 35pt;
+        }
+
+        .app-wrapper {
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+
+        .centered-div {
+            flex-grow: 1;
+            display: flex;
+            align-items: center;
+            margin-bottom: 15pt;
+        }
+
+        #shadedBoxText {
+            margin-top: 15pt;
+            margin-bottom: 15pt;
+            margin-left: 23pt;
+            margin-right: 23pt;
+            padding-top: 11pt;
+            padding-bottom: 11pt;
+            padding-left: 10pt;
+            padding-right: 10pt;
+            text-align: center;
+            background-color: #F2F8FC;
+            border-radius: 9pt;
+            font-size: 11pt;
+            color: #3B3B3C;
+        }
+
+        #appInformationIcon {
+            width: 130pt;
+            height: 130pt;
+            border-radius: 30pt;
+            border: 1px solid #E4E4E4;
+            margin-bottom: 15pt;
+        }
+
+        #titleText {
+            margin-left: 14pt;
+            margin-right: 14pt;
+            margin-top: 15pt;
+            margin-bottom: 15pt;
+            font-size: 15pt;
+        }
+
+        #titleBarAppClipTitle {
+            font-weight: 500;
+        }
+
+        #titleBarAppClipPreviewSubtitle {
+            color: #636366;
+            font-weight: 300;
+            margin-right: 5pt;
+        }
+
+        hr {
+            height: 1px;
+            background-color: #D6D6D6;
+            border: none;
+        }
+
+        #appInformationName {
+            font-size: 18pt;
+            font-weight: 600;
+            margin-top: 0pt;
+            margin-bottom: 5pt;
+        }
+
+        #appInformationCaption {
+            margin-top: 0pt;
+            margin-bottom: 5pt;
+            font-size: 12.5pt;
+            font-weight: 400;
+            color: #646467;
+        }
+
+        #appInformationDeveloperLink {
+            margin-top: 0pt;
+            color: #2380CF;
+        }
+
+        #viewInAppStoreLink {
+            font-size: 13pt;
+            text-align: center;
+        }
+
+        a {
+            text-decoration: none;
+            color: #027AFF;
+        }
+
+        a:hover,
+        a:active {
+            text-decoration: none;
+        }
+
+        @media (max-height: 500pt) {
+            #appInformationIcon {
+                width: 84pt;
+                height: 84pt;
+                border-radius: 19pt;
+            }
+        }
+
+        @media (min-height: 600pt) {
+            footer {
+                margin-bottom: 50pt;
+            }
+        }
+
+        @media (min-width: 600pt) {
+            #titleText {
+                margin-left: 40pt;
+                margin-right: 40pt;
+            }
+
+            hr {
+                margin-left: 40pt;
+                margin-right: 40pt;
+            }
+
+            #shadedBoxText {
+                max-width: 550pt;
+                margin-left: auto;
+                margin-right: auto;
+                text-align: center;
+            }
+        }
+    </style>
+
+    <style>
+        .centered {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            flex-wrap: wrap;
+            align-items: center;
+            max-width: 100%;
+        }
+
+        .icon {
+            font-family: 'SF Pro Display', 'SF Pro Icons', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+            font-size: 44px;
+            color: #515154;
+        }
+
+        .title {
+            font-family: 'SF Pro Display', 'SF Pro Icons', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+            font-weight: bold;
+            font-size: 28px;
+            color: #1d1d1f;
+            letter-spacing: 0.2px;
+            text-align: center;
+            margin-top: 22px;
+            margin-bottom: 12px;
+            line-height: 34px;
+        }
+
+        .body {
+            font-family: 'SF Pro Text', 'SF Pro Icons', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+            font-size: 17px;
+            color: #1d1d1f;
+            letter-spacing: -0.37px;
+            text-align: center;
+            line-height: 24px;
+        }
+
+        @media screen and (min-device-width: 320px) {
+            .container {
+                width: 300px;
+            }
+        }
+
+        @media screen and (min-device-width: 375px) and (max-device-width: 414px) {
+            .container {
+                width: 350px;
+            }
+        }
+
+        @media screen and (min-device-width: 768px) {
+            .container {
+                width: 573px;
+            }
+        }
+    </style>
+
+    <noscript>
+        <div class="centered container">
+            <div class="icon"></div>
+            <div class="title">Please enable JavaScript to view this page.</div>
+        </div>
+    </noscript>
+    <div class="centered container" id="app-clip-unavailable" style="display: none">
+        <div class="icon"></div>
+        <div class="title" id="appClipNotAvailableTitle"></div>
+    </div>
+
+    <header id="app-clip-preview-header" style="display: none">
+        <div id="titleText">
+            <span id="titleBarAppClipTitle"></span>
+            <span id="titleBarAppClipPreviewSubtitle"></span>
+        </div>
+        <hr>
+        <p id="shadedBoxText"></p>
+    </header>
+
+    <div class="centered-div" id="app-clip-preview-main" style="display: none">
+        <div class="app-wrapper">
+            <a id="appIconLink">
+                <img id="appInformationIcon">
+            </a>
+            <h1 id="appInformationName"></h1>
+            <h2 id="appInformationCaption"></h2>
+            <a id="appInformationDeveloperLink"></a>
+            <br>
+        </div>
+    </div>
+
+    <footer id="app-clip-preview-footer" style="display: none">
+        <a id="viewInAppStoreLink"></a>
+    </footer>
+
+    <script>
+        const allLocalizations = {
+            "ar": {
+                "DEFAULT_REGION": "eg",
+                "APP_CLIP": "عينة التطبيق",
+                "APP_CLIP_PREVIEW": "معاينة عينة التطبيق",
+                "NOT_AVAILABLE_TEXT": "عينة التطبيق هذه غير متوفرة.",
+                "NOT_AVAILABLE_TITLE": "عينة التطبيق غير متوفرة",
+                "OPEN_IN_SAFARI": "لاستخدام عينة التطبيق هذه، افتح هذا الرابط في سفاري.",
+                "OPEN_ON_IOS_DEVICE": "لاستخدام عينة التطبيق هذه، افتح هذا الرابط على iPhone أو iPad.",
+                "PREVIEW": "معاينة",
+                "TAP_TO_OPEN": "لاستخدام عينة التطبيق هذه، اضغط على فتح في أعلى الشاشة.",
+                "UPDATE_IOS": "لاستخدام عينة التطبيق هذه، يجب التحديث إلى ⁨iOS %@⁩ أو أحدث.",
+                "UPDATE_IPADOS": "لاستخدام عينة التطبيق هذه، يجب التحديث إلى ⁨iPadOS %@⁩ أو أحدث.",
+                "VIEW_ON_APP_STORE": "عرض %@ في App Store"
+            },
+            "bg": {
+                "DEFAULT_REGION": "bg",
+                "APP_CLIP": "Изрезка от приложение",
+                "APP_CLIP_PREVIEW": "Преглед на изрезка от приложение",
+                "NOT_AVAILABLE_TEXT": "Изрезката от приложение не е налична.",
+                "NOT_AVAILABLE_TITLE": "Изрезката от приложение не е налична",
+                "OPEN_IN_SAFARI": "За да използвате тази изрезка от приложение, отворете връзката в Safari.",
+                "OPEN_ON_IOS_DEVICE": "За да използвате тази изрезка от приложение, отворете връзката на iPhone или iPad.",
+                "PREVIEW": "Преглед на",
+                "TAP_TO_OPEN": "За да използвате тази изрезка от приложение, докоснете Отвори в горния край на екрана.",
+                "UPDATE_IOS": "За да използвате тази изрезка от приложение, обновете до iOS %@ или следваща версия.",
+                "UPDATE_IPADOS": "За да използвате тази изрезка от приложение, обновете до iPadOS %@ или следваща версия.",
+                "VIEW_ON_APP_STORE": "Преглед на %@ в App Store"
+            },
+            "ca": {
+                "DEFAULT_REGION": "es",
+                "APP_CLIP": "Clip d’app",
+                "APP_CLIP_PREVIEW": "Previsualització del clip d’app",
+                "NOT_AVAILABLE_TEXT": "El clip d’app no està disponible.",
+                "NOT_AVAILABLE_TITLE": "Clip d’app no disponible",
+                "OPEN_IN_SAFARI": "Per utilitzar el clip d’app, obre l’enllaç al Safari.",
+                "OPEN_ON_IOS_DEVICE": "Per utilitzar el clip d’app, obre l’enllaç a l’iPhone o a l’iPad.",
+                "PREVIEW": "Previsualització del",
+                "TAP_TO_OPEN": "Per utilitzar el clip d’app, toca “Obrir” a la part superior de la pantalla.",
+                "UPDATE_IOS": "Per utilitzar el clip d’app, actualitza el sistema a l’iOS %@ o posterior.",
+                "UPDATE_IPADOS": "Per utilitzar el clip d’app, actualitza el sistema a l’iPadOS %@ o posterior.",
+                "VIEW_ON_APP_STORE": "Mostrar el clip d’app %@ a l’App Store"
+            },
+            "cs": {
+                "DEFAULT_REGION": "cz",
+                "APP_CLIP": "Klipu aplikace",
+                "APP_CLIP_PREVIEW": "Náhled klipu aplikace",
+                "NOT_AVAILABLE_TEXT": "Tento klip aplikace není k dispozici.",
+                "NOT_AVAILABLE_TITLE": "Klip aplikace není k dispozici",
+                "OPEN_IN_SAFARI": "Chcete‑li klip aplikace použít, otevřete tento odkaz v Safari.",
+                "OPEN_ON_IOS_DEVICE": "Chcete‑li klip aplikace použít, otevřete tento odkaz na iPhonu nebo iPadu.",
+                "PREVIEW": "Náhled",
+                "TAP_TO_OPEN": "Chcete‑li klip aplikace použít, klepněte na Otevřít u horního okraje obrazovky.",
+                "UPDATE_IOS": "Chcete‑li klip aplikace použít, aktualizujte iOS na verzi %@ nebo novější.",
+                "UPDATE_IPADOS": "Chcete‑li klip aplikace použít, aktualizujte iPadOS na verzi %@ nebo novější.",
+                "VIEW_ON_APP_STORE": "Zobrazit aplikaci %@ v App Storu"
+            },
+            "da": {
+                "DEFAULT_REGION": "dk",
+                "APP_CLIP": "Appklip",
+                "APP_CLIP_PREVIEW": "Eksempel på appklip",
+                "NOT_AVAILABLE_TEXT": "Dette appklip er ikke tilgængeligt.",
+                "NOT_AVAILABLE_TITLE": "Appklip ikke tilgængeligt",
+                "OPEN_IN_SAFARI": "Åbn dette link i Safari for at bruge dette appklip.",
+                "OPEN_ON_IOS_DEVICE": "Åbn dette link på iPhone eller iPad for at bruge dette appklip.",
+                "PREVIEW": "Eksempel på",
+                "TAP_TO_OPEN": "Tryk på Åbn øverst på skærmen for at bruge dette appklip.",
+                "UPDATE_IOS": "Opdater til iOS %@ eller en nyere version for at bruge dette appklip.",
+                "UPDATE_IPADOS": "Opdater til iPadOS %@ eller en nyere version for at bruge dette appklip.",
+                "VIEW_ON_APP_STORE": "Vis %@ i App Store"
+            },
+            "de": {
+                "DEFAULT_REGION": "de",
+                "APP_CLIP": "App Clip",
+                "APP_CLIP_PREVIEW": "App Clip-Vorschau",
+                "NOT_AVAILABLE_TEXT": "Dieser App Clip ist nicht verfügbar.",
+                "NOT_AVAILABLE_TITLE": "App-Clip nicht verfügbar",
+                "OPEN_IN_SAFARI": "Um diesen App Clip zu verwenden, öffne diesen Link in Safari.",
+                "OPEN_ON_IOS_DEVICE": "Um diesen App Clip zu verwenden, öffne diesen Link auf dem iPhone oder iPad.",
+                "PREVIEW": "Vorschau",
+                "TAP_TO_OPEN": "Um diesen App Clip zu verwenden, tippe oben auf dem Bildschirm auf „Öffnen“.",
+                "UPDATE_IOS": "Um diesen App Clip zu verwenden, aktualisiere auf iOS %@ oder neuer.",
+                "UPDATE_IPADOS": "Um diesen App Clip zu verwenden, aktualisiere auf iPadOS %@ oder neuer.",
+                "VIEW_ON_APP_STORE": "„%@“ im App Store zeigen"
+            },
+            "el": {
+                "DEFAULT_REGION": "gr",
+                "APP_CLIP": "Κλιπ εφαρμογής",
+                "APP_CLIP_PREVIEW": "Προεπισκόπηση κλιπ εφαρμογής",
+                "NOT_AVAILABLE_TEXT": "Αυτό το κλιπ εφαρμογής δεν είναι διαθέσιμο.",
+                "NOT_AVAILABLE_TITLE": "Μη διαθέσιμο κλιπ εφαρμογής",
+                "OPEN_IN_SAFARI": "Για να χρησιμοποιήσετε αυτό το κλιπ εφαρμογής, ανοίξτε αυτόν τον σύνδεσμο στο Safari.",
+                "OPEN_ON_IOS_DEVICE": "Για να χρησιμοποιήσετε αυτό το κλιπ εφαρμογής, ανοίξτε αυτόν τον σύνδεσμο σε iPhone ή iPad.",
+                "PREVIEW": "Προεπισκόπηση",
+                "TAP_TO_OPEN": "Για να χρησιμοποιήσετε αυτό το κλιπ εφαρμογής, αγγίξτε «Άνοιγμα» στο πάνω μέρος της οθόνης.",
+                "UPDATE_IOS": "Για να χρησιμοποιήσετε αυτό το κλιπ εφαρμογής, πραγματοποιήστε ενημέρωση στο iOS %@ ή μεταγενέστερη έκδοση.",
+                "UPDATE_IPADOS": "Για να χρησιμοποιήσετε αυτό το κλιπ εφαρμογής, πραγματοποιήστε ενημέρωση στο iPadOS %@ ή μεταγενέστερη έκδοση.",
+                "VIEW_ON_APP_STORE": "Προβολή «%@» στο App Store"
+            },
+            "en": {
+                "DEFAULT_REGION": "us",
+                "APP_CLIP": "App Clip",
+                "APP_CLIP_PREVIEW": "App Clip Preview",
+                "NOT_AVAILABLE_TEXT": "This App Clip is not available.",
+                "NOT_AVAILABLE_TITLE": "App Clip Not Available",
+                "OPEN_IN_SAFARI": "To use this App Clip, open this link in Safari.",
+                "OPEN_ON_IOS_DEVICE": "To use this App Clip, open this link on iPhone or iPad.",
+                "PREVIEW": "Preview",
+                "TAP_TO_OPEN": "To use this App Clip, tap Open at the top of the screen.",
+                "UPDATE_IOS": "To use this App Clip, update to iOS %@ or later.",
+                "UPDATE_IPADOS": "To use this App Clip, update to iPadOS %@ or later.",
+                "VIEW_ON_APP_STORE": "View %@ on the App Store"
+            },
+            "en_au": {
+                "DEFAULT_REGION": "au",
+                "APP_CLIP": "App Clip",
+                "APP_CLIP_PREVIEW": "App Clip Preview",
+                "NOT_AVAILABLE_TEXT": "This App Clip is not available.",
+                "NOT_AVAILABLE_TITLE": "App Clip Not Available",
+                "OPEN_IN_SAFARI": "To use this App Clip, open this link in Safari.",
+                "OPEN_ON_IOS_DEVICE": "To use this App Clip, open this link on iPhone or iPad.",
+                "PREVIEW": "Preview",
+                "TAP_TO_OPEN": "To use this App Clip, tap Open at the top of the screen.",
+                "UPDATE_IOS": "To use this App Clip, update to iOS %@ or later.",
+                "UPDATE_IPADOS": "To use this App Clip, update to iPadOS %@ or later.",
+                "VIEW_ON_APP_STORE": "View %@ on the App Store"
+            },
+            "en_gb": {
+                "DEFAULT_REGION": "gb",
+                "APP_CLIP": "App Clip",
+                "APP_CLIP_PREVIEW": "App Clip Preview",
+                "NOT_AVAILABLE_TEXT": "This App Clip is not available.",
+                "NOT_AVAILABLE_TITLE": "App Clip Not Available",
+                "OPEN_IN_SAFARI": "To use this App Clip, open this link in Safari.",
+                "OPEN_ON_IOS_DEVICE": "To use this App Clip, open this link on iPhone or iPad.",
+                "PREVIEW": "Preview",
+                "TAP_TO_OPEN": "To use this App Clip, tap Open at the top of the screen.",
+                "UPDATE_IOS": "To use this App Clip, update to iOS %@ or later.",
+                "UPDATE_IPADOS": "To use this App Clip, update to iPadOS %@ or later.",
+                "VIEW_ON_APP_STORE": "View %@ on the App Store"
+            },
+            "en_in": {
+                "DEFAULT_REGION": "in",
+                "APP_CLIP": "App Clip",
+                "APP_CLIP_PREVIEW": "App Clip Preview",
+                "NOT_AVAILABLE_TEXT": "This App Clip is not available.",
+                "NOT_AVAILABLE_TITLE": "App Clip Not Available",
+                "OPEN_IN_SAFARI": "To use this App Clip, open this link in Safari.",
+                "OPEN_ON_IOS_DEVICE": "To use this App Clip, open this link on iPhone or iPad.",
+                "PREVIEW": "Preview",
+                "TAP_TO_OPEN": "To use this App Clip, tap Open at the top of the screen.",
+                "UPDATE_IOS": "To use this App Clip, update to iOS %@ or later.",
+                "UPDATE_IPADOS": "To use this App Clip, update to iPadOS %@ or later.",
+                "VIEW_ON_APP_STORE": "View %@ on the App Store"
+            },
+            "es": {
+                "DEFAULT_REGION": "es",
+                "APP_CLIP": "Clip de app",
+                "APP_CLIP_PREVIEW": "Previsualización del clip de app",
+                "NOT_AVAILABLE_TEXT": "Este clip de app no está disponible.",
+                "NOT_AVAILABLE_TITLE": "Clip de app no disponible",
+                "OPEN_IN_SAFARI": "Para usar este clip de app, abre el enlace en Safari.",
+                "OPEN_ON_IOS_DEVICE": "Para usar este clip de app, abre el enlace en el iPhone o iPad.",
+                "PREVIEW": "Previsualización del",
+                "TAP_TO_OPEN": "Para usar este clip de app, toca Abrir en la parte superior de la pantalla.",
+                "UPDATE_IOS": "Para usar este clip de app, actualiza a iOS %@ o a una versión posterior.",
+                "UPDATE_IPADOS": "Para usar este clip de app, actualiza a iPadOS %@ o a una versión posterior.",
+                "VIEW_ON_APP_STORE": "Ver %@ en App Store"
+            },
+            "es_419": {
+                "DEFAULT_REGION": "mx",
+                "APP_CLIP": "App Clip",
+                "APP_CLIP_PREVIEW": "Vista previa del App Clip",
+                "NOT_AVAILABLE_TEXT": "Este App Clip no está disponible.",
+                "NOT_AVAILABLE_TITLE": "App Clip no disponible",
+                "OPEN_IN_SAFARI": "Para usar este App Clip, abre este enlace en Safari.",
+                "OPEN_ON_IOS_DEVICE": "Para usar este App Clip, abre este enlace en un iPhone o iPad.",
+                "PREVIEW": "Vista previa del",
+                "TAP_TO_OPEN": "Para usar este App Clip, toca Abrir en la parte superior de la pantalla.",
+                "UPDATE_IOS": "Para usar este App Clip, actualiza a iOS %@ o posterior.",
+                "UPDATE_IPADOS": "Para usar este App Clip, actualiza a iPadOS %@ o posterior.",
+                "VIEW_ON_APP_STORE": "Ver %@ en App Store"
+            },
+            "fi": {
+                "DEFAULT_REGION": "fi",
+                "APP_CLIP": "Appiklippi",
+                "APP_CLIP_PREVIEW": "Appiklipin esikatselu",
+                "NOT_AVAILABLE_TEXT": "Tämä appiklippi ei ole käytettävissä.",
+                "NOT_AVAILABLE_TITLE": "Appiklippi ei ole käytettävissä",
+                "OPEN_IN_SAFARI": "Avaa tämä linkki Safarissa, jotta voit käyttää tätä appiklippiä.",
+                "OPEN_ON_IOS_DEVICE": "Avaa tämä linkki iPhonessa tai iPadissa, jotta voit käyttää tätä appiklippiä.",
+                "PREVIEW": "Esikatselu",
+                "TAP_TO_OPEN": "Napauta näytön yläreunassa Avaa, jotta voit käyttää tätä appiklippiä.",
+                "UPDATE_IOS": "Päivitä iOS %@ -versioon, jotta voit käyttää tätä appiklippiä.",
+                "UPDATE_IPADOS": "Päivitä iPadOS %@ -versioon, jotta voit käyttää tätä appiklippiä.",
+                "VIEW_ON_APP_STORE": "Näytä %@ App Storessa"
+            },
+            "fr": {
+                "DEFAULT_REGION": "fr",
+                "APP_CLIP": "Extrait d’app",
+                "APP_CLIP_PREVIEW": "Aperçu de l’extrait d’app",
+                "NOT_AVAILABLE_TEXT": "Cet extrait d’app n’est pas disponible.",
+                "NOT_AVAILABLE_TITLE": "Extrait d’app non disponible",
+                "OPEN_IN_SAFARI": "Pour utiliser cet extrait d’app, ouvrez ce lien dans Safari.",
+                "OPEN_ON_IOS_DEVICE": "Pour utiliser cet extrait d’app, ouvrez ce lien sur votre iPhone ou iPad.",
+                "PREVIEW": "Aperçu de l’",
+                "TAP_TO_OPEN": "Pour utiliser cet extrait d’app, touchez Ouvrir en haut de l’écran.",
+                "UPDATE_IOS": "Pour utiliser cet extrait d’app, installez iOS %@ ou ultérieur.",
+                "UPDATE_IPADOS": "Pour utiliser cet extrait d’app, installez iPadOS %@ ou ultérieur.",
+                "VIEW_ON_APP_STORE": "Afficher %@ dans l’App Store"
+            },
+            "fr_ca": {
+                "DEFAULT_REGION": "ca",
+                "APP_CLIP": "Extrait d’app",
+                "APP_CLIP_PREVIEW": "Aperçu de l’extrait d’app",
+                "NOT_AVAILABLE_TEXT": "Cet extrait d’app n’est pas disponible.",
+                "NOT_AVAILABLE_TITLE": "Extrait d’app non disponible",
+                "OPEN_IN_SAFARI": "Pour utiliser cet extrait d’app, ouvrez ce lien dans Safari.",
+                "OPEN_ON_IOS_DEVICE": "Pour utiliser cet extrait d’app, ouvrez ce lien sur l’iPhone ou l’iPad.",
+                "PREVIEW": "Aperçu de l’",
+                "TAP_TO_OPEN": "Pour utiliser cet extrait d’app, touchez Ouvrir en haut de l’écran.",
+                "UPDATE_IOS": "Pour utiliser cet extrait d’app, effectuez la mise à jour vers iOS %@ ou une version ultérieure.",
+                "UPDATE_IPADOS": "Pour utiliser cet extrait d’app, effectuez la mise à jour vers iPadOS %@ ou une version ultérieure.",
+                "VIEW_ON_APP_STORE": "Afficher %@ dans l’App Store"
+            },
+            "he": {
+                "DEFAULT_REGION": "il",
+                "APP_CLIP": "יישום ברגע",
+                "APP_CLIP_PREVIEW": "תצוגה מקדימה של ״יישום ברגע״",
+                "NOT_AVAILABLE_TEXT": "״יישום ברגע״ זה אינו זמין.",
+                "NOT_AVAILABLE_TITLE": "״יישום ברגע״ אינו זמין",
+                "OPEN_IN_SAFARI": "כדי להשתמש ב״יישום ברגע״ זה, יש לפתוח את הקישור ב-Safari.",
+                "OPEN_ON_IOS_DEVICE": "כדי להשתמש ב״יישום ברגע״ זה, יש לפתוח את הקישור ב-iPhone או ב-iPad.",
+                "PREVIEW": "תצוגה מקדימה",
+                "TAP_TO_OPEN": "כדי להשתמש ב״יישום ברגע״ זה, יש להקיש לפתיחה בחלק העליון של המסך.",
+                "UPDATE_IOS": "כדי להשתמש ב״יישום ברגע״ זה, יש לעדכן לגירסת ⁨iOS %@⁩ ואילך.",
+                "UPDATE_IPADOS": "כדי להשתמש ב״יישום ברגע״ זה, יש לעדכן לגירסת ⁨iPadOS %@⁩ ואילך.",
+                "VIEW_ON_APP_STORE": "הצגת ״%@״ ב-App Store"
+            },
+            "hi": {
+                "DEFAULT_REGION": "in",
+                "APP_CLIP": "ऐप क्लिप",
+                "APP_CLIP_PREVIEW": "ऐप क्लिप प्रीव्यू",
+                "NOT_AVAILABLE_TEXT": "यह ऐप क्लिप उपलब्ध नहीं है।",
+                "NOT_AVAILABLE_TITLE": "ऐप क्लिप उपलब्ध नहीं है",
+                "OPEN_IN_SAFARI": "इस ऐप क्लिप का उपयोग करने के लिए इस लिंक को Safari में खोलें।",
+                "OPEN_ON_IOS_DEVICE": "इस ऐप क्लिप का उपयोग करने के लिए इस लिंक को iPhone या iPad पर खोलें।",
+                "PREVIEW": "प्रीव्यू",
+                "TAP_TO_OPEN": "इस ऐप क्लिप का उपयोग करने के लिए स्क्रीन के ऊपर “खोलें” पर टैप करें।",
+                "UPDATE_IOS": "इस ऐप क्लिप का उपयोग करने के लिए, iOS %@ या उसके बाद के संस्करण पर अपडेट करें।",
+                "UPDATE_IPADOS": "इस ऐप क्लिप का उपयोग करने के लिए, iPadOS %@ या उसके बाद के संस्करण पर अपडेट करें",
+                "VIEW_ON_APP_STORE": "App Store पर %@ देखें"
+            },
+            "hr": {
+                "DEFAULT_REGION": "hr",
+                "APP_CLIP": "Isječak aplikacije",
+                "APP_CLIP_PREVIEW": "Pregled isječka aplikacije",
+                "NOT_AVAILABLE_TEXT": "Ovaj isječak aplikacije nije dostupan.",
+                "NOT_AVAILABLE_TITLE": "Isječak aplikacije nije dostupan",
+                "OPEN_IN_SAFARI": "Za uporabu ovog isječka aplikacije otvorite ovaj link u Safariju.",
+                "OPEN_ON_IOS_DEVICE": "Za uporabu ovog isječka aplikacije otvorite ovaj link na iPhoneu ili iPadu.",
+                "PREVIEW": "Pregled",
+                "TAP_TO_OPEN": "Za uporabu ovog isječka aplikacije dodirnite Otvori na vrhu zaslona.",
+                "UPDATE_IOS": "Za uporabu ovog isječka aplikacije ažurirajte na iOS %@ ili noviji.",
+                "UPDATE_IPADOS": "Za uporabu ovog isječka aplikacije ažurirajte na iPadOS %@ ili noviji.",
+                "VIEW_ON_APP_STORE": "Prikaži %@ u App Storeu"
+            },
+            "hu": {
+                "DEFAULT_REGION": "hu",
+                "APP_CLIP": "Apprészlet",
+                "APP_CLIP_PREVIEW": "Apprészlet előnézete",
+                "NOT_AVAILABLE_TEXT": "Ez az apprészlet nem érhető el.",
+                "NOT_AVAILABLE_TITLE": "Az apprészlet nem érhető el",
+                "OPEN_IN_SAFARI": "Ennek az apprészletnek a használatához nyissa meg ezt a linket a Safariban.",
+                "OPEN_ON_IOS_DEVICE": "Ennek az apprészletnek a használatához nyissa meg ezt a linket iPhone-on vagy iPaden.",
+                "PREVIEW": "Előnézet",
+                "TAP_TO_OPEN": "Ennek az apprészletnek a használatához koppintson a Megnyitás lehetőségre a képernyő felső részén.",
+                "UPDATE_IOS": "Ennek az apprészletnek a használatához frissítsen iOS %@ vagy újabb rendszerre.",
+                "UPDATE_IPADOS": "Ennek az apprészletnek a használatához frissítsen iPadOS %@ vagy újabb rendszerre.",
+                "VIEW_ON_APP_STORE": "A(z) %@ megtekintése az App Store-ban"
+            },
+            "id": {
+                "DEFAULT_REGION": "id",
+                "APP_CLIP": "Cuplikan App",
+                "APP_CLIP_PREVIEW": "Pratinjau Cuplikan App",
+                "NOT_AVAILABLE_TEXT": "Cuplikan App ini tidak tersedia.",
+                "NOT_AVAILABLE_TITLE": "Cuplikan App Tidak Tersedia",
+                "OPEN_IN_SAFARI": "Untuk menggunakan Cuplikan App ini, buka tautan ini di Safari.",
+                "OPEN_ON_IOS_DEVICE": "Untuk menggunakan Cuplikan App ini, buka tautan ini di iPhone atau iPad.",
+                "PREVIEW": "Pratinjau",
+                "TAP_TO_OPEN": "Untuk menggunakan Cuplikan App ini, ketuk buka di bagian atas layar.",
+                "UPDATE_IOS": "Untuk menggunakan Cuplikan App ini, perbarui ke iOS %@ atau lebih baru.",
+                "UPDATE_IPADOS": "Untuk menggunakan Cuplikan App ini, perbarui ke iPadOS %@ atau lebih baru.",
+                "VIEW_ON_APP_STORE": "Lihat %@ di App Store"
+            },
+            "it": {
+                "DEFAULT_REGION": "it",
+                "APP_CLIP": "App clip",
+                "APP_CLIP_PREVIEW": "Anteprima app clip",
+                "NOT_AVAILABLE_TEXT": "Questa app clip non è disponibile.",
+                "NOT_AVAILABLE_TITLE": "App clip non disponibile",
+                "OPEN_IN_SAFARI": "Per utilizzare l’app clip, apri il link in Safari.",
+                "OPEN_ON_IOS_DEVICE": "Per utilizzare l’app clip, apri il link su iPhone o iPad.",
+                "PREVIEW": "Anteprima",
+                "TAP_TO_OPEN": "Per utilizzare l’app clip, tocca Apri in alto sullo schermo.",
+                "UPDATE_IOS": "Per utilizzare l’app clip, aggiorna ad iOS %@ o versioni successive.",
+                "UPDATE_IPADOS": "Per utilizzare l’app clip, aggiorna ad iPadOS %@ o versioni successive.",
+                "VIEW_ON_APP_STORE": "Vedi %@ su App Store"
+            },
+            "ja": {
+                "DEFAULT_REGION": "jp",
+                "APP_CLIP": "App Clip",
+                "APP_CLIP_PREVIEW": "App Clip プレビュー",
+                "NOT_AVAILABLE_TEXT": "この App Clip は使用できません。",
+                "NOT_AVAILABLE_TITLE": "App Clip は使用できません",
+                "OPEN_IN_SAFARI": "この App Clip を使用するには、このリンクを Safari で開いてください。",
+                "OPEN_ON_IOS_DEVICE": "この App Clip を使用するには、このリンクを iPhone または iPad で開いてください。",
+                "PREVIEW": "プレビュー",
+                "TAP_TO_OPEN": "この App Clip を使用するには、画面上部をタップして開いてください。",
+                "UPDATE_IOS": "この App Clip を使用するには、iOS %@ 以降にアップデートしてください。",
+                "UPDATE_IPADOS": "この App Clip を使用するには、iPadOS %@ 以降にアップデートしてください。",
+                "VIEW_ON_APP_STORE": "App Store で %@ を表示",
+            },
+            "kk": {
+                "DEFAULT_REGION": "kz",
+                "APP_CLIP": "Блиц қолданба",
+                "APP_CLIP_PREVIEW": "Блиц қолданбаны алдын ала көру",
+                "NOT_AVAILABLE_TEXT": "Бұл блиц қолданба қолжетімді емес.",
+                "NOT_AVAILABLE_TITLE": "Блиц қолданба қолжетімді емес",
+                "OPEN_IN_SAFARI": "Осы билц қолданбаны пайдалану үшін осы сілтемені Safari браузерінде ашыңыз.",
+                "OPEN_ON_IOS_DEVICE": "Осы блиц қолданбаны пайдалану үшін iPhone немесе iPad құрылғысында осы сілтемені ашыңыз.",
+                "PREVIEW": "Алдын ала көру",
+                "TAP_TO_OPEN": "Осы блиц қолданбаны пайдалану үшін экранның жоғарғы жағындағы ашу түймесін түртіңіз.",
+                "UPDATE_IOS": "Осы блиц қолданбаны пайдалану үшін iOS %@ немесе одан кейінгі нұсқасына дейін жаңартыңыз.",
+                "UPDATE_IPADOS": "Осы блиц қолданбаны пайдалану үшін iPadOS %@ немесе одан кейінгі нұсқасына дейін жаңартыңыз.",
+                "VIEW_ON_APP_STORE": "%@ қолданбасын App Store дүкенінде көру",
+            },
+            "ko": {
+                "DEFAULT_REGION": "kr",
+                "APP_CLIP": "앱 클립",
+                "APP_CLIP_PREVIEW": "앱 클립 미리보기",
+                "NOT_AVAILABLE_TEXT": "이 앱 클립을 사용할 수 없습니다.",
+                "NOT_AVAILABLE_TITLE": "앱 클립을 사용할 수 없음",
+                "OPEN_IN_SAFARI": "이 앱 클립을 사용하려면 Safari에서 이 링크를 여십시오.",
+                "OPEN_ON_IOS_DEVICE": "이 앱 클립을 사용하려면 iPhone 또는 iPad에서 이 링크를 여십시오.",
+                "PREVIEW": "미리보기",
+                "TAP_TO_OPEN": "이 앱 클립을 사용하려면 화면 상단을 탭하여 여십시오.",
+                "UPDATE_IOS": "이 앱 클립을 사용하려면 iOS %@ 이후 버전으로 업데이트하십시오.",
+                "UPDATE_IPADOS": "이 앱 클립을 사용하려면 iPadOS %@ 이후 버전으로 업데이트하십시오.",
+                "VIEW_ON_APP_STORE": "App Store 에서 %@ 보기",
+            },
+            "ms": {
+                "DEFAULT_REGION": "my",
+                "APP_CLIP": "Klip App",
+                "APP_CLIP_PREVIEW": "Pratonton Klip App",
+                "NOT_AVAILABLE_TEXT": "Klip App ini tidak tersedia.",
+                "NOT_AVAILABLE_TITLE": "Klip App Tidak Tersedia",
+                "OPEN_IN_SAFARI": "Untuk menggunakan Klip App ini, buka pautan ini dalam Safari.",
+                "OPEN_ON_IOS_DEVICE": "Untuk menggunakan Klip App ini, buka pautan ini pada iPhone atau iPad.",
+                "PREVIEW": "Pratonton",
+                "TAP_TO_OPEN": "Untuk menggunakan Klip App ini, ketik buka di bahagian atas skrin.",
+                "UPDATE_IOS": "Untuk menggunakan Klip App ini, kemas kini kepada iOS %@ atau lebih baharu.",
+                "UPDATE_IPADOS": "Untuk menggunakan Klip App ini, kemas kini kepada iPadOS %@ atau lebih baharu.",
+                "VIEW_ON_APP_STORE": "Lihat %@ di App Store",
+            },
+            "nl": {
+                "DEFAULT_REGION": "nl",
+                "APP_CLIP": "Appclip",
+                "APP_CLIP_PREVIEW": "Voorvertoning van appclip",
+                "NOT_AVAILABLE_TEXT": "Deze appclip is niet beschikbaar.",
+                "NOT_AVAILABLE_TITLE": "Appclip niet beschikbaar",
+                "OPEN_IN_SAFARI": "Om deze appclip te gebruiken, open je deze link in Safari.",
+                "OPEN_ON_IOS_DEVICE": "Om deze appclip te gebruiken, open je deze link op de iPhone of iPad.",
+                "PREVIEW": "Voorvertoning van",
+                "TAP_TO_OPEN": "Om deze appclip te gebruiken, tik je boven in het scherm op 'Open'.",
+                "UPDATE_IOS": "Om deze appclip te gebruiken, werk je bij naar iOS %@ of nieuwer.",
+                "UPDATE_IPADOS": "Om deze appclip te gebruiken, werk je bij naar iPadOS %@ of nieuwer.",
+                "VIEW_ON_APP_STORE": "Bekijk %@ in de App Store",
+            },
+            "no": {
+                "DEFAULT_REGION": "no",
+                "APP_CLIP": "Appklipp",
+                "APP_CLIP_PREVIEW": "Forhåndsvisning av appklipp",
+                "NOT_AVAILABLE_TEXT": "Appklippet er ikke tilgjengelig.",
+                "NOT_AVAILABLE_TITLE": "Nettklipp er ikke tilgjengelig",
+                "OPEN_IN_SAFARI": "Åpne denne lenken i Safari for å bruke appklippet.",
+                "OPEN_ON_IOS_DEVICE": "Åpne denne lenken på iPhone eller iPad for å bruke appklippet.",
+                "PREVIEW": "Forhåndsvisning av",
+                "TAP_TO_OPEN": "Trykk på Åpne på toppen av skjermen for å bruke appklippet.",
+                "UPDATE_IOS": "Oppdater til iOS %@ eller nyere for å bruke dette appklippet.",
+                "UPDATE_IPADOS": "Oppdater til iPadOS %@ eller nyere for å bruke dette appklippet.",
+                "VIEW_ON_APP_STORE": "Vis %@ i App Store",
+            },
+            "pl": {
+                "DEFAULT_REGION": "pl",
+                "APP_CLIP": "Wycinek aplikacji",
+                "APP_CLIP_PREVIEW": "Podgląd wycinka aplikacji",
+                "NOT_AVAILABLE_TEXT": "Ten wycinek aplikacji jest niedostępny.",
+                "NOT_AVAILABLE_TITLE": "Wycinek aplikacji niedostępny",
+                "OPEN_IN_SAFARI": "Aby użyć tego wycinka aplikacji, otwórz to łącze w Safari.",
+                "OPEN_ON_IOS_DEVICE": "Aby użyć tego wycinka aplikacji, otwórz to łącze na iPhonie lub iPadzie.",
+                "PREVIEW": "Podgląd",
+                "TAP_TO_OPEN": "Aby użyć tego wycinka aplikacji, stuknij w Otwórz u góry ekranu.",
+                "UPDATE_IOS": "Aby użyć tego wycinka aplikacji, uaktualnij urządzenie do systemu iOS %@ lub nowszego.",
+                "UPDATE_IPADOS": "Aby użyć tego wycinka aplikacji, uaktualnij urządzenie do systemu iPadOS %@ lub nowszego.",
+                "VIEW_ON_APP_STORE": "Zobacz %@ w App Store",
+            },
+            "pt_br": {
+                "DEFAULT_REGION": "br",
+                "APP_CLIP": "Clipe de App",
+                "APP_CLIP_PREVIEW": "Pré‑visualização do Clipe de App",
+                "NOT_AVAILABLE_TEXT": "Este Clipe de App não está disponível.",
+                "NOT_AVAILABLE_TITLE": "Clipe de App Não Disponível",
+                "OPEN_IN_SAFARI": "Para usar este Clipe de App, abra este link no Safari.",
+                "OPEN_ON_IOS_DEVICE": "Para usar este Clipe de App, abra este link no iPhone ou iPad.",
+                "PREVIEW": "Pré‑visualização do",
+                "TAP_TO_OPEN": "Para usar este Clipe de App, toque em abrir na parte superior da tela.",
+                "UPDATE_IOS": "Para usar este Clipe de App, atualize para o iOS %@ ou mais recente.",
+                "UPDATE_IPADOS": "Para usar este Clipe de App, atualize para o iPadOS %@ ou mais recente.",
+                "VIEW_ON_APP_STORE": "Ver %@ na App Store",
+            },
+            "pt_pt": {
+                "DEFAULT_REGION": "pt",
+                "APP_CLIP": "App Clip",
+                "APP_CLIP_PREVIEW": "Pré‑visualização do App Clip",
+                "NOT_AVAILABLE_TEXT": "Este App Clip não está disponível.",
+                "NOT_AVAILABLE_TITLE": "App Clip indisponível",
+                "OPEN_IN_SAFARI": "Para usar este App Clip, abra esta hiperligação no Safari.",
+                "OPEN_ON_IOS_DEVICE": "Para usar este App Clip, abra esta hiperligação no iPhone ou iPad.",
+                "PREVIEW": "Pré‑visualizar do",
+                "TAP_TO_OPEN": "Para usar este App Clip, toque em Abrir na parte superior do ecrã.",
+                "UPDATE_IOS": "Para usar este App Clip, atualize o dispositivo com o iOS %@ ou posterior.",
+                "UPDATE_IPADOS": "Para usar este App Clip, atualize o dispositivo com o iPadOS %@ ou posterior.",
+                "VIEW_ON_APP_STORE": "Ver %@ na App Store",
+            },
+            "ro": {
+                "DEFAULT_REGION": "ro",
+                "APP_CLIP": "App Clip",
+                "APP_CLIP_PREVIEW": "Previzualizare App Clip",
+                "NOT_AVAILABLE_TEXT": "Acest App Clip nu este disponibil.",
+                "NOT_AVAILABLE_TITLE": "App Clip indisponibil",
+                "OPEN_IN_SAFARI": "Pentru a utiliza acest App Clip, deschideți acest link în Safari.",
+                "OPEN_ON_IOS_DEVICE": "Pentru a utiliza acest App Clip, deschideți acest link pe iPhone sau iPad.",
+                "PREVIEW": "Previzualizare",
+                "TAP_TO_OPEN": "Pentru a utiliza acest App Clip, apăsați pe Deschideți în partea de sus a ecranului.",
+                "UPDATE_IOS": "Pentru a utiliza acest App Clip, actualizați la iOS %@ sau o versiune ulterioară.",
+                "UPDATE_IPADOS": "Pentru a utiliza acest App Clip, actualizați la iPadOS %@ sau o versiune ulterioară.",
+                "VIEW_ON_APP_STORE": "Vedeți %@ în App Store",
+            },
+            "ru": {
+                "DEFAULT_REGION": "ru",
+                "APP_CLIP": "Блиц-приложение",
+                "APP_CLIP_PREVIEW": "Предпросмотр блиц-приложения",
+                "NOT_AVAILABLE_TEXT": "Это блиц-приложение недоступно.",
+                "NOT_AVAILABLE_TITLE": "Блиц-приложение недоступно",
+                "OPEN_IN_SAFARI": "Чтобы использовать это блиц-приложение, откройте ссылку в Safari.",
+                "OPEN_ON_IOS_DEVICE": "Чтобы использовать это блиц-приложение, откройте ссылку на iPhone или iPad.",
+                "PREVIEW": "Предпросмотр",
+                "TAP_TO_OPEN": "Чтобы использовать это блиц-приложение, коснитесь «Открыть» вверху экрана.",
+                "UPDATE_IOS": "Чтобы использовать это блиц-приложение, установите обновление iOS %@ или новее.",
+                "UPDATE_IPADOS": "Чтобы использовать это блиц-приложение, установите обновление iPadOS %@ или новее.",
+                "VIEW_ON_APP_STORE": "Показать «%@» в App Store",
+            },
+            "sk": {
+                "DEFAULT_REGION": "sk",
+                "APP_CLIP": "App Clip",
+                "APP_CLIP_PREVIEW": "Náhľad app clipu",
+                "NOT_AVAILABLE_TEXT": "Tento app clip nie je k dispozícii.",
+                "NOT_AVAILABLE_TITLE": "App clip je nedostupný",
+                "OPEN_IN_SAFARI": "Ak chcete použiť tento app clip, otvorte odkaz v Safari.",
+                "OPEN_ON_IOS_DEVICE": "Ak chcete použiť tento app clip, otvorte odkaz na iPhone alebo iPade.",
+                "PREVIEW": "Náhľad",
+                "TAP_TO_OPEN": "Ak chcete použiť tento app clip, klepnite na Otvoriť navrchu obrazovky.",
+                "UPDATE_IOS": "Ak chcete použiť tento app clip, aktualizujte na iOS %@ alebo novší.",
+                "UPDATE_IPADOS": "Ak chcete použiť tento app clip, aktualizujte na iPadOS %@ alebo novší.",
+                "VIEW_ON_APP_STORE": "Zobraziť %@ v App Store",
+            },
+            "sv": {
+                "DEFAULT_REGION": "se",
+                "APP_CLIP": "Appklipp",
+                "APP_CLIP_PREVIEW": "Förhandsvisning av appklipp",
+                "NOT_AVAILABLE_TEXT": "Detta appklipp är inte tillgängligt.",
+                "NOT_AVAILABLE_TITLE": "Appklipp är inte tillgängligt",
+                "OPEN_IN_SAFARI": "Öppna länken i Safari om du vill använda detta appklipp.",
+                "OPEN_ON_IOS_DEVICE": "Öppna länken på iPhone eller iPad om du vill använda detta appklipp.",
+                "PREVIEW": "Förhandsvisning av",
+                "TAP_TO_OPEN": "Tryck på översta delen av skärmen om du vill använda detta appklipp.",
+                "UPDATE_IOS": "Om du vill använda detta appklipp måste du uppdatera till iOS %@ eller senare.",
+                "UPDATE_IPADOS": "Om du vill använda detta appklipp måste du uppdatera till iPadOS %@ eller senare.",
+                "VIEW_ON_APP_STORE": "Visa %@ i App Store",
+            },
+            "th": {
+                "DEFAULT_REGION": "th",
+                "APP_CLIP": "แอปคลิป",
+                "APP_CLIP_PREVIEW": "แสดงตัวอย่างแอปคลิป",
+                "NOT_AVAILABLE_TEXT": "ไม่มีแอปคลิป",
+                "NOT_AVAILABLE_TITLE": "ไม่มีแอปคลิป",
+                "OPEN_IN_SAFARI": "ในการใช้แอปคลิปนี้ ให้เปิดลิงก์นี้ใน Safari",
+                "OPEN_ON_IOS_DEVICE": "ในการใช้แอปคลิปนี้ ให้เปิดลิงก์นี้บน iPhone หรือ iPad",
+                "PREVIEW": "แสดงตัวอย่าง",
+                "TAP_TO_OPEN": "ในการใช้แอปคลิปนี้ ให้แตะเปิดที่ด้านบนของหน้าจอ",
+                "UPDATE_IOS": "ในการใช้แอปคลิปนี้ ให้อัปเดตเป็น iOS %@ ขึ้นไป",
+                "UPDATE_IPADOS": "ในการใช้แอปคลิปนี้ ให้อัปเดตเป็น iPadOS %@ ขึ้นไป",
+                "VIEW_ON_APP_STORE": "ดู %@ บน App Store",
+            },
+            "tr": {
+                "DEFAULT_REGION": "tr",
+                "APP_CLIP": "Uygulama Parçacığı",
+                "APP_CLIP_PREVIEW": "Uygulama Parçacığı Önizleme",
+                "NOT_AVAILABLE_TEXT": "Bu uygulama parçacığı kullanılamıyor.",
+                "NOT_AVAILABLE_TITLE": "Uygulama Parçacığı Kullanılamıyor",
+                "OPEN_IN_SAFARI": "Bu uygulama parçacığını kullanmak için bu bağlantıyı Safari’de açın.",
+                "OPEN_ON_IOS_DEVICE": "Bu uygulama parçacığını kullanmak için bu bağlantıyı iPhone’da veya iPad’de açın.",
+                "PREVIEW": "Önizleme",
+                "TAP_TO_OPEN": "Bu uygulama parçacığını kullanmak istiyorsanız ekranın en üstünde Aç’a dokunun.",
+                "UPDATE_IOS": "Bu uygulama parçacığını kullanmak için iOS %@ veya daha yenisine güncelleyin.",
+                "UPDATE_IPADOS": "Bu uygulama parçacığını kullanmak için iPadOS %@ veya daha yenisine güncelleyin.",
+                "VIEW_ON_APP_STORE": "%@ Uygulamasını App Store’da Görüntüle",
+            },
+            "uk": {
+                "DEFAULT_REGION": "ua",
+                "APP_CLIP": "фрагмента програми",
+                "APP_CLIP_PREVIEW": "Передогляд фрагмента програми",
+                "NOT_AVAILABLE_TEXT": "Цей фрагмент програми недоступний.",
+                "NOT_AVAILABLE_TITLE": "Фрагмент програми недоступний",
+                "OPEN_IN_SAFARI": "Щоб використовувати цей фрагмент програми, відкрийте це посилання в Safari.",
+                "OPEN_ON_IOS_DEVICE": "Щоб використовувати цей фрагмент програми, відкрийте це посилання на iPhone чи iPad.",
+                "PREVIEW": "Передогляд",
+                "TAP_TO_OPEN": "Щоб використовувати цей фрагмент програми, торкніть «Відкрити» біля верхнього краю екрана.",
+                "UPDATE_IOS": "Щоб використовувати цей фрагмент програми, оновіть ПЗ до iOS %@ чи новішої версії.",
+                "UPDATE_IPADOS": "Щоб використовувати цей фрагмент програми, оновіть ПЗ до iPadOS %@ чи новішої версії.",
+                "VIEW_ON_APP_STORE": "Переглянути %@ в App Store",
+            },
+            "vi": {
+                "DEFAULT_REGION": "vn",
+                "APP_CLIP": "Ứng dụng thu nhỏ",
+                "APP_CLIP_PREVIEW": "Xem trước ứng dụng thu nhỏ",
+                "NOT_AVAILABLE_TEXT": "Ứng dụng thu nhỏ này không khả dụng.",
+                "NOT_AVAILABLE_TITLE": "Ứng dụng thu nhỏ không khả dụng",
+                "OPEN_IN_SAFARI": "Để sử dụng ứng dụng thu nhỏ này, hãy mở liên kết này trong Safari.",
+                "OPEN_ON_IOS_DEVICE": "Để sử dụng ứng dụng thu nhỏ này, hãy mở liên kết này trên iPhone hoặc iPad.",
+                "PREVIEW": "Xem trước",
+                "TAP_TO_OPEN": "Để sử dụng ứng dụng thu nhỏ này, hãy chạm vào mở ở đầu màn hình.",
+                "UPDATE_IOS": "Để sử dụng ứng dụng thu nhỏ này, hãy cập nhật lên iOS %@ trở lên.",
+                "UPDATE_IPADOS": "Để sử dụng ứng dụng thu nhỏ này, hãy cập nhật lên iPadOS %@ trở lên.",
+                "VIEW_ON_APP_STORE": "Xem %@ trên App Store",
+            },
+            "zh_cn": {
+                "DEFAULT_REGION": "cn",
+                "APP_CLIP": "轻 App",
+                "APP_CLIP_PREVIEW": "轻 App 预览",
+                "NOT_AVAILABLE_TEXT": "此轻 App 不可用。",
+                "NOT_AVAILABLE_TITLE": "轻 App 不可用",
+                "OPEN_IN_SAFARI": "若要使用此轻 App，请在 Safari 浏览器中打开此链接。",
+                "OPEN_ON_IOS_DEVICE": "若要使用此轻 App，请在 iPhone 或 iPad 上打开此链接。",
+                "PREVIEW": "预览",
+                "TAP_TO_OPEN": "若要使用此轻 App，请轻点屏幕顶部的打开。",
+                "UPDATE_IOS": "若要使用此轻 App，请更新至 iOS %@ 或更高版本。",
+                "UPDATE_IPADOS": "若要使用此轻 App，请更新至 iPadOS %@ 或更高版本。",
+                "VIEW_ON_APP_STORE": "在 App Store 中查看 “%@”",
+            },
+            "zh_hk": {
+                "DEFAULT_REGION": "hk",
+                "APP_CLIP": "輕巧版 App",
+                "APP_CLIP_PREVIEW": "輕巧版 App 預覽",
+                "NOT_AVAILABLE_TEXT": "無法使用此「輕巧版 App」。",
+                "NOT_AVAILABLE_TITLE": "無法使用輕巧版 App",
+                "OPEN_IN_SAFARI": "如要使用此「輕巧版 App」，請在 Safari 開啟此連結。",
+                "OPEN_ON_IOS_DEVICE": "如要使用此「輕巧版 App」，請在 iPhone 或 iPad 開啟此連結。",
+                "PREVIEW": "預覽",
+                "TAP_TO_OPEN": "如要使用此「輕巧版 App」，請在螢幕上方點一下以開啟。",
+                "UPDATE_IOS": "如要使用此「輕巧版 App」，請更新至 iOS %@ 或以上版本。",
+                "UPDATE_IPADOS": "如要使用此「輕巧版 App」，請更新至 iPadOS %@ 或以上版本。",
+                "VIEW_ON_APP_STORE": "在 App Store 中檢視「%@」",
+            },
+            "zh_tw": {
+                "DEFAULT_REGION": "tw",
+                "APP_CLIP": "輕巧 App",
+                "APP_CLIP_PREVIEW": "輕巧 App預覽",
+                "NOT_AVAILABLE_TEXT": "無法使用此輕巧 App。",
+                "NOT_AVAILABLE_TITLE": "無法使用輕巧 App",
+                "OPEN_IN_SAFARI": "若要使用此輕巧 App，請在 Safari 中打開此連結。",
+                "OPEN_ON_IOS_DEVICE": "若要使用此輕巧 App，請在 iPhone 或 iPad 上打開此連結。",
+                "PREVIEW": "預覽",
+                "TAP_TO_OPEN": "若要使用此輕巧 App，請在螢幕上方點一下來打開。",
+                "UPDATE_IOS": "若要使用此輕巧 App，請更新至 iOS %@ 或以上版本。",
+                "UPDATE_IPADOS": "若要使用此輕巧 App，請更新至 iPadOS %@ 或以上版本。",
+                "VIEW_ON_APP_STORE": "在 App Store 上檢視「%@」",
+            }
+        };
+
+        const timeZoneRegionMap = {
+            "Africa/Abidjan": "ci",
+            "Africa/Accra": "gh",
+            "Africa/Algiers": "dz",
+            "Africa/Bamako": "ml",
+            "Africa/Banjul": "gm",
+            "Africa/Bissau": "gw",
+            "Africa/Blantyre": "mw",
+            "Africa/Brazzaville": "cg",
+            "Africa/Cairo": "eg",
+            "Africa/Casablanca": "ma",
+            "Africa/Ceuta": "es",
+            "Africa/Dakar": "sn",
+            "Africa/Dar_es_Salaam": "tz",
+            "Africa/Douala": "cm",
+            "Africa/Freetown": "sl",
+            "Africa/Gaborone": "bw",
+            "Africa/Harare": "zw",
+            "Africa/Johannesburg": "za",
+            "Africa/Kampala": "ug",
+            "Africa/Kigali": "rw",
+            "Africa/Kinshasa": "cd",
+            "Africa/Lagos": "ng",
+            "Africa/Libreville": "ga",
+            "Africa/Luanda": "ao",
+            "Africa/Lubumbashi": "cd",
+            "Africa/Lusaka": "zm",
+            "Africa/Maputo": "mz",
+            "Africa/Mbabane": "sz",
+            "Africa/Monrovia": "lr",
+            "Africa/Nairobi": "ke",
+            "Africa/Ndjamena": "td",
+            "Africa/Niamey": "ne",
+            "Africa/Nouakchott": "mr",
+            "Africa/Ouagadougou": "bf",
+            "Africa/Porto-Novo": "bj",
+            "Africa/Sao_Tome": "st",
+            "Africa/Tripoli": "ly",
+            "Africa/Tunis": "tn",
+            "Africa/Windhoek": "na",
+            "America/Adak": "us",
+            "America/Anchorage": "us",
+            "America/Anguilla": "ai",
+            "America/Antigua": "ag",
+            "America/Araguaina": "br",
+            "America/Argentina/La_Rioja": "ar",
+            "America/Argentina/Rio_Gallegos": "ar",
+            "America/Argentina/Salta": "ar",
+            "America/Argentina/San_Juan": "ar",
+            "America/Argentina/San_Luis": "ar",
+            "America/Argentina/Tucuman": "ar",
+            "America/Argentina/Ushuaia": "ar",
+            "America/Asuncion": "py",
+            "America/Bahia": "br",
+            "America/Bahia_Banderas": "mx",
+            "America/Barbados": "bb",
+            "America/Belem": "br",
+            "America/Belize": "bz",
+            "America/Blanc-Sablon": "ca",
+            "America/Boa_Vista": "br",
+            "America/Bogota": "co",
+            "America/Boise": "us",
+            "America/Buenos_Aires": "ar",
+            "America/Cambridge_Bay": "ca",
+            "America/Campo_Grande": "br",
+            "America/Cancun": "mx",
+            "America/Caracas": "ve",
+            "America/Catamarca": "ar",
+            "America/Chicago": "us",
+            "America/Chihuahua": "mx",
+            "America/Ciudad_Juarez": "mx",
+            "America/Cordoba": "ar",
+            "America/Costa_Rica": "cr",
+            "America/Creston": "ca",
+            "America/Cuiaba": "br",
+            "America/Dawson": "ca",
+            "America/Dawson_Creek": "ca",
+            "America/Denver": "us",
+            "America/Detroit": "us",
+            "America/Dominica": "dm",
+            "America/Edmonton": "ca",
+            "America/Eirunepe": "br",
+            "America/El_Salvador": "sv",
+            "America/Fort_Nelson": "ca",
+            "America/Fortaleza": "br",
+            "America/Glace_Bay": "ca",
+            "America/Goose_Bay": "ca",
+            "America/Grenada": "gd",
+            "America/Guatemala": "gt",
+            "America/Guayaquil": "ec",
+            "America/Guyana": "gy",
+            "America/Halifax": "ca",
+            "America/Hermosillo": "mx",
+            "America/Indiana/Knox": "us",
+            "America/Indiana/Marengo": "us",
+            "America/Indiana/Petersburg": "us",
+            "America/Indiana/Tell_City": "us",
+            "America/Indiana/Vevay": "us",
+            "America/Indiana/Vincennes": "us",
+            "America/Indiana/Winamac": "us",
+            "America/Indianapolis": "us",
+            "America/Inuvik": "ca",
+            "America/Iqaluit": "ca",
+            "America/Jamaica": "jm",
+            "America/Jujuy": "ar",
+            "America/Juneau": "us",
+            "America/Kentucky/Monticello": "us",
+            "America/La_Paz": "bo",
+            "America/Lima": "pe",
+            "America/Los_Angeles": "us",
+            "America/Louisville": "us",
+            "America/Maceio": "br",
+            "America/Managua": "ni",
+            "America/Manaus": "br",
+            "America/Matamoros": "mx",
+            "America/Mazatlan": "mx",
+            "America/Mendoza": "ar",
+            "America/Menominee": "us",
+            "America/Merida": "mx",
+            "America/Metlakatla": "us",
+            "America/Mexico_City": "mx",
+            "America/Moncton": "ca",
+            "America/Monterrey": "mx",
+            "America/Montevideo": "uy",
+            "America/Montreal": "ca",
+            "America/Montserrat": "ms",
+            "America/Nassau": "bs",
+            "America/New_York": "us",
+            "America/Nipigon": "ca",
+            "America/Nome": "us",
+            "America/Noronha": "br",
+            "America/North_Dakota/Beulah": "us",
+            "America/North_Dakota/Center": "us",
+            "America/North_Dakota/New_Salem": "us",
+            "America/Ojinaga": "mx",
+            "America/Panama": "pa",
+            "America/Pangnirtung": "ca",
+            "America/Paramaribo": "sr",
+            "America/Phoenix": "us",
+            "America/Port_of_Spain": "tt",
+            "America/Porto_Velho": "br",
+            "America/Puerto_Rico": "us",
+            "America/Punta_Arenas": "cl",
+            "America/Rainy_River": "ca",
+            "America/Rankin_Inlet": "ca",
+            "America/Recife": "br",
+            "America/Regina": "ca",
+            "America/Resolute": "ca",
+            "America/Rio_Branco": "br",
+            "America/Santa_Isabel": "mx",
+            "America/Santarem": "br",
+            "America/Santiago": "cl",
+            "America/Santo_Domingo": "do",
+            "America/Sao_Paulo": "br",
+            "America/Sitka": "us",
+            "America/St_Johns": "ca",
+            "America/Swift_Current": "ca",
+            "America/Tegucigalpa": "hn",
+            "America/Thunder_Bay": "ca",
+            "America/Tijuana": "mx",
+            "America/Toronto": "ca",
+            "America/Tortola": "vg",
+            "America/Vancouver": "ca",
+            "America/Whitehorse": "ca",
+            "America/Winnipeg": "ca",
+            "America/Yakutat": "us",
+            "America/Yellowknife": "ca",
+            "Antarctica/Macquarie": "au",
+            "Arctic/Longyearbyen": "no",
+            "Asia/Aden": "ye",
+            "Asia/Almaty": "kz",
+            "Asia/Amman": "jo",
+            "Asia/Anadyr": "ru",
+            "Asia/Aqtau": "kz",
+            "Asia/Aqtobe": "kz",
+            "Asia/Ashgabat": "tm",
+            "Asia/Atyrau": "kz",
+            "Asia/Baghdad": "iq",
+            "Asia/Bahrain": "bh",
+            "Asia/Baku": "az",
+            "Asia/Bangkok": "th",
+            "Asia/Barnaul": "ru",
+            "Asia/Beirut": "lb",
+            "Asia/Bishkek": "kg",
+            "Asia/Calcutta": "in",
+            "Asia/Chita": "ru",
+            "Asia/Choibalsan": "mn",
+            "Asia/Colombo": "lk",
+            "Asia/Dubai": "ae",
+            "Asia/Dushanbe": "tj",
+            "Asia/Hong_Kong": "hk",
+            "Asia/Hovd": "mn",
+            "Asia/Irkutsk": "ru",
+            "Asia/Jakarta": "id",
+            "Asia/Jayapura": "id",
+            "Asia/Jerusalem": "il",
+            "Asia/Kabul": "af",
+            "Asia/Kamchatka": "ru",
+            "Asia/Karachi": "pk",
+            "Asia/Katmandu": "np",
+            "Asia/Khandyga": "ru",
+            "Asia/Krasnoyarsk": "ru",
+            "Asia/Kuala_Lumpur": "my",
+            "Asia/Kuching": "my",
+            "Asia/Kuwait": "kw",
+            "Asia/Macau": "mo",
+            "Asia/Magadan": "ru",
+            "Asia/Makassar": "id",
+            "Asia/Manila": "ph",
+            "Asia/Muscat": "om",
+            "Asia/Nicosia": "cy",
+            "Asia/Novokuznetsk": "ru",
+            "Asia/Novosibirsk": "ru",
+            "Asia/Omsk": "ru",
+            "Asia/Oral": "kz",
+            "Asia/Phnom_Penh": "kh",
+            "Asia/Pontianak": "id",
+            "Asia/Pyongyang": "kr",
+            "Asia/Qatar": "qa",
+            "Asia/Qostanay": "kz",
+            "Asia/Qyzylorda": "kz",
+            "Asia/Rangoon": "mm",
+            "Asia/Riyadh": "sa",
+            "Asia/Saigon": "vn",
+            "Asia/Sakhalin": "ru",
+            "Asia/Samarkand": "uz",
+            "Asia/Seoul": "kr",
+            "Asia/Shanghai": "cn",
+            "Asia/Singapore": "sg",
+            "Asia/Srednekolymsk": "ru",
+            "Asia/Taipei": "tw",
+            "Asia/Tashkent": "uz",
+            "Asia/Tbilisi": "ge",
+            "Asia/Thimphu": "bt",
+            "Asia/Tokyo": "jp",
+            "Asia/Tomsk": "ru",
+            "Asia/Ulaanbaatar": "mn",
+            "Asia/Urumqi": "cn",
+            "Asia/Ust-Nera": "ru",
+            "Asia/Vientiane": "la",
+            "Asia/Vladivostok": "ru",
+            "Asia/Yakutsk": "ru",
+            "Asia/Yekaterinburg": "ru",
+            "Asia/Yerevan": "am",
+            "Atlantic/Azores": "pt",
+            "Atlantic/Bermuda": "bm",
+            "Atlantic/Canary": "es",
+            "Atlantic/Cape_Verde": "cv",
+            "Atlantic/Madeira": "pt",
+            "Atlantic/Reykjavik": "is",
+            "Australia/Adelaide": "au",
+            "Australia/Brisbane": "au",
+            "Australia/Broken_Hill": "au",
+            "Australia/Currie": "au",
+            "Australia/Darwin": "au",
+            "Australia/Eucla": "au",
+            "Australia/Hobart": "au",
+            "Australia/Lindeman": "au",
+            "Australia/Lord_Howe": "au",
+            "Australia/Melbourne": "au",
+            "Australia/Perth": "au",
+            "Australia/Sydney": "au",
+            "Europe/Amsterdam": "nl",
+            "Europe/Astrakhan": "ru",
+            "Europe/Athens": "gr",
+            "Europe/Belgrade": "rs",
+            "Europe/Berlin": "de",
+            "Europe/Bratislava": "sk",
+            "Europe/Brussels": "be",
+            "Europe/Bucharest": "ro",
+            "Europe/Budapest": "hu",
+            "Europe/Busingen": "de",
+            "Europe/Chisinau": "md",
+            "Europe/Copenhagen": "dk",
+            "Europe/Dublin": "ie",
+            "Europe/Helsinki": "fi",
+            "Europe/Istanbul": "tr",
+            "Europe/Kaliningrad": "ru",
+            "Europe/Kiev": "ua",
+            "Europe/Kirov": "ru",
+            "Europe/Lisbon": "pt",
+            "Europe/Ljubljana": "si",
+            "Europe/London": "gb",
+            "Europe/Luxembourg": "lu",
+            "Europe/Madrid": "es",
+            "Europe/Malta": "mt",
+            "Europe/Minsk": "by",
+            "Europe/Moscow": "ru",
+            "Europe/Oslo": "no",
+            "Europe/Paris": "fr",
+            "Europe/Podgorica": "me",
+            "Europe/Prague": "cz",
+            "Europe/Riga": "lv",
+            "Europe/Rome": "it",
+            "Europe/Samara": "ru",
+            "Europe/Sarajevo": "ba",
+            "Europe/Saratov": "ru",
+            "Europe/Simferopol": "ru",
+            "Europe/Skopje": "mk",
+            "Europe/Sofia": "bg",
+            "Europe/Stockholm": "se",
+            "Europe/Tallinn": "ee",
+            "Europe/Tirane": "al",
+            "Europe/Ulyanovsk": "ru",
+            "Europe/Uzhgorod": "ua",
+            "Europe/Vienna": "at",
+            "Europe/Vilnius": "lt",
+            "Europe/Volgograd": "ru",
+            "Europe/Warsaw": "pl",
+            "Europe/Zagreb": "hr",
+            "Europe/Zaporozhye": "ua",
+            "Europe/Zurich": "ch",
+            "Indian/Antananarivo": "mg",
+            "Indian/Mahe": "sc",
+            "Indian/Maldives": "mv",
+            "Indian/Mauritius": "mu",
+            "Pacific/Auckland": "nz",
+            "Pacific/Bougainville": "pg",
+            "Pacific/Chatham": "nz",
+            "Pacific/Easter": "cl",
+            "Pacific/Efate": "vu",
+            "Pacific/Fiji": "fj",
+            "Pacific/Galapagos": "ec",
+            "Pacific/Guadalcanal": "sb",
+            "Pacific/Honolulu": "us",
+            "Pacific/Johnston": "us",
+            "Pacific/Kosrae": "fm",
+            "Pacific/Midway": "us",
+            "Pacific/Nauru": "nr",
+            "Pacific/Palau": "pw",
+            "Pacific/Ponape": "fm",
+            "Pacific/Port_Moresby": "pg",
+            "Pacific/Tongatapu": "to",
+            "Pacific/Truk": "fm",
+            "Pacific/Wake": "us",
+        }
+
+        function bestMatchedLanguage() {
+            var navigatorLanguage = navigator.language || navigator.userLanguage;
+            if (!navigatorLanguage) {
+                navigatorLanguage = "en";
+            }
+            if (overrideLanguage) {
+                navigatorLanguage = overrideLanguage;
+            }
+            const reformatted = navigatorLanguage.replace("-", "_").toLowerCase();
+            const exactMatch = allLocalizations[reformatted];
+            if (exactMatch) {
+                return reformatted;
+            }
+            const navigatorPrimaryLanguage = reformatted.split("_")[0];
+            const roughMatch = allLocalizations[navigatorPrimaryLanguage];
+            if (roughMatch) {
+                return navigatorPrimaryLanguage;
+            }
+            for (const languageKey in allLocalizations) {
+                const keyWithoutVariant = languageKey.split("_")[0];
+                if (keyWithoutVariant === navigatorPrimaryLanguage) {
+                    return languageKey;
+                }
+            }
+            if (overrideLanguage) {
+                overrideLanguage = null;
+                return bestMatchedLanguage();
+            }
+            return "en";
+        }
+
+        function bestMatchedRegion(language) {
+            if (overrideRegion) {
+                return overrideRegion;
+            }
+            if (!ignoreTimeZone && 'Intl' in window && 'DateTimeFormat' in Intl) {
+                const resolvedOptions = Intl.DateTimeFormat().resolvedOptions();
+                if ('timeZone' in resolvedOptions) {
+                    const timeZone = resolvedOptions.timeZone;
+                    if (timeZone) {
+                        const timeZoneRegion = timeZoneRegionMap[timeZone];
+                        if (timeZoneRegion) {
+                            return timeZoneRegion;
+                        }
+                    }
+                }
+            }
+            return allLocalizations[language]["DEFAULT_REGION"];
+        }
+
+        const rtlLanguages = ["ar", "he"];
+        const swppedTitleBarTextLanguages = ["bg", "ca", "cs", "da", "el", "es", "es_419", "fr", "fr_ca", "hr", "id", "it", "ms", "nl", "no", "pl", "pt_br", "pt_pt", "ro", "ru", "sk", "sv", "th", "uk", "vi"];
+        const currentLanguage = bestMatchedLanguage();
+        const currentRegion = bestMatchedRegion(currentLanguage);
+        const currentLocalization = allLocalizations[currentLanguage];
+        const isRTL = rtlLanguages.includes(currentLanguage);
+        if (isRTL) {
+            document.documentElement.setAttribute('dir', 'rtl');
+        }
+        document.documentElement.setAttribute('lang', currentLanguage);
+        const shouldSwapTitleBarText = swppedTitleBarTextLanguages.includes(currentLanguage);
+        const stringAppClip = currentLocalization["APP_CLIP"];
+        const stringPreview = currentLocalization["PREVIEW"];
+        const stringOpenInSafari = currentLocalization["OPEN_IN_SAFARI"];
+        const stringOpenOniOSDevice = currentLocalization["OPEN_ON_IOS_DEVICE"];
+        const stringUpdateiOS = currentLocalization["UPDATE_IOS"];
+        const stringUpdateiPadOS = currentLocalization["UPDATE_IPADOS"];
+        const stringTapToOpen = currentLocalization["TAP_TO_OPEN"];
+        const stringViewOnAppStore = currentLocalization["VIEW_ON_APP_STORE"];
+        const stringNotAvailableTitle = currentLocalization["NOT_AVAILABLE_TITLE"];
+        const stringNotAvailableText = currentLocalization["NOT_AVAILABLE_TEXT"];
+
+        const mobileSafariUASegments = ["Mozilla", "AppleWebKit", "Version", "Mobile", "Safari"];
+        const desktopSafariUASegments = ["Mozilla", "AppleWebKit", "Version", "Safari"];
+        const baseSupportedOS = "16.4";
+
+        const zF = "RYW1bH:zbYqieHmwch>>";
+        const zL = [[1761000325, 1776552325, "RnWidnWzJHW6TnijS3OqU3mLSmW7TUGPbVm{TX21dGqETU[Kb{WVUUCTVWStUluOb1WqUFOLNHWZRXmQbVqMWkGSbX[SMnW6ToCkN12qU3mLTmFxWUOXWniXW2[XZVmqe3mbXHi4TXqwfF67Z{KPWGW6UYqKNVyEToC[XGGqU3qGN16rSYeOSFG7UXqXPT6Le1h4SEmjcIqjOWeZPWSXOU[CZV2DWUCgT4O2VkO5cWiiWnmoMWmi[WmXUVF5RYOK[{J6V2iTRW96SWKSeHqIdoOwbm9{PIW5NUW7VHySZnGoSWmg[x>>"], [1776552325, 1792104325, "RnWidnWzJHW6TnijS3OqU3mLSmW7TUGPbVm{TX21dGqETU[Kb{WVUUCTVWStUluOb1WqUFOLNHWZRXmQbVqMWkGSbX[SMnW6ToCkN12qU3mLTmFxWUOXWniXW2[XZVmqe3mbXHi4TXqwfF67b4mOWFFxUYqKNVyEToC[XGGqU3qGN167XUGPWFm7UXqXPT62NXWQN2i1dk[NOEKmW2CHXnescUibeV:[N3N1bWWrfnSOcom[cHKVV3K3MWS2S2OgTVGCWYGqb3utMX2iOF6ZNnqgZUOoen:HVlSQe2eZWVeTS{CTex>>"], [1792104325, 1807656325, "RnWidnWzJHW6TnijS3OqU3mLSmW7TUGPbVm{TX21dGqETU[Kb{WVUUCTVWStUluOb1WqUFOLNHWZRXmQbVqMWkGSbX[SMnW6ToCkN12qU3mLTmFxWUOXWniXW2[XZVmqe3mbXHi4TXqwfF:FRUOPbmVzUYqKNVyEToC[XGGqU3qGN1:VTYiOSGG7UXqXPT6PR114PVe6cGmLeHWCfERzb3yuZUKk[4COSIR6WVhzXUi7U{GMOHiJOHqjT4GuOVGQXmeKSkSsXom2PFmwS1mtOGGWeW93UEeLNXOkU3mYSG[DU4S6RR>>"], [1807656325, 1823208325, "RnWidnWzJHW6TnijS3OqU3mLSmW7TUGPbVm{TX21dGqETU[Kb{WVUUCTVWStUluOb1WqUFOLNHWZRXmQbVqMWkGSbX[SMnW6ToCkN12qU3mLTmFxWUOXWniXW2[XZVmqe3mbXHi4TXqwfF:FTYqOblF1UYqKNVyEToC[XGGqU3qGOF2FZ{KPWGm7UXqXPT6gPIOWbFuCVG[xelmnPUOrVV[VN3OuNnmQW{d6SUKz[Vl2XUl5eVh4TkF1fnWkU39{RXl6TmKCPXGbcVmYZYC7cGWmemd{fEWkeFuNSHOn[n67dmSzRR>>"]];
+
+        function resolver(a, b) {
+            var result = '';
+            for (var i = 0; i < a.length; i++) {
+                result += String.fromCharCode((a[i].charCodeAt()) + b);
+            }
+            return result;
+        }
+
+        const titleBarContainer = document.getElementById("titleText");
+        const titleBarAppClipTitleElement = document.getElementById("titleBarAppClipTitle");
+        const titleBarAppClipPreviewSubtitleElement = document.getElementById("titleBarAppClipPreviewSubtitle");
+        titleBarAppClipTitleElement.innerText = stringAppClip;
+        titleBarAppClipPreviewSubtitleElement.innerText = stringPreview;
+
+        if (shouldSwapTitleBarText && titleBarContainer && titleBarAppClipTitleElement && titleBarAppClipPreviewSubtitleElement) {
+            titleBarContainer.insertBefore(titleBarAppClipPreviewSubtitleElement, titleBarAppClipTitleElement);
+        }
+
+        var metadata;
+        const shadedBox = document.getElementById("shadedBoxText");
+        const userAgent = navigator.userAgent;
+        const isiPhone = userAgent.match(/iPhone/i);
+        const isiPad = userAgent.match(/iPad/i) || (userAgent.match(/Macintosh/i) && navigator.maxTouchPoints > 1);
+        const isiOS = isiPhone || isiPad;
+        const isSafari = userAgentIsSafari(userAgent);
+        const isiOSSafari = (isiPhone || isiPad) && isSafari;
+        if (isiOSSafari) {
+            shadedBox.innerText = stringTapToOpen;
+        } else if (isiOS) {
+            shadedBox.innerText = stringOpenInSafari;
+        } else {
+            shadedBox.innerText = stringOpenOniOSDevice;
+        }
+
+        function showUnavailableText() {
+            document.getElementById("appClipNotAvailableTitle").innerText = stringNotAvailableText;
+            document.getElementById("app-clip-unavailable").style.display = 'flex';
+            document.title = stringNotAvailableTitle;
+
+            var meta = document.createElement('meta');
+            meta.name = "description";
+            meta.content = stringNotAvailableText;
+            document.getElementsByTagName('head')[0].appendChild(meta);
+        }
+
+        function arraysAreEqual(a1, a2) {
+            return JSON.stringify(a1) == JSON.stringify(a2);
+        }
+
+        function versionIsAtLeast(a, b) {
+            return a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }) >= 0;
+        }
+
+        function maxVersionBetween(a, b) {
+            if (versionIsAtLeast(a, b)) {
+                return a;
+            }
+            return b;
+        }
+
+        function getFirstSegment(entry) {
+            return entry.split("/")[0];
+        }
+
+        function userAgentIsSafari(agent) {
+            const agentWithoutBrackets = agent.replace(/\s*\([^)]*\)\s*/g, ' ');
+            const components = agentWithoutBrackets.split(" ");
+            const transformedComponents = components.map(getFirstSegment);
+            const isSafari = arraysAreEqual(transformedComponents, mobileSafariUASegments) || arraysAreEqual(transformedComponents, desktopSafariUASegments);
+            return isSafari;
+        }
+
+        function processDataArray() {
+            if (metadata === undefined) {
+                showUnavailableText();
+                return;
+            }
+            const attributes = metadata["attributes"];
+            const platformAttributes = attributes["platformAttributes"]["ios"];
+            if (platformAttributes === undefined) {
+                showUnavailableText();
+                return;
+            }
+            const deviceFamilies = attributes["deviceFamilies"];
+            const name = attributes["name"];
+            var subtitle = platformAttributes["subtitle"];
+            if (!subtitle) {
+                subtitle = "";
+            }
+            const artistName = attributes["artistName"];
+            const artworkURL = platformAttributes["artwork"]["url"];
+            const minimumOSVersion = platformAttributes["minimumOSVersion"];
+            if (isiOSSafari) {
+                const match = userAgent.match(/Version\/([\d.]+)/);
+                if (match) {
+                    const deviceOSVersion = match[1];
+                    const requiredOSVersion = maxVersionBetween(minimumOSVersion, baseSupportedOS);
+                    const isCompatible = versionIsAtLeast(deviceOSVersion, requiredOSVersion);
+                    if (!isCompatible) {
+                        const updateFormatString = isiPad ? stringUpdateiPadOS : stringUpdateiOS;
+                        shadedBox.innerText = updateFormatString.replace("%@", requiredOSVersion);
+                    }
+                }
+            }
+
+            var artworkURLBase = artworkURL.replace('{w}', '390');
+            artworkURLBase = artworkURLBase.replace('{h}', '0');
+            artworkURLBase = artworkURLBase.replace('{c}', 'w');
+            const artworkURLWebP = artworkURLBase.replace('{f}', 'webp');
+            const artworkURLJPG = artworkURLBase.replace('{f}', 'jpg');
+
+            const appURL = attributes["url"];
+            const developerID = metadata["relationships"]["developer"]["data"][0]["id"];
+            const develoeprURL = "https://apps.apple.com/developer/id" + developerID;
+
+            const iconElement = document.getElementById("appInformationIcon");
+            iconElement.src = artworkURLWebP;
+            iconElement.onerror = function () {
+                iconElement.onerror = null;
+                iconElement.src = artworkURLJPG;
+            }
+            document.getElementById("appInformationName").innerText = name;
+            document.getElementById("appInformationCaption").innerText = subtitle;
+            document.getElementById("appInformationDeveloperLink").innerText = artistName;
+            document.getElementById("appInformationDeveloperLink").href = develoeprURL;
+            const viewText = stringViewOnAppStore.replace("%@", name);
+            if (isRTL) {
+                document.getElementById("viewInAppStoreLink").innerText = "↗ " + viewText;
+            } else {
+                document.getElementById("viewInAppStoreLink").innerText = viewText + " ↗";
+            }
+            document.getElementById("appIconLink").href = appURL;
+            document.getElementById("viewInAppStoreLink").href = appURL;
+
+            document.getElementById("app-clip-preview-header").style.display = 'block';
+            document.getElementById("app-clip-preview-main").style.display = 'flex';
+            document.getElementById("app-clip-preview-footer").style.display = 'block';
+            document.title = name + " - " + stringAppClip + " " + stringPreview;
+        }
+
+        function parentAppBundleIDFromAppClipBundleID(appClipBundleID) {
+            var split = appClipBundleID.split(".");
+            split.pop();
+            return split.join(".");
+        }
+
+        if (appClipBundleID === undefined || appClipBundleID === null || appClipBundleID.trim().length === 0) {
+            processDataArray();
+        } else {
+            const cD = new Date();
+            const cS = Math.floor(cD.getTime() / 1000);
+            var lT;
+            for (let i = 0; i < zL.length; i++) {
+                const zLC = zL[i];
+                const zLS = zLC[0];
+                const zLE = zLC[1];
+                const zLT = zLC[2];
+                if (cS >= zLS && cS <= zLE) {
+                    lT = zLT;
+                    break;
+                }
+            }
+            if (lT) {
+                const parentAppBundleID = parentAppBundleIDFromAppClipBundleID(appClipBundleID);
+                const f = resolver(zF, -1);
+                const l = resolver(lT, -1);
+                var h = new Headers();
+                h.append(atob(f), atob(l));
+                fetch('https://amp-api.apps.apple.com/v1/catalog/' + currentRegion + '/apps?filter[bundleId]=' + parentAppBundleID + '&platform=iphone', {
+                    headers: h,
+                }).then(function (response) {
+                    const json = response.json();
+                    return json;
+                }).then(function (data) {
+                    metadata = data["data"][0];
+                    processDataArray();
+                }).catch(function (err) {
+                    processDataArray();
+                });
+            } else {
+                processDataArray();
+            }
+        }
+    </script>
+</body>
+
+</html>

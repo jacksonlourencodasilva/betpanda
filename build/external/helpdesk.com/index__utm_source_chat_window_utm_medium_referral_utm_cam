@@ -1,0 +1,2955 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+
+
+  <title>HelpDesk | AI Help Desk Software &amp; Ticketing System for Support Teams</title>
+  <meta name="description" content="HelpDesk.com software is a ticketing system you can use to manage customer communication in one smart place. Start for free. No credit card is required.">
+
+  
+  
+  
+  
+  <link rel="canonical" href="https://www.helpdesk.com/">
+
+
+  
+
+  <link rel="alternate" hreflang="en" href="https://www.helpdesk.com/" />
+  
+  <link rel="alternate" hreflang="x-default" href="https://www.helpdesk.com/" />
+  
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph":[{"@id":"https://www.text.com/#organization","@type":"Corporation","address":{"@type":"PostalAddress","addressCountry":"US","addressLocality":"Boston","addressRegion":"Massachusetts","postalCode":"02110","streetAddress":"101 Arch Street, 8th Floor"},"alternateName":["Text","Text HQ","LiveChat, Inc."],"areaServed":"Worldwide","brand":{"@id":"https://www.helpdesk.com/#brand"},"contactPoint":[{"@type":"ContactPoint","areaServed":"Worldwide","availableLanguage":["en"],"contactType":"customer support","email":"support@text.com"},{"@type":"ContactPoint","areaServed":"Worldwide","availableLanguage":["en"],"contactType":"sales","email":"sales@text.com"}],"description":"Text, Inc. develops AI-powered customer service software, including LiveChat, ChatBot, HelpDesk, KnowledgeBase, OpenWidget, and Text. Used by tens of thousands of businesses worldwide to automate support and turn service into revenue.","foundingDate":"2023","image":{"@id":"https://www.text.com/#logo"},"legalName":"Text, Inc.","logo":{"@id":"https://www.text.com/#logo","@type":"ImageObject","caption":"Text","contentUrl":"https://www.text.com/og_logo.png","height":150,"url":"https://www.text.com/og_logo.png","width":150},"name":"Text, Inc.","parentOrganization":{"@id":"https://investor.text.com/#parent","@type":"Corporation","address":{"@type":"PostalAddress","addressCountry":"PL","addressLocality":"Wrocław","addressRegion":"dolnośląskie","postalCode":"53-033","streetAddress":"Zwycięska 47"},"name":"Text S.A.","tickerSymbol":"WSE:TXT","url":"https://investor.text.com/"},"sameAs":["https://www.facebook.com/TextHQ/","https://www.instagram.com/text_hq/","https://www.linkedin.com/company/text/","https://x.com/text_hq","https://www.youtube.com/@Text_HQ","https://www.wikidata.org/wiki/Q6658155","https://en.wikipedia.org/wiki/Text_(company)"],"url":"https://www.text.com/"},{"@id":"https://www.helpdesk.com/#website","@type":"WebSite","alternateName":["HelpDesk.com","HelpDesk®","HelpDesk by Text"],"copyrightHolder":{"@id":"https://www.text.com/#organization"},"description":"HelpDesk is AI-powered ticketing software that helps support teams handle messages from many channels in one place. Trusted by 13,000+ customer success experts worldwide.","inLanguage":"en","name":"HelpDesk","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":{"@type":"EntryPoint","urlTemplate":"https://www.helpdesk.com/help/search/?query={search_term_string}"}},"publisher":{"@id":"https://www.text.com/#organization"},"url":"https://www.helpdesk.com/"},{"@id":"https://www.helpdesk.com/#software","@type":"WebApplication","aggregateRating":{"@id":"https://www.helpdesk.com/#rating","@type":"AggregateRating","bestRating":"5","ratingCount":"57","ratingValue":"4.6","reviewCount":"57","worstRating":"1"},"applicationCategory":"BusinessApplication","applicationSubCategory":"Help Desk Software","brand":{"@id":"https://www.helpdesk.com/#brand","@type":"Brand","description":"AI-powered ticketing software for customer service teams, by Text, Inc.","logo":{"@type":"ImageObject","caption":"HelpDesk","height":24,"url":"https://www.helpdesk.com/helpdesk-logo.svg","width":131},"name":"HelpDesk","sameAs":["https://www.facebook.com/helpdesktool","https://www.linkedin.com/company/helpdeskcom","https://x.com/helpdeskcom"],"url":"https://www.helpdesk.com/"},"description":"AI-powered ticketing software for customer service teams. HelpDesk gathers messages from email, contact forms, and social media in one shared inbox, automates routine work with rules and AI, and helps agents resolve up to 10x more cases. Trusted by 13,000+ support experts worldwide.","featureList":["Shared inbox for email, contact forms, and social channels in one ticketing system","Automations and workflows for ticket routing, assignment, and SLA enforcement","AI features: ticket summaries, text enhancements, language detection, similar tickets, tag suggestions","Teams, custom views, and role-based access for collaborative support","Custom domains, reply addresses, email templates, and custom fields","Reports on ticket volume, response time, resolution time, and CSAT","Marketplace integrations with LiveChat, ChatBot, HubSpot, GitHub, Salesforce, Jira, and more"],"image":{"@id":"https://www.helpdesk.com/#logo","@type":"ImageObject","caption":"HelpDesk","contentUrl":"https://www.helpdesk.com/og-image.jpg","height":630,"url":"https://www.helpdesk.com/og-image.jpg","width":1200},"name":"HelpDesk","offers":{"@id":"https://www.helpdesk.com/#offers","@type":"AggregateOffer","availability":"https://schema.org/InStock","category":"subscription","highPrice":59,"lowPrice":0,"offerCount":5,"offers":[{"@type":"Offer","availability":"https://schema.org/InStock","category":"free-trial","description":"14-day free trial of the HelpDesk Business plan, no credit card required.","eligibleDuration":{"@type":"QuantitativeValue","unitCode":"DAY","value":14},"name":"Free trial","price":0,"priceCurrency":"USD","url":"https://www.helpdesk.com/signup/"},{"@type":"Offer","availability":"https://schema.org/InStock","category":"subscription","description":"Team plan billed annually (save 15%). For growing teams with entry-level needs.","name":"Team (annual)","price":29,"priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","billingDuration":{"@type":"QuantitativeValue","unitCode":"MON","value":12},"price":29,"priceCurrency":"USD","referenceQuantity":{"@type":"QuantitativeValue","name":"per user / month","unitCode":"MON","value":1},"unitCode":"MON"},"url":"https://www.helpdesk.com/pricing/"},{"@type":"Offer","availability":"https://schema.org/InStock","category":"subscription","description":"Team plan billed monthly. For growing teams with entry-level needs.","name":"Team (monthly)","price":34,"priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":34,"priceCurrency":"USD","referenceQuantity":{"@type":"QuantitativeValue","name":"per user / month","unitCode":"MON","value":1},"unitCode":"MON"},"url":"https://www.helpdesk.com/pricing/"},{"@type":"Offer","availability":"https://schema.org/InStock","category":"subscription","description":"Business plan billed annually (save 15%). For businesses with multi-brand operations.","name":"Business (annual)","price":50,"priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","billingDuration":{"@type":"QuantitativeValue","unitCode":"MON","value":12},"price":50,"priceCurrency":"USD","referenceQuantity":{"@type":"QuantitativeValue","name":"per user / month","unitCode":"MON","value":1},"unitCode":"MON"},"url":"https://www.helpdesk.com/pricing/"},{"@type":"Offer","availability":"https://schema.org/InStock","category":"subscription","description":"Business plan billed monthly. For businesses with multi-brand operations.","name":"Business (monthly)","price":59,"priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":59,"priceCurrency":"USD","referenceQuantity":{"@type":"QuantitativeValue","name":"per user / month","unitCode":"MON","value":1},"unitCode":"MON"},"url":"https://www.helpdesk.com/pricing/"}],"priceCurrency":"USD","seller":{"@id":"https://www.text.com/#organization"},"url":"https://www.helpdesk.com/pricing/"},"operatingSystem":"Web Browser","provider":{"@id":"https://www.text.com/#organization"},"review":[{"@id":"https://www.helpdesk.com/#review-stephen-g","@type":"Review","author":{"@type":"Person","name":"Stephen G."},"publisher":{"@type":"Organization","name":"Capterra","url":"https://www.capterra.com/p/185973/HelpDesk/"},"reviewBody":"HelpDesk.com is very easy to get started with and is extremely affordable compared to other options.","reviewRating":{"@type":"Rating","bestRating":"5","ratingValue":"5","worstRating":"1"},"url":"https://www.helpdesk.com/help-desk-reviews/"},{"@id":"https://www.helpdesk.com/#review-michael-k","@type":"Review","author":{"@type":"Person","name":"Michael K."},"publisher":{"@type":"Organization","name":"GetApp","url":"https://www.getapp.com/"},"reviewBody":"We can manage all support tickets from one place. It gives us the opportunity to be more organized.","reviewRating":{"@type":"Rating","bestRating":"5","ratingValue":"5","worstRating":"1"},"url":"https://www.helpdesk.com/help-desk-reviews/"},{"@id":"https://www.helpdesk.com/#review-rahul-c","@type":"Review","author":{"@type":"Person","name":"Rahul C."},"publisher":{"@type":"Organization","name":"G2","url":"https://www.g2.com/products/helpdesk/reviews"},"reviewBody":"Resolve problems faster. Get real-time reports and insights. Ease for all users.","reviewRating":{"@type":"Rating","bestRating":"5","ratingValue":"5","worstRating":"1"},"url":"https://www.helpdesk.com/help-desk-reviews/"},{"@id":"https://www.helpdesk.com/#review-jason","@type":"Review","author":{"@type":"Person","name":"Jason"},"publisher":{"@type":"Organization","name":"Software Advice","url":"https://www.softwareadvice.com/"},"reviewBody":"Integration and customization are very easy. You can be up and running in no time.","reviewRating":{"@type":"Rating","bestRating":"5","ratingValue":"5","worstRating":"1"},"url":"https://www.helpdesk.com/help-desk-reviews/"},{"@id":"https://www.helpdesk.com/#review-anna-o","@type":"Review","author":{"@type":"Person","name":"Anna O."},"publisher":{"@type":"Organization","name":"GetApp","url":"https://www.getapp.com/"},"reviewBody":"You can create ticketing lists using defined filters or tags - it helps to manage tasks between teammates.","reviewRating":{"@type":"Rating","bestRating":"5","ratingValue":"5","worstRating":"1"},"url":"https://www.helpdesk.com/help-desk-reviews/"},{"@id":"https://www.helpdesk.com/#review-reshu-j","@type":"Review","author":{"@type":"Person","name":"Reshu J."},"publisher":{"@type":"Organization","name":"G2","url":"https://www.g2.com/products/helpdesk/reviews"},"reviewBody":"It is suitable for all companies regardless of company size whether it is small or large.","reviewRating":{"@type":"Rating","bestRating":"5","ratingValue":"5","worstRating":"1"},"url":"https://www.helpdesk.com/help-desk-reviews/"},{"@id":"https://www.helpdesk.com/#review-keegan-m","@type":"Review","author":{"@type":"Person","name":"Keegan M."},"publisher":{"@type":"Organization","name":"G2","url":"https://www.g2.com/products/helpdesk/reviews"},"reviewBody":"The most helpful features are the organizational tools, such as flagging tickets based on priority, dept etc... Tickets can also be assigned to individual users regardless of group and team.","reviewRating":{"@type":"Rating","bestRating":"5","ratingValue":"4","worstRating":"1"},"url":"https://www.helpdesk.com/help-desk-reviews/"},{"@id":"https://www.helpdesk.com/#review-chase","@type":"Review","author":{"@type":"Person","name":"Chase"},"publisher":{"@type":"Organization","name":"Software Advice","url":"https://www.softwareadvice.com/"},"reviewBody":"HelpDesk.com is easy to use and straight forward. It includes automations for sending messages.","reviewRating":{"@type":"Rating","bestRating":"5","ratingValue":"5","worstRating":"1"},"url":"https://www.helpdesk.com/help-desk-reviews/"},{"@id":"https://www.helpdesk.com/#review-maryna-n","@type":"Review","author":{"@type":"Person","name":"Maryna N."},"publisher":{"@type":"Organization","name":"Capterra","url":"https://www.capterra.com/p/185973/HelpDesk/"},"reviewBody":"We care about the individual approach to the customer, and HelpDesk.com supports us in this.","reviewRating":{"@type":"Rating","bestRating":"5","ratingValue":"5","worstRating":"1"},"url":"https://www.helpdesk.com/help-desk-reviews/"},{"@id":"https://www.helpdesk.com/#review-adam-w","@type":"Review","author":{"@type":"Person","name":"Adam W."},"publisher":{"@type":"Organization","name":"Capterra","url":"https://www.capterra.com/p/185973/HelpDesk/"},"reviewBody":"HelpDesk.com does exactly what it says on the tin, no fuss! It's simple and clean interface makes dealing with tickets a breeze.","reviewRating":{"@type":"Rating","bestRating":"5","ratingValue":"5","worstRating":"1"},"url":"https://www.helpdesk.com/help-desk-reviews/"}],"sameAs":["https://www.wikidata.org/wiki/Q125939905","https://www.g2.com/products/helpdesk/reviews","https://www.capterra.com/p/185973/HelpDesk/"],"screenshot":"https://www.helpdesk.com/og-image.jpg","url":"https://www.helpdesk.com/"},{"@id":"https://www.helpdesk.com/#webpage","@type":"WebPage","about":{"@id":"https://www.text.com/#organization"},"description":"HelpDesk.com software is a ticketing system you can use to manage customer communication in one smart place. Start for free. No credit card is required.","inLanguage":"en","isPartOf":{"@id":"https://www.helpdesk.com/#website"},"mainEntity":{"@id":"https://www.helpdesk.com/#software"},"name":"HelpDesk.com - The Best Help Desk Service \u0026 Ticketing Software","primaryImageOfPage":{"@id":"https://www.helpdesk.com/#logo"},"url":"https://www.helpdesk.com/"}]}
+</script>
+
+  
+
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+
+  
+
+  <link rel="icon" href="/favicon.ico">
+
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="HelpDesk | AI Help Desk Software &amp; Ticketing System for Support Teams" />
+  <meta property="og:description" content="HelpDesk.com software is a ticketing system you can use to manage customer communication in one smart place. Start for free. No credit card is required." />
+  <meta property="og:url" content="https://www.helpdesk.com/" />
+  <meta property="og:site_name" content="HelpDesk.com" />
+  
+  <meta property="og:logo" content="https://www.helpdesk.com/images/logo-helpdesk-150x150.87a928d3fae9be9862e4734876ed61b65ce437b506181b59bc2e1a8b3bcb2203.png" size="150x150" />
+  
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:description" content="HelpDesk.com software is a ticketing system you can use to manage customer communication in one smart place. Start for free. No credit card is required." />
+  <meta name="twitter:title" content="HelpDesk | AI Help Desk Software &amp; Ticketing System for Support Teams" />
+  <meta name="twitter:site" content="@helpdeskcom" />
+
+  
+        
+
+        
+
+        <meta property="og:image" content="https://www.helpdesk.com/og-image.09919dc80aff7f2cf5008456a04723b5eb2811d71a03e6d4c906a2279aeb03f9.jpg" />
+        <meta name="twitter:image" content="https://www.helpdesk.com/og-image.09919dc80aff7f2cf5008456a04723b5eb2811d71a03e6d4c906a2279aeb03f9.jpg" />
+      
+
+  
+    
+      <script type="text/javascript" src="https://cdn.livechatinc.com/partners/tracking/track.js" async></script>
+    
+  
+
+  
+    
+  <script type="text/javascript">
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window,document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+
+   fbq('init', '885316636354004');
+  fbq('track', 'PageView');
+</script>
+
+
+<noscript>
+ <img height="1" width="1"
+src="https://www.facebook.com/tr?id=885316636354004&ev=PageView
+&noscript=1"/>
+</noscript>
+
+    
+  
+
+  
+    
+    <script type="text/javascript" id="hs-script-loader" async defer src="//js-eu1.hs-scripts.com/26269451.js?businessUnitId=16211123"></script>
+    
+  
+
+  
+      
+      <script type="text/javascript">
+          (function(c,l,a,r,i,t,y){
+              c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+              t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+              y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+          })(window, document, "clarity", "script", "tfnc7d0k3c");
+      </script>
+      
+  
+
+  <script>
+
+    if ( typeof window.__PRERENDER_INJECTED === "undefined" ) {
+
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-T6GC7PD');
+
+    }
+
+    </script>
+
+  
+
+  
+    
+      <link rel="preload" as="style" href="/dist/css/main.82c5dd0c990b7738caa492def77c9ae0f37640b7d31645912e257a716f91f5bf.css">
+      <link rel="stylesheet" href="/dist/css/main.82c5dd0c990b7738caa492def77c9ae0f37640b7d31645912e257a716f91f5bf.css">
+    
+  
+
+  
+</head>
+
+
+<body data-branch="master">
+
+  
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T6GC7PD" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  
+    
+      <div class="b--u-py-1 u-bg-accent c-announcement u-hidden" data-controller="announcement" data-namespace="website-helpdesk">
+  <div class="o-container">
+    <p class="b--u-text-2xs b--u-text-black-800 u-maxw-6 u-flex u-items-center u-justify-center u-mx-auto u-mb-0 u-relative">
+      <svg class="u-basis-1 sm:u-basis-auto" width="21" height="21" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M6.5 2l2.3 2.4c.2.2.3.4.3.7v3c0 .5-.5 1-1 1H5a1 1 0 01-.7-.3L2 6.5a5 5 0 007 5.2 1 1 0 011.2.2l6 6a1.1 1.1 0 001.6-1.6l-6-6a1 1 0 01-.2-1.1A5 5 0 006.5 2zM4.2.8a7 7 0 019.6 8.7l5.5 5.5a3.1 3.1 0 11-4.4 4.4l-5.5-5.5A7 7 0 01.7 4.2a1 1 0 011.6-.3L5.5 7h1.6V5.5L3.9 2.3A1 1 0 014.2.7z" fill="#1B1B20"/></svg>
+      <span class="b--u-ml-1 u-basis-11 sm:u-basis-auto" data-announcement-target="message"></span>
+    </p>
+  </div>
+</div>
+    
+  
+
+  
+    
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+<aside
+  class="c-closed-report-bar"
+  aria-label="Closed Q1 2027 report"
+  data-controller="closed-report-bar"
+  data-storage-key="top-bar-dismissed:closed-q1-2027"
+>
+  <div class="c-closed-report-bar__content">
+    <p class="c-closed-report-bar__message b--u-text-sm u-mb-0">
+      <span class="c-closed-report-bar__cover" aria-hidden="true">
+        <picture>
+      <source
+        type="image/avif"
+        srcset="/top-bar/closed-report_hu_9ef1d6c5e58e14e9.avif 118w, /top-bar/closed-report_hu_404c1dc375bfbe0f.avif 236w"
+        sizes="118px"
+        width="118"
+        height="69"
+      />
+      <source
+        type="image/webp"
+        srcset="/top-bar/closed-report_hu_14b8f7eb0831cbe5.webp 118w, /top-bar/closed-report_hu_9643722683637fb4.webp 236w"
+        sizes="118px"
+        width="118"
+        height="69"
+      />
+      <img
+        src="/top-bar/closed-report_hu_65a37f955adbe225.png"
+        srcset="/top-bar/closed-report_hu_fb68d5e3dda4621e.png 118w, /top-bar/closed-report_hu_65a37f955adbe225.png 236w"
+        sizes="118px"
+        alt=""
+        width="118"
+        height="69"
+        loading="lazy" decoding="async"
+      />
+    </picture>
+      </span>
+      57% of support chats involve potential buyers. How many sales are you missing?
+      <a
+        href="https://www.text.com/closed/the-sales-you-missed/"
+        target="_blank"
+        rel="noopener"
+        class="c-closed-report-bar__cta b--u-text-sm u-text-underline u-text-nowrap"
+        data-controller="events"
+        data-events-event="button"
+        data-events-section="header"
+        data-events-content1="57% of support chats involve potential buyers. How many sales are you missing?"
+        data-events-content2="Read now"
+        data-action="click->events#send"
+        ><span class="u-font-medium">Read now</span><svg
+          class="c-closed-report-bar__external-icon"
+          xmlns="http://www.w3.org/2000/svg"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path d="M17 7l-10 10" />
+          <path d="M8 7l9 0l0 9" />
+        </svg></a
+      >
+    </p>
+  </div>
+  <button
+    class="c-closed-report-bar__close"
+    type="button"
+    aria-label="Dismiss announcement"
+    data-controller="events"
+    data-events-event="button"
+    data-events-section="header"
+    data-events-content1="57% of support chats involve potential buyers. How many sales are you missing?"
+    data-events-content2="Dismiss announcement"
+    data-action="click->events#send click->closed-report-bar#dismiss"
+  >
+    <span class="u-flex" aria-hidden="true"><svg class="c-icon" width="24" height="24" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+</svg></span>
+  </button>
+</aside>
+
+<script>
+  (() => {
+    const bar = document.currentScript.previousElementSibling;
+    try {
+      if (sessionStorage.getItem(bar.dataset.storageKey) === "1") {
+        bar.hidden = true;
+      }
+    } catch {}
+  })();
+</script>
+
+
+
+
+<div class="c-navbar u-border-b u-border-gray-900" data-controller="show">
+  
+  <div class="c-navbar__content">
+    <a href="/" class="c-navbar__logo" rel="noreferrer" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="HelpDesk logo" data-action="click->events#send"><img src="/helpdesk-logo.svg" alt="HelpDesk logo" width="103" height="42"></a>
+
+    <button class="c-navbar__button" aria-expanded="false" data-action="show#toggle">
+      <span data-show-target="content">Menu</span>
+      <span hidden data-show-target="content">Close</span>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 16" width="20" class="u-ml-xs">
+        <g fill="none" stroke="#1b1b20" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+          <path d="M1 3.5h15" class="c-navbar__button__bar" />
+          <path d="M1 8h15" class="c-navbar__button__bar" />
+          <path d="M1 12.5h15" class="c-navbar__button__bar" />
+        </g>
+      </svg>
+    </button>
+
+    <nav class="c-menu " data-controller="menu" data-show-target="content" data-show-toggle-class="v--active" hidden>
+      <ul>
+        <li data-menu-target="root">
+          <button class="c-menu__item v--top" data-menu-target="top">Product<span class="c-menu__arrow"><svg width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg"><defs/><path d="M12.67 6L8 10.67 3.33 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+          <div class="c-menu__sub">
+            <div class="c-menu__split v--three">
+              <div>
+                <ul>
+                  <li><a href="/ai/" rel="noreferrer" class="c-menu__item v--m-bold" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Product" data-events-content2="HelpDesk AI" data-action="click->events#send">AI helpdesk<br><small>AI-empowered ticketing</small></a></li>
+                  <li><a href="/features/" rel="noreferrer" class="c-menu__item v--m-bold" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Product" data-events-content2="Features" data-action="click->events#send">Features<br><small>Make the best use of HelpDesk.com</small></a></li>
+                  <li><a href="/case-study/" rel="noreferrer" class="c-menu__item v--m-bold" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Product" data-events-content2="Case Studies" data-action="click->events#send">Case Studies<br><small>Customer success stories</small></a></li>
+                </ul>
+              </div>
+              <div>
+                <p class="c-menu__header">Features loved by users</p>
+                <ul>
+                  <li><a href="/team-collaboration/" rel="noreferrer" class="c-menu__item" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Product" data-events-content2="Team Collaboration" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M17 20h5v-2a3 3 0 0 0-5.4-1.9M17 20l-.4-3.9M17 20H7m10 0v-2a5 5 0 0 0-.4-1.9m0 0a5 5 0 0 0-9.2 0M7 20H2v-2a3 3 0 0 1 5.4-1.9M7 20l.4-3.9M7 20v-2c0-.7.1-1.3.4-1.9M15 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm6 3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM7 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0z" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Team Collaboration</a></li>
+                  <li><a href="/features/#analytics" rel="noreferrer" class="c-menu__item" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Product" data-events-content2="Analytics" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg"><defs/><path d="M21 7l-8 8-4-4-6 6M13 7h8-8zm8 0v8-8z" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Analytics</a></li>
+                  <li><a href="/features/#communication" rel="noreferrer" class="c-menu__item" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Product" data-events-content2="Communication" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 10h0zm4 0h0zm4 0h0zm-7 6H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-5l-5 5v-5z" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Communication</a></li>
+                  <li><a href="/features/#multichannel-support" class="c-menu__item v--no-border" rel="noreferrer" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Product" data-events-content2="Multichannel Support" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 20h-4M4 8V4v4zm0-4h4-4zm0 0 5 5-5-5zm16 4V4v4zm0-4h-4 4zm0 0-5 5 5-5zM4 16v4-4zm0 4h4-4zm0 0 5-5-5 5zm16 0-5-5 5 5zm0 0v-4 4z" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Multichannel Support</a></li>
+                </ul>
+              </div>
+              <div>
+                <p class="c-menu__header u-hidden lg:u-block"></p>
+                <ul class="b--lg:u-pt-2.5">
+                  <li><a href="/features/ticket-management-functionality/" class="c-menu__item" rel="noreferrer" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Product" data-events-content2="Ticket Management" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 5v2-2zm0 6v2-2zm0 6v2-2zM5 5a2 2 0 0 0-2 2v3a2 2 0 1 1 0 4v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3a2 2 0 0 1 0-4V7a2 2 0 0 0-2-2H5z" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Ticket Management</a></li>
+                  <li><a href="/features/#automation" rel="noreferrer" class="c-menu__item" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Product" data-events-content2="Automation" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg"><defs/><path d="M4.58 9H4V4l.58 5zm0 0a8 8 0 0115.36 2M4.58 9H9m10.42 6H20v5l-.58-5zm0 0a8 8 0 01-15.36-2m15.36 2H15" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Automation</a></li>
+                  <li><a href="/features/#personalization" class="c-menu__item v--no-border" rel="noreferrer" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Product" data-events-content2="Personalization" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 6V4m0 2a2 2 0 0 0 0 4m0-4a2 2 0 0 1 0 4m0 0v10m-6-2a2 2 0 1 0 0-4m0 4a2 2 0 1 1 0-4m0 4v2m0-6V4m12 14a2 2 0 0 0 0-4m0 4a2 2 0 0 1 0-4m0 4v2m0-6V4" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Personalization</a></li>
+                </ul>
+              </div>
+            </div>
+            <a
+              href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token&amp;source_id=menu_cta_product_section&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.helpdesk.com%2F"
+              class="c-menu__foot-action v--only-desktop"
+              data-controller="track"
+              data-track-event="register_redirect"
+              data-track-source-id="menu_cta_product_section"
+              data-track-content1="Main navigation"
+              data-track-content2="Start a free 14-day trial (header - desktop - product menu)"
+              data-action="track#send"
+            >
+              Start a free 14-day trial<svg width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg"><defs/><path d="M14 8H2m7.33-4.67L14 8 9.33 3.33zM14 8l-4.67 4.67L14 8z" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </li>
+
+        
+        <li data-menu-target="root">
+          <a class="c-menu__item v--top" href="/pricing/" rel="noreferrer" data-menu-target="top" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Pricing" data-action="click->events#send">Pricing</a>
+        </li>
+
+        
+        <li data-menu-target="root">
+          <button class="c-menu__item v--top" data-menu-target="top">Solutions<span class="c-menu__arrow"><svg width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg"><defs/><path d="M12.67 6L8 10.67 3.33 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+          <div class="c-menu__sub">
+            <div class="c-menu__split">
+              <div>
+                <p class="c-menu__header">Solutions</p>
+                <ul>
+                  <li><a href="/web-help-desk/" rel="noreferrer" class="c-menu__item" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Solutions" data-events-content2="Web Help Desk" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.8 17 9 20l-1 1h8l-1-1-.8-3H9.8zM3 13h18H3zm2 4h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Web Help Desk</a></li>
+                  <li><a href="/help-desk-automation/" rel="noreferrer" class="c-menu__item" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Solutions" data-events-content2="Help Desk Automation" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg"><defs/><path d="M4.58 9H4V4l.58 5zm0 0a8 8 0 0115.36 2M4.58 9H9m10.42 6H20v5l-.58-5zm0 0a8 8 0 01-15.36-2m15.36 2H15" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Help Desk Automation</a></li>
+                  <li><a href="/help-desk-software-small-business/" rel="noreferrer" class="c-menu__item" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Solutions" data-events-content2="Small Business" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 21h4m5 0V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16h14zm0 0h2-2zm0 0h-5 5zM5 21H3h2zm0 0h5-5zM9 7h1-1zm0 4h1-1zm5-4h1-1zm0 4h1-1zm-4 10v-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5h-4z" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Small Business</a></li>
+                  <li><a href="/crm-ticketing-system/" rel="noreferrer" class="c-menu__item" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Solutions" data-events-content2="CRM Ticketing System" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 5v2-2zm0 6v2-2zm0 6v2-2zM5 5a2 2 0 0 0-2 2v3a2 2 0 1 1 0 4v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3a2 2 0 0 1 0-4V7a2 2 0 0 0-2-2H5z" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>CRM Ticketing System</a></li>
+                  <li><a href="/cloud/" rel="noreferrer" class="c-menu__item" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Solutions" data-events-content2="Cloud Help Desk" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
+</span>Cloud Help Desk</a></li>
+                </ul>
+              </div>
+              <div>
+                <p class="c-menu__header">Industries</p>
+                <ul>
+                  <li><a href="/it-help-desk/" rel="noreferrer" class="c-menu__item" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Solutions" data-events-content2="IT Help Desk" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="m10 20 4-16m4 4 4 4-4 4M6 16l-4-4 4-4" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>IT Help Desk</a></li>
+                  <li><a href="/saas-help-desk/" rel="noreferrer" class="c-menu__item v--no-border" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Solutions" data-events-content2="SaaS Help Desk" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_32_5910)">
+<path d="M18 5H6C4.34315 5 3 6.34315 3 8V16C3 17.6569 4.34315 19 6 19H18C19.6569 19 21 17.6569 21 16V8C21 6.34315 19.6569 5 18 5Z" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 10H21" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7 15H7.01" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11 15H13" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_32_5910">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>
+</span>SaaS Help Desk</a></li>
+                  <li><a href="/ecommerce/" rel="noreferrer" class="c-menu__item" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Solutions" data-events-content2="Retail / Ecommerce" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none"><path stroke="#1B1B20" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7c0-1.06087-.4214-2.07828-1.1716-2.82843C14.0783 3.42143 13.0609 3 12 3c-1.0609 0-2.07828.42143-2.82843 1.17157C8.42143 4.92172 8 5.93913 8 7v4M5 9h14l1 12H4L5 9Z"/></svg></span>Retail / Ecommerce</a></li>
+                  <li><a href="/sales/" rel="noreferrer" class="c-menu__item" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Solutions" data-events-content2="Sales" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none"><g stroke="#1B1B20" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" clip-path="url(#a)"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><path d="M13 3h-2a2 2 0 1 0 0 4h2a2 2 0 1 0 0-4ZM14 11h-2.5a1.5 1.5 0 1 0 0 3h1a1.5 1.5 0 1 1 0 3H10M12 10v1m0 6v1-1Z"/></g><defs><clipPath id="a"><path fill="#fff" d="M0 0h24v24H0z"/></clipPath></defs></svg></span>Sales</a></li>
+                  <li><a href="/industries/hr/" rel="noreferrer" class="c-menu__item v--no-border" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Solutions" data-events-content2="HR" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+</span>HR</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        
+        <li data-menu-target="root">
+          <button class="c-menu__item v--top" data-menu-target="top">Integrations<span class="c-menu__arrow"><svg width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg"><defs/><path d="M12.67 6L8 10.67 3.33 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+          <div class="c-menu__sub v--two">
+            <div class="c-menu__split">
+              <div>
+                <p class="c-menu__header">Top integrations</p>
+                <ul>
+                  <li><a href="/integrations/shopify/" class="c-menu__item u-flex u-items-center" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Integrations" data-events-content2="Shopify" data-action="click->events#send"><span class="c-menu__icon v--mobile u-inline-flex b--u-mr-1.5"><img src="/icons/bold/shopify-logo.svg" alt="" width="24" height="24" class="u-w-auto u-mx-0" loading="lazy"></span>Shopify</a></li>
+                  <li><a href="/integrations/webflow/" class="c-menu__item u-flex u-items-center" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Integrations" data-events-content2="Webflow" data-action="click->events#send"><span class="c-menu__icon v--mobile u-inline-flex b--u-mr-1.5"><img src="/icons/bold/webflow-logo.bfea761c1a0531d0ea8311cf132fa4fe16d179ac4532e400343de79323fd89c0.svg" alt="" width="24" height="24" class="u-w-auto u-mx-0" loading="lazy"></span>Webflow</a></li>
+                  <li><a href="/integrations/hubspot/" class="c-menu__item u-flex u-items-center" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Integrations" data-events-content2="HubSpot" data-action="click->events#send"><span class="c-menu__icon v--mobile u-inline-flex b--u-mr-1.5"><img src="/icons/bold/hubspot-logo.svg" alt="" width="24" height="24" class="u-w-auto u-mx-0" loading="lazy"></span>HubSpot</a></li>
+                  <li><a href="/help-desk-automation/" class="c-menu__item u-flex u-items-center" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Integrations" data-events-content2="Slack" data-action="click->events#send"><span class="c-menu__icon v--mobile u-inline-flex b--u-mr-1.5"><img src="/icons/bold/slack-logo.svg" alt="" width="24" height="24" class="u-w-auto u-mx-0" loading="lazy"></span>Slack</a></li>
+                </ul>
+              </div>
+              <div>
+                <p class="c-menu__header u-hidden lg:u-block"></p>
+                <ul class="b--lg:u-pt-2.5">
+                  <li><a href="/integrations/wordpress/" class="c-menu__item u-flex u-items-center" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Integrations" data-events-content2="WordPress" data-action="click->events#send"><span class="c-menu__icon v--mobile u-inline-flex b--u-mr-1.5"><img src="/icons/bold/wordpress.svg" alt="" width="24" height="24" class="u-w-auto u-mx-0" loading="lazy"></span>WordPress</a></li>
+                  <li><a href="/integrations/woocommerce/" class="c-menu__item u-flex u-items-center" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Integrations" data-events-content2="WooCommerce" data-action="click->events#send"><span class="c-menu__icon v--mobile u-inline-flex b--u-mr-1.5"><img src="/icons/bold/woocommerce-logo.svg" alt="" width="24" height="24" class="u-w-auto u-mx-0" loading="lazy"></span>WooCommerce</a></li>
+                  <li><a href="/integrations/salesforce/" class="c-menu__item u-flex u-items-center" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Integrations" data-events-content2="Salesforce" data-action="click->events#send"><span class="c-menu__icon v--mobile u-inline-flex b--u-mr-1.5"><img src="/icons/bold/salesforce-logo.svg" alt="" width="24" height="24" class="u-w-auto u-mx-0" loading="lazy"></span>Salesforce</a></li>
+                  <li><a href="/integrations/klaviyo/" class="c-menu__item u-flex u-items-center v--no-border" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Integrations" data-events-content2="Klaviyo" data-action="click->events#send"><span class="c-menu__icon v--mobile u-inline-flex b--u-mr-1.5"><img src="/icons/bold/klaviyo-logo.svg" alt="" width="24" height="24" class="u-w-auto u-mx-0" loading="lazy"></span>Klaviyo</a></li>
+                </ul>
+              </div>
+            </div>
+            <a href="/integrations/" class="c-menu__foot-action v--m-button" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Integrations" data-events-content2="Discover all integrations" data-action="click->events#send">Discover all integrations<svg width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg"><defs/><path d="M14 8H2m7.33-4.67L14 8 9.33 3.33zM14 8l-4.67 4.67L14 8z" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </li>
+
+        
+        <li data-menu-target="root">
+          <button class="c-menu__item v--top" data-menu-target="top">Resources<span class="c-menu__arrow"><svg width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg"><defs/><path d="M12.67 6L8 10.67 3.33 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+          <div class="c-menu__sub">
+            <div class="c-menu__split v--three">
+              <div>
+                <ul>
+                  <li><a href="/blog/" rel="noreferrer" class="c-menu__item v--m-bold" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Resources" data-events-content2="Blog" data-action="click->events#send">Blog<br><small>Redefine customer experience</small></a></li>
+                  <li><a href="/ai-email-generator/" rel="noreferrer" class="c-menu__item v--m-bold" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Resources" data-events-content2="AI Email Generator" data-action="click->events#send">AI Email Generator<br><small>Generate business emails</small></a></li>
+                  <li><a href="/free-contact-form/" rel="noreferrer" class="c-menu__item v--m-bold" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Resources" data-events-content2="Free Contact Form Builder" data-action="click->events#send">Free Contact Form Builder<br><small>Use contact form generator</small></a></li>
+                </ul>
+              </div>
+              <div>
+                <p class="c-menu__header">Essentials</p>
+                <ul>
+                  <li><a href="/help/" rel="noreferrer" class="c-menu__item" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Resources" data-events-content2="Help Center" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 16a4 4 0 100-8 4 4 0 000 8z" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 21a9 9 0 100-18 9 9 0 000 18zM15 15l3.4 3.4M9 15l-3.4 3.4M5.6 5.6L9 9M18.4 5.6L15 9" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Help Center</a></li>
+                  <li><a href="https://www.text.com/partners/?internal_campaign=top_navigation" class="c-menu__item" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Resources" data-events-content2="Partner Program" data-action="click->events#send" target="_blank"><span class="c-menu__icon v--mobile b--lg:u-mrn-0.5"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_28_5606)">
+<path d="M12.0001 17.75L5.82808 20.995L7.00708 14.122L2.00708 9.25501L8.90708 8.25501L11.9931 2.00201L15.0791 8.25501L21.9791 9.25501L16.9791 14.122L18.1581 20.995L12.0001 17.75Z" stroke="#1B1B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_28_5606">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>
+</span>Partner Program</a></li>
+                  <li><a href="https://www.text.com/partners/find-a-partner/?internal_campaign=top_navigation" class="c-menu__item v--single-color" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Resources" data-events-content2="Find a Partner" data-action="click->events#send" target="_blank"><span class="c-menu__icon v--mobile b--lg:u-mrn-0.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none">
+  <g stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <path d="M8 7a4 4 0 1 0 8 0 4 4 0 0 0-8 0M6 21v-2a4 4 0 0 1 4-4h1m3 2.5a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0m4.5 2L21 22"/>
+  </g>
+</svg>
+</span>Find a Partner</a></li>
+                </ul>
+              </div>
+              <div>
+                <p class="c-menu__header">Developers</p>
+                <ul>
+                  <li><a href="https://platform.text.com/resource-center/updates/helpdesk-build-apps-in-developer-console" class="c-menu__item" target="_blank" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Resources" data-events-content2="Developer Program" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none"><g stroke="#1B1B20" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" clip-path="url(#l)"><path d="M9 12h6M12 9v6M6 19a2 2 0 0 1-2-2v-4l-1-1 1-1V7a2 2 0 0 1 2-2M18 19a2 2 0 0 0 2-2v-4l1-1-1-1V7a2 2 0 0 0-2-2"/></g><defs><clipPath id="a"><path fill="#fff" d="M0 0h24v24H0z"/></clipPath></defs></svg></span>Developer Program</a></li>
+                  <li><a href="https://api.helpdesk.com/docs" class="c-menu__item" target="_blank" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Resources" data-events-content2="API & Developers" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>API & Developers</a></li>
+                  <li><a href="https://status.helpdesk.com/" class="c-menu__item v--no-border" target="_blank" data-controller="events" data-events-event="navigation" data-events-section="header" data-events-content1="Resources" data-events-content2="System Status" data-action="click->events#send"><span class="c-menu__icon v--mobile"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>System Status</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+      <div class="v--only-mobile u-p-lg u-mt-auto u-mb-0">
+        <div>
+  <div class="u-maxw-4 u-mx-auto u-w-full u-maxw-4">
+    <a
+      href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token&amp;source_id=header_cta_mobile_menu&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.helpdesk.com%2F"
+      class="c-btn v--signup u-inline-flex u-items-center u-justify-center u-w-full u-py-md u-px-xl u-text-pretty"
+      data-controller="events"
+      data-events-event="button register_redirect"
+      data-events-action="click"
+      
+      data-events-content2="Start free trial"
+      data-events-source-id="header_cta_mobile_menu"
+      data-action="click->events#send"
+    >Start free trial</a>
+  </div>
+</div>
+
+        <p class="u-text-center"><a href="https://accounts.livechat.com/signin?client_id=82837eac-ff5e-45ca-bce1-00011acf925c&amp;response_type=token&amp;redirect_uri=https%3A%2F%2Fapp.helpdesk.com&amp;source_type=website&amp;source_id=header_login&amp;source_url=https%3A%2F%2Fwww.helpdesk.com%2F">Already a customer? <span class="u-text-primary">Log in</span></a></p>
+      </div>
+    </nav>
+
+    <div class="c-navbar__actions">
+      <a href="https://accounts.livechat.com/signin?client_id=82837eac-ff5e-45ca-bce1-00011acf925c&amp;response_type=token&amp;redirect_uri=https%3A%2F%2Fapp.helpdesk.com&amp;source_type=website&amp;source_id=header_login&amp;source_url=https%3A%2F%2Fwww.helpdesk.com%2F" class="c-btn v--secondary v--sm u-border-white hover:u-bg-gray-900 hover:u-border-gray-900 hover:u-text-black">Log in</a>
+      <a
+        href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token&amp;source_id=header_cta&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.helpdesk.com%2F"
+        class='c-btn v--signup v--sm'
+        data-controller="track"
+        data-track-event="register_redirect"
+        data-track-source-id="header_cta"
+        data-track-content1="Main navigation"
+        data-track-content2="Sign up free (header - button)"
+        data-action="track#send">Sign up free</a>
+    </div>
+
+    
+
+  </div>
+</div>
+
+
+
+  
+
+  
+  <div class="o-wrapper">
+      
+<section class="o-container-xl b--md:u-mb-6 b--md:u-mb-10">
+  <div class="b--o-grid b--o-grid--1 b--lg:o-grid--2 b--u-pt-4 b--md:u-pt-6 b--u-pb-6 b--md:u-pb-10 b--lg:u-pb-12 u-items-center"> 
+    <div class="u-flex u-flex-col u-justify-center">
+      <div class="u-flex u-flex-row u-flex-wrap u-justify-center md:u-justify-start">
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <p class="u-inline-flex u-items-center b--u-text-black b--u-text-sm b--u-text-bold b--u-bg-green-50 b--u-pt-0.5 b--u-pb-0.5 b--u-pr-2 b--u-pl-0.5 b--u-rounded-40 u-ml-auto lg:u-ml-0 u-mr-auto b--lg:u-mr-2 u-w-fit" style="border-radius: 40px;">
+          <span>
+            
+              <img src="/icons/check.9f62cc5d79ec06d4b3b2b79b2905c84df608eb81fc36bff1871c6336264dd874.svg" alt="" width="18" height="18" class="u-w-auto" style="max-width:18px; margin-right:6px;">
+            
+          </span>
+          Data security and SOC2
+        </p>
+
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <p class="u-inline-flex u-items-center b--u-text-black b--u-text-sm b--u-text-bold b--u-bg-green-50 b--u-pt-0.5 b--u-pb-0.5 b--u-pr-2 b--u-pl-0.5 b--u-rounded-40 u-hidden xl:u-inline-flex u-ml-auto lg:u-ml-0 u-mr-auto b--lg:u-mr-2 u-w-fit" style="border-radius: 40px;">
+          <span>
+            
+              <img src="/icons/check.9f62cc5d79ec06d4b3b2b79b2905c84df608eb81fc36bff1871c6336264dd874.svg" alt="" width="18" height="18" class="u-w-auto" style="max-width:18px; margin-right:6px;">
+            
+          </span>
+          24/7/365 support
+        </p>
+
+      </div>
+      <h1 class="b--u-text-3xl b--u-text-medium u-text-center lg:u-text-left b--u-mr-3 u-text-balance"><span class="b--u-text-green-400 u-mb-0 u-pb-0">Handle 10x more</span> support cases with&nbsp;HelpDesk</h1>
+      <ul class="u-mx-auto u-px-auto lg:u-ml-0 b--lg:u-pl-2 u-text-left u-mt-0 b--u-text-lg b--u-mb-3">
+        <li class="b--u-mb-2">Email, live chat, Messenger, and SMS in one inbox</li>
+        <li class="b--u-mb-2">60% quicker response time with automation and AI</li>
+        <li class="b--md:u-mb-2">AI tools for writing, routing, and resolving cases</li>
+      </ul>
+      <div class="u-w-fit u-mx-auto lg:u-ml-0">
+        <div class="u-text-center u-block md:u-hidden">
+          
+          <a href="https://accounts.livechat.com/signup?source_id=hero-mobile&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.helpdesk.com%2F&amp;client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token" class="c-btn v--signup u-w-full" data-controller="events" data-events-event="button register_redirect" data-events-content1="Handle 10x more support cases with HelpDesk" data-events-content2="Sign up for free" data-events-source-id="hero-mobile" data-action="click->events#send">Sign up for free</a>
+
+        </div>
+        <div class="u-hidden md:u-block">
+          <div class="u-flex u-flex-row u-justify-center lg:u-justify-start">
+            
+            <a href="https://accounts.livechat.com/signup?source_id=hero-button&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.helpdesk.com%2F&amp;client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token" class="c-btn v--signup u-w-full" data-controller="events" data-events-event="button register_redirect" data-events-content1="Handle 10x more support cases with HelpDesk" data-events-content2="Sign up for free" data-events-source-id="hero-button" data-action="click->events#send">Sign up for free</a>
+
+          </div>
+        </div>
+        <p class="u-text-center lg:u-text-left b--u-text-base b--u-mt-2">
+          
+          <span class="u-inline-block b--u-mr-2 b--xl:u-mr-3">
+            <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" class="b--u-mr-0.5">
+              <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor"/>
+            </svg>
+          Free 14-day trial
+        </span>
+        
+        
+          <span class="u-inline-block">
+            <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" class="b--u-mr-0.5">
+              <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor" />
+            </svg>
+          Cancel anytime
+        </span>
+        
+        
+        </p>
+
+      </div>
+    </div>
+    <div>
+      <img src="/homepage-hero_hu_69067d0100034faf.fc4f91d6309310a59ec1d8e995e7ffe4f85e45c10674a3e177f6ab6b12ca6804.webp" srcset="/homepage-hero_hu_e32a3d66f6311d5c.webp 360w, /homepage-hero_hu_ed8bb84d32593bb9.webp 750w, /homepage-hero_hu_eb4ad8bba743f9c1.webp 1140w, /homepage-hero_hu_6b26c5a27a254718.webp 1530w, /homepage-hero_hu_69067d0100034faf.webp 1920w" alt="HelpDesk.com ticket inbox showing AI-assisted support with 1,482 tickets, priority filtering, and multichannel views"   class="u-maxw-7 lg:u-ml-0" width="640" height="560"     >
+
+    </div>
+  </div>
+  <div class="b--u-mb-12"><div class="hd-trusted-brands u-text-center">
+  <p class="hd-trusted-brands__title u-m-0 u-mb-xl u-text-gray-100">Text products are trusted by <strong>35,000+ leading brands</strong></p><div class="hd-trusted-brands__ticker u-block lg:u-hidden">
+    <div class="hd-brands-ticker__track"><div class="hd-brands-ticker__item"><img src="/logotypes/logotype-toyota.svg" alt="Toyota"></div><div class="hd-brands-ticker__item"><img src="/logotypes/logotype-sp-global.svg" alt="S&amp;P Global"></div><div class="hd-brands-ticker__item"><img src="/logotypes/logotype-unilever.svg" alt="Unilever"></div><div class="hd-brands-ticker__item"><img src="/logotypes/logotype-paypal.svg" alt="PayPal"></div><div class="hd-brands-ticker__item"><img src="/logotypes/logotype-motorola-solutions.svg" alt="Motorola Solutions"></div><div class="hd-brands-ticker__item"><img src="/logotypes/logotype-adobe.svg" alt="Adobe"></div><div class="hd-brands-ticker__item"><img src="/logotypes/logotype-huawei.svg" alt="Huawei"></div><div class="hd-brands-ticker__item"><img src="/logotypes/logotype-kpmg.svg" alt="KPMG"></div><div class="hd-brands-ticker__item"><img src="/logotypes/logotype-hyundai.svg" alt="Hyundai"></div><div class="hd-brands-ticker__item"><img src="/logotypes/logotype-lg.svg" alt="LG"></div><div class="hd-brands-ticker__item"><img src="/logotypes/logotype-mcdonalds.svg" alt="McDonald&#39;s"></div><div class="hd-brands-ticker__item"><img src="/logotypes/logotype-mercedes-benz.svg" alt="Mercedes-Benz"></div><div class="hd-brands-ticker__item" aria-hidden="true"><img src="/logotypes/logotype-toyota.svg" alt="Toyota"></div><div class="hd-brands-ticker__item" aria-hidden="true"><img src="/logotypes/logotype-sp-global.svg" alt="S&amp;P Global"></div><div class="hd-brands-ticker__item" aria-hidden="true"><img src="/logotypes/logotype-unilever.svg" alt="Unilever"></div><div class="hd-brands-ticker__item" aria-hidden="true"><img src="/logotypes/logotype-paypal.svg" alt="PayPal"></div><div class="hd-brands-ticker__item" aria-hidden="true"><img src="/logotypes/logotype-motorola-solutions.svg" alt="Motorola Solutions"></div><div class="hd-brands-ticker__item" aria-hidden="true"><img src="/logotypes/logotype-adobe.svg" alt="Adobe"></div><div class="hd-brands-ticker__item" aria-hidden="true"><img src="/logotypes/logotype-huawei.svg" alt="Huawei"></div><div class="hd-brands-ticker__item" aria-hidden="true"><img src="/logotypes/logotype-kpmg.svg" alt="KPMG"></div><div class="hd-brands-ticker__item" aria-hidden="true"><img src="/logotypes/logotype-hyundai.svg" alt="Hyundai"></div><div class="hd-brands-ticker__item" aria-hidden="true"><img src="/logotypes/logotype-lg.svg" alt="LG"></div><div class="hd-brands-ticker__item" aria-hidden="true"><img src="/logotypes/logotype-mcdonalds.svg" alt="McDonald&#39;s"></div><div class="hd-brands-ticker__item" aria-hidden="true"><img src="/logotypes/logotype-mercedes-benz.svg" alt="Mercedes-Benz"></div></div>
+  </div><div class="hd-trusted-brands__grid u-hidden lg:u-grid u-items-center"><img src="/logotypes/logotype-toyota.svg" alt="Toyota" loading="lazy"><img src="/logotypes/logotype-sp-global.svg" alt="S&amp;P Global" loading="lazy"><img src="/logotypes/logotype-unilever.svg" alt="Unilever" loading="lazy"><img src="/logotypes/logotype-paypal.svg" alt="PayPal" loading="lazy"><img src="/logotypes/logotype-motorola-solutions.svg" alt="Motorola Solutions" loading="lazy"><img src="/logotypes/logotype-adobe.svg" alt="Adobe" loading="lazy"><img src="/logotypes/logotype-huawei.svg" alt="Huawei" loading="lazy"><img src="/logotypes/logotype-kpmg.svg" alt="KPMG" loading="lazy"><img src="/logotypes/logotype-hyundai.svg" alt="Hyundai" loading="lazy"><img src="/logotypes/logotype-lg.svg" alt="LG" loading="lazy"><img src="/logotypes/logotype-mcdonalds.svg" alt="McDonald&#39;s" loading="lazy"><img src="/logotypes/logotype-mercedes-benz.svg" alt="Mercedes-Benz" loading="lazy"></div>
+</div>
+
+<style>
+  .hd-trusted-brands__title {
+    font-size: 1.125rem;
+    font-weight: normal;
+    line-height: 28px;
+  }
+  .hd-trusted-brands__grid {
+    grid-template-columns: repeat(var(--hd-brands-columns, 6), 1fr);
+    gap: 48px 0;
+    justify-items: center;
+  }
+  .hd-trusted-brands__grid img {
+    width: auto;
+    max-width: 140px;
+    height: 48px;
+    object-fit: contain;
+  }
+  @media (max-width: 48rem) {
+    .hd-trusted-brands__grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px 0;
+    }
+    .hd-trusted-brands__grid img {
+      max-width: 100%;
+      height: auto;
+    }
+  }
+  .hd-trusted-brands__ticker {
+    overflow: hidden;
+    margin-left: -1rem;
+    margin-right: -1rem;
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
+  }
+  .hd-brands-ticker__track {
+    display: flex;
+    width: max-content;
+    will-change: transform;
+    animation: hd-brands-ticker 50s linear infinite;
+  }
+  .hd-brands-ticker__item {
+    flex-shrink: 0;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
+  }
+  .hd-brands-ticker__item img {
+    height: 48px;
+    width: auto;
+    object-fit: contain;
+  }
+  @keyframes hd-brands-ticker {
+    from { -webkit-transform: translate3d(0, 0, 0); transform: translate3d(0, 0, 0); }
+    to   { -webkit-transform: translate3d(-50%, 0, 0); transform: translate3d(-50%, 0, 0); }
+  }
+</style>
+</div>
+</section>
+
+<section class="b--u-pb-6 b--lg:u-pb-10">
+  <div class="o-container b--u-mb-4 b--md:u-mb-6">
+    <h2 class="b--u-text-3xl b--u-text-black-900 u-text-center u-maxw-8 u-mx-auto b--u-mb-0 u-text-balance">From first message to closed case, in one place</h2>
+  </div>
+
+  <div class="o-container-xl u-mx-auto" data-controller="home-tabs">
+    <div class="u-flex u-items-center u-justify-center b--u-pb-4">
+      <div class="home__tabs b--u-text-base">
+        <input type="radio" id="hd-tab-1" name="home-tabs" checked="checked" data-action="change->home-tabs#selectTab" />
+        <label class="home__tabs-item" for="hd-tab-1">Capture</label>
+
+        <input type="radio" id="hd-tab-2" name="home-tabs" data-action="change->home-tabs#selectTab" />
+        <label class="home__tabs-item" for="hd-tab-2">Solve</label>
+
+        <input type="radio" id="hd-tab-3" name="home-tabs" data-action="change->home-tabs#selectTab" />
+        <label class="home__tabs-item" for="hd-tab-3">Route</label>
+
+        <input type="radio" id="hd-tab-4" name="home-tabs" data-action="change->home-tabs#selectTab" />
+        <label class="home__tabs-item" for="hd-tab-4">Automate</label>
+
+        <input type="radio" id="hd-tab-5" name="home-tabs" data-action="change->home-tabs#selectTab" />
+        <label class="home__tabs-item" for="hd-tab-5">Measure</label>
+
+        <span class="home__tabs-glider"></span>
+      </div>
+    </div>
+
+    <div class="u-w-full u-relative">
+      <div class="home__tabs-img" data-home-tabs-target="image">
+        <img src="/homepage/homepage-tour-capture_hu_f64770cca1198da6.0d9d0724990c43cd9b8f2f6ccb2771503c322a167fcff571901766fdf9831fb7.webp" srcset="/homepage/homepage-tour-capture_hu_a9c80ef026a21f74.webp 360w, /homepage/homepage-tour-capture_hu_d511e05ce2a20983.webp 926w, /homepage/homepage-tour-capture_hu_fef80e1d37f12485.webp 1492w, /homepage/homepage-tour-capture_hu_34f1d3ffe94bfe5c.webp 2058w, /homepage/homepage-tour-capture_hu_f64770cca1198da6.webp 2624w" alt="Capture — ticket inbox showing all incoming support requests with filtering and views in HelpDesk.com"   class="" width="1312" height="670" loading="eager"    >
+
+      </div>
+      <div class="home__tabs-img v--hidden" data-home-tabs-target="image">
+        <img src="/homepage/homepage-tour-solve_hu_d0628a7343851bae.d02fff70dc37efcb65d2751a24ff9c4819ccee74e75a372772174843fcedf3a9.webp" srcset="/homepage/homepage-tour-solve_hu_3ed00014cd85d5f6.webp 360w, /homepage/homepage-tour-solve_hu_9d0d4038851f59cd.webp 926w, /homepage/homepage-tour-solve_hu_df614deae84ecccb.webp 1492w, /homepage/homepage-tour-solve_hu_5521f8164600e5ee.webp 2058w, /homepage/homepage-tour-solve_hu_d0628a7343851bae.webp 2624w" alt="Solve — single ticket conversation view with AI reply suggestions and unified customer data"   class="" width="1312" height="670" loading="lazy"    >
+
+      </div>
+      <div class="home__tabs-img v--hidden" data-home-tabs-target="image">
+        <img src="/homepage/homepage-tour-route_hu_9e62c4c2f2f021a6.f76e70d0778c38d623464806f12137fd589e0f4a0fcc866268b1019b761e951f.webp" srcset="/homepage/homepage-tour-route_hu_78f3397114070977.webp 360w, /homepage/homepage-tour-route_hu_b62db9928d1b8a04.webp 926w, /homepage/homepage-tour-route_hu_eabef279cd8d8d84.webp 1492w, /homepage/homepage-tour-route_hu_6388be447fa2bf52.webp 2058w, /homepage/homepage-tour-route_hu_9e62c4c2f2f021a6.webp 2624w" alt="Route — ticket rules and automation templates for routing and assignment in HelpDesk.com"   class="" width="1312" height="670" loading="lazy"    >
+
+      </div>
+      <div class="home__tabs-img v--hidden" data-home-tabs-target="image">
+        <img src="/homepage/homepage-tour-automate_hu_192e7c0fd5be569c.5af3461db5c50cee22b17d2fe6d6c59f563c1c8a3e31b272f959d21f279045ba.webp" srcset="/homepage/homepage-tour-automate_hu_79bb1e9273be581e.webp 360w, /homepage/homepage-tour-automate_hu_48296878eac4341e.webp 926w, /homepage/homepage-tour-automate_hu_10f4483d69a75af3.webp 1492w, /homepage/homepage-tour-automate_hu_c5439fc0759166c2.webp 2058w, /homepage/homepage-tour-automate_hu_192e7c0fd5be569c.webp 2624w" alt="Automate — Playbook workflows connecting HelpDesk.com to Salesforce, Slack, and other tools"   class="" width="1312" height="670" loading="lazy"    >
+
+      </div>
+      <div class="home__tabs-img v--hidden" data-home-tabs-target="image">
+        <img src="/homepage/homepage-tour-measure_hu_1439dea38fc6495f.52ee7b927433987d866ca1479e9f0d6bac38d1bc12bf5490c3ff240a6e978b96.webp" srcset="/homepage/homepage-tour-measure_hu_b7edb8070fab0808.webp 360w, /homepage/homepage-tour-measure_hu_7147e85bc81a76a.webp 926w, /homepage/homepage-tour-measure_hu_86bfe18bbb7e9a88.webp 1492w, /homepage/homepage-tour-measure_hu_e44e1210ebd19cad.webp 2058w, /homepage/homepage-tour-measure_hu_1439dea38fc6495f.webp 2624w" alt="Measure — ticket resolution time reports and analytics dashboard in HelpDesk.com"   class="" width="1312" height="670" loading="lazy"    >
+
+      </div>
+    </div>
+  </div>
+
+
+</section>
+
+<!-- cta with gradients -->
+<section class="u-maxw-17 u-mx-auto">
+  <div class="u-maxw-16 u-mx-auto u-bg-white b--u-rounded-48 b--u-py-6 b--md:u-py-8 b--lg:u-py-10 b--u-mb-4 b--md:u-mb-8" style="filter: drop-shadow(0px 12px 64px rgba(126, 221, 146, 0.25));">
+    <div class="o-container-xl">
+      <div class="u-flex u-flex-col lg:u-flex-row u-justify-between">
+        <div class="u-basis-5 u-text-center lg:u-text-left u-self-center b--u-mb-4 b--md:u-mb-3 lg:u-mb-0">
+          <h2 class="b--u-text-2xl b--u-mb-2.5">Join 100,000+ experts who run their customer service on HelpDesk.com ticketing software</h2>
+          <div>
+            <div class="u-maxw-4 u-mx-auto u-w-full u-maxw-4">
+              <a
+                href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token&amp;source_id=easy-to-use&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.helpdesk.com%2F"
+                class="c-btn v--signup u-inline-flex u-items-center u-justify-center u-w-full u-py-md u-px-xl u-text-pretty"
+                data-controller="track"
+                data-track-event="register_redirect"
+                data-track-source-id="easy-to-use"
+                data-track-content1="Join the experts who bring superior customer service"
+                data-track-content2="Start free trial"
+                data-action="click->track#send"
+              >Start free trial</a>
+            </div>
+          </div>
+
+          <p class="b--u-text-sm b--u-mt-2 b--u-mb-4 b--lg:u-mb-6">
+            
+            <span class="u-inline-block b--u-mr-2 b--xl:u-mr-3">
+              <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" class="b--u-mr-0.5">
+                <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor"/>
+              </svg>
+            Free 14-day trial
+          </span>
+          
+          
+            <span class="u-inline-block">
+              <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" class="b--u-mr-0.5">
+                <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor" />
+              </svg>
+            No credit card required
+          </span>
+          
+          
+          </p>
+
+          <div class="u-flex u-flex-col md:u-flex-row u-items-center u-justify-center lg:u-justify-start" style="gap: 0.75rem;">
+            <p class="b--u-text-2xs b--u-text-black-600 u-mb-0" style="white-space: nowrap; flex-shrink: 0;">You'll be in<br>good&nbsp;company</p>
+            <div class="u-flex u-items-center u-flex-wrap u-justify-center" style="gap: 0.25rem; opacity: 0.6;">
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              <img src="/logos/clients/toyota.4a82b779741f9925129785958b1aada5755cace19aae3500ff5ccd9f19645bce.svg" class="u-maxw-2 u-hidden md:u-block" width="80" height="40" alt="Toyota logo" style="max-width:80px;max-height:40px;" loading="lazy">
+              
+              <img src="/logos/clients/toyota.4a82b779741f9925129785958b1aada5755cace19aae3500ff5ccd9f19645bce.svg" class="u-maxw-2 u-block md:u-hidden" width="80" height="40" alt="Toyota logo" style="max-width:80px;max-height:40px;" loading="lazy">
+
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              <img src="/logos/clients/sp-global.d5bfb699d6e257314aaa1ccb55e50a083aa6e611d0bf47d4dab3a91f800cbbe5.svg" class="u-maxw-2 u-hidden md:u-block" width="80" height="40" alt="S&amp;P Global logo" style="max-width:80px;max-height:40px;" loading="lazy">
+              
+              <img src="/logos/clients/sp-global.d5bfb699d6e257314aaa1ccb55e50a083aa6e611d0bf47d4dab3a91f800cbbe5.svg" class="u-maxw-2 u-block md:u-hidden" width="80" height="40" alt="S&amp;P Global logo" style="max-width:80px;max-height:40px;" loading="lazy">
+
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              <img src="/logos/clients/unilever.24d4dd7c1134c805918597a08787089e19f3968ae9740d363b43194c5d7ad53f.svg" class="u-maxw-2 u-hidden md:u-block" width="80" height="40" alt="Unilever logo" style="max-width:80px;max-height:40px;" loading="lazy">
+              
+              <img src="/logos/clients/unilever.24d4dd7c1134c805918597a08787089e19f3968ae9740d363b43194c5d7ad53f.svg" class="u-maxw-2 u-block md:u-hidden" width="80" height="40" alt="Unilever logo" style="max-width:80px;max-height:40px;" loading="lazy">
+
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              <img src="/logos/clients/paypal.d904484d4f741d92b5cdaa4d66ac36522eac3cb5383151baeb5c81460d99ed56.svg" class="u-maxw-2 u-hidden md:u-block" width="80" height="40" alt="PayPal logo" style="max-width:80px;max-height:40px;" loading="lazy">
+              
+              <img src="/logos/clients/paypal.d904484d4f741d92b5cdaa4d66ac36522eac3cb5383151baeb5c81460d99ed56.svg" class="u-maxw-2 u-block md:u-hidden" width="80" height="40" alt="PayPal logo" style="max-width:80px;max-height:40px;" loading="lazy">
+
+            </div>
+          </div>
+        </div>
+        <div class="u-basis-6">
+          <div class="radial-blue-4 b--u-mb-2.5 b--u-px-4 b--u-py-6 b--u-rounded-24" style="border-radius: 24px;">
+            <blockquote class="b--u-text-lg b--u-text-bold b--u-mb-2.5 u-text-pretty">The minute you create the automation rules, you can mark it ready to go live, and it immediately starts&nbsp;working for you.</blockquote>
+            <cite class="b--u-text-2xs u-text-normal u-mb-0 u-pb-0 u-flex u-flex-col"><span class="b--u-text-bold">Nate Johnson</span></cite>
+          </div>
+
+          <div class="b--o-grid b--o-grid--1 b--md:o-grid--2 b--o-grid--gap-2">
+            <div class="radial-blue-5 b--u-rounded-24 b--u-p-4 b--u-pr-6 u-text-balance" style="border-radius:24px;">
+              <p class="b--u-text-sm">
+                <span class="b--u-text-3xl b--u-text-green-300">100+</span>
+                <br><b>tickets handled within four hours</b> through prioritization and tagging.
+              </p>
+            </div>
+
+            <div class="radial-blue-5 b--u-rounded-24 b--u-p-4 b--u-pr-6 u-text-balance" style="border-radius:24px;">
+              <p class="b--u-text-sm">
+                <span class="b--u-text-3xl b--u-text-green-300">7,000</span>
+                <br><b>actions performed by automation</b> instead of agents.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- Main features -->
+<section class="b--u-pt-6 b--md:u-pt-10 b--sm:u-pb-8 b--md:u-pt-12 b--lg:u-pt-16">
+  <div class="o-container">
+    <h2 class="b--u-text-3xl b--u-text-black-900 u-text-center u-maxw-9 u-mx-auto b--u-mb-6">A ticketing system that keeps support organized and fast</h2>
+  </div>
+  <div class="o-container-xl">
+    <div class="b--o-grid b--o-grid--1 b--sm:o-grid--2 b--o-grid--gap-2 b--lg:o-grid--gap-4 b--u-mb-4">
+      <div class="b--u-rounded-16 u-overflow-hidden" style="background: #f6f6f7; border-radius: 16px;">
+        <img src="/homepage-features-automate_hu_b6270a1e90a6e49f.508114fc8295d30acfbac3d3e5e5fcc35b3e36b9df563253e1f62b4623a71de8.webp" srcset="/homepage-features-automate_hu_46ebe287530ae5b1.webp 360w, /homepage-features-automate_hu_4355645a3098c1cb.webp 590w, /homepage-features-automate_hu_505cb84188da6dcf.webp 820w, /homepage-features-automate_hu_dd2abc565f5a36dd.webp 1050w, /homepage-features-automate_hu_b6270a1e90a6e49f.webp 1280w" alt="Automate — AI helpdesk automatically sends invoice and closes ticket"   class="u-w-full" width="640" height="365" loading="lazy"   style="border-top-right-radius: 16px; border-top-left-radius: 16px; display: block;" >
+
+        <div class="b--u-pt-4 b--u-px-3 b--md:u-px-6 b--u-pb-5 b--md:u-pb-6 b--lg:u-pb-8">
+          <h3 class="b--u-text-2xl b--u-mb-3 b--u-text-black-900">Automate your work in&nbsp;a&nbsp;snap</h3>
+          <p class="b--u-text-lg b--u-mb-3 b--u-text-black-900">Cut out repetitive, manual tasks. Get a real boost from easy-to-configure automation and workflows: route chats and tickets, push leads to your CRM, and follow up automatically, all without code.</p>
+          <a href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&response_type=token&source_id=features-automate&source_type=website&source_url=https%3A%2F%2Fwww.helpdesk.com%2F" class="c-link b--u-text-blue-500 b--u-text-lg b--u-text-bold" data-controller="events" data-events-event="box" data-events-action="linkclick" data-events-content1="Automate your work in a snap" data-events-content2="View automation features" data-action="click->events#send">View automation features</a>
+        </div>
+      </div>
+
+      <div class="b--u-rounded-16 u-overflow-hidden" style="background: #f6f6f7; border-radius: 16px;">
+        <img src="/homepage-features-channels_hu_d64c05d946cea405.0cd471c1b0d05573649c32afd7fe0d1de5fafa8b06fb17fc49976545af4b0043.webp" srcset="/homepage-features-channels_hu_aa5d3dc02c2dce75.webp 360w, /homepage-features-channels_hu_b23f6ed415259171.webp 590w, /homepage-features-channels_hu_a44d7dea2da14b1f.webp 820w, /homepage-features-channels_hu_7cdce662e371b645.webp 1050w, /homepage-features-channels_hu_d64c05d946cea405.webp 1280w" alt="Manage — email, website widget, Messenger and SMS feeding into one HelpDesk.com inbox"   class="u-w-full" width="640" height="365" loading="lazy"   style="border-top-right-radius: 16px; border-top-left-radius: 16px; display: block;" >
+
+        <div class="b--u-pt-4 b--u-px-3 b--md:u-px-6 b--u-pb-5 b--md:u-pb-6 b--lg:u-pb-8">
+          <h3 class="b--u-text-2xl b--u-mb-3 b--u-text-black-900">Manage every customer message</h3>
+          <p class="b--u-text-lg b--u-mb-3 b--u-text-black-900">Bring email, live chat, Messenger, and SMS into one AI-assisted inbox. A conversation that starts on Messenger and continues over email stays a single thread.</p>
+          <a href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&response_type=token&source_id=features-channels&source_type=website&source_url=https%3A%2F%2Fwww.helpdesk.com%2F" class="c-link b--u-text-blue-500 b--u-text-lg b--u-text-bold" data-controller="events" data-events-event="box" data-events-action="linkclick" data-events-content1="Manage every customer message" data-events-content2="View management features" data-action="click->events#send">View management features</a>
+        </div>
+      </div>
+
+      <div class="b--u-rounded-16 u-overflow-hidden" style="background: #f6f6f7; border-radius: 16px;">
+        <img src="/homepage-features-collaborate_hu_a35eaf6c73e4ad41.be1990b0f3244aab3e68138d26a0507dba5acd46e3c0d74fe4982c5c487d163b.webp" srcset="/homepage-features-collaborate_hu_55e3a38b8a087851.webp 360w, /homepage-features-collaborate_hu_45231d345be1a32c.webp 590w, /homepage-features-collaborate_hu_28ad7e88ee116959.webp 820w, /homepage-features-collaborate_hu_5cee5d1baf4d40f4.webp 1050w, /homepage-features-collaborate_hu_a35eaf6c73e4ad41.webp 1280w" alt="Collaborate — private notes and team mentions helping agents resolve a bulk order query"   class="u-w-full" width="640" height="365" loading="lazy"   style="border-top-right-radius: 16px; border-top-left-radius: 16px; display: block;" >
+
+        <div class="b--u-pt-4 b--u-px-3 b--md:u-px-6 b--u-pb-5 b--md:u-pb-6 b--lg:u-pb-8">
+          <h3 class="b--u-text-2xl b--u-mb-3 b--u-text-black-900">Collaborate with your teammates</h3>
+          <p class="b--u-text-lg b--u-mb-3 b--u-text-black-900">Create dedicated teams by language, location, or skill set. Solve cases together with private notes, collision detection, and shared views, wherever your team works.</p>
+          <a href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&response_type=token&source_id=features-collaborate&source_type=website&source_url=https%3A%2F%2Fwww.helpdesk.com%2F" class="c-link b--u-text-blue-500 b--u-text-lg b--u-text-bold" data-controller="events" data-events-event="box" data-events-action="linkclick" data-events-content1="Collaborate with your teammates" data-events-content2="View collaboration features" data-action="click->events#send">View collaboration features</a>
+        </div>
+      </div>
+
+      <div class="b--u-rounded-16 u-overflow-hidden" style="background: #f6f6f7; border-radius: 16px;">
+        <img src="/homepage-features-tools_hu_1be7a59c14e395da.670e5cf696beeb03bf30e5d754f7ed51128efc1b93e2c2384e8743e74445927e.webp" srcset="/homepage-features-tools_hu_78ce8d3e9b576e49.webp 360w, /homepage-features-tools_hu_3300a8b91cf1306c.webp 590w, /homepage-features-tools_hu_9de83300075db62f.webp 820w, /homepage-features-tools_hu_1d325de852e705cd.webp 1050w, /homepage-features-tools_hu_1be7a59c14e395da.webp 1280w" alt="Workflows — HelpDesk.com Playbook connecting to Webflow, Shopify, HubSpot, Salesforce, WordPress, Slack, WhatsApp and Mailchimp"   class="u-w-full" width="640" height="365" loading="lazy"   style="border-top-right-radius: 16px; border-top-left-radius: 16px; display: block;" >
+
+        <div class="b--u-pt-4 b--u-px-3 b--md:u-px-6 b--u-pb-5 b--md:u-pb-6 b--lg:u-pb-8">
+          <h3 class="b--u-text-2xl b--u-mb-3 b--u-text-black-900">Connect your tools with Workflows</h3>
+          <p class="b--u-text-lg b--u-mb-3 b--u-text-black-900">Wire HelpDesk.com into your stack from the Playbook. Workflows connect to tools like Shopify, Salesforce, and HubSpot through predefined actions, or to anything else through webhooks and the API. No code required.</p>
+          <a href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&response_type=token&source_id=features-workflows&source_type=website&source_url=https%3A%2F%2Fwww.helpdesk.com%2F" class="c-link b--u-text-blue-500 b--u-text-lg b--u-text-bold" data-controller="events" data-events-event="box" data-events-action="linkclick" data-events-content1="Connect your tools with Workflows" data-events-content2="Explore Workflows" data-action="click->events#send">Explore Workflows</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI features -->
+<section class="o-container-xl b--u-mb-4 b--md:u-mb-10 b--lg:u-mb-20  u-mx-auto b--u-pt-5 b--sm:u-pt-8 b--md:u-pt-10 b--lg:u-pt-16">
+  <div class="homepage-ai-glow">
+    <div class="u-bg-white b--u-rounded-48 b--u-pt-8 b--lg:u-pt-10 b--u-pb-8 b--md:u-pb-10 b--lg:u-pb-16">
+      <div class="o-container">
+      <h2 class="b--u-text-black-900 b--u-text-3xl u-maxw-5 u-text-balance u-mx-auto u-text-center b--u-mb-4 b--md:u-mb-6 b--lg:u-mb-10">AI built into your ticketing software</h2>
+      <div class="b--o-grid b--o-grid--1 b--sm:o-grid--2 b--md:o-grid--gap-4 b--lg:o-grid--gap-x-10">
+        <div>
+          <picture>
+                <source
+                  type="image/avif"
+                  srcset="/ai-agent_hu_68d2eb776b73bf69.avif 320w, /ai-agent_hu_56069e7c0b34d244.avif 480w, /ai-agent_hu_26d7b93dac73a4be.avif 528w, /ai-agent_hu_65f94152ec94d78b.avif 640w, /ai-agent_hu_9305434672eb79e6.avif 768w, /ai-agent_hu_4a01b26fd543cf4a.avif 1024w, /ai-agent_hu_75ada1bacd6dcec0.avif 1056w"
+                  sizes="min(528px, 100vw)"
+                  width="528"
+                  height="356"
+                />
+                <source
+                  type="image/webp"
+                  srcset="/ai-agent_hu_f2e90971bceeacb5.webp 320w, /ai-agent_hu_98d56c828279200f.webp 480w, /ai-agent_hu_f4b72335e9be04f1.webp 528w, /ai-agent_hu_a761253b5b00cc1f.webp 640w, /ai-agent_hu_6ad7a00a7b0ecc0b.webp 768w, /ai-agent_hu_5bdb1958af656a7f.webp 1024w, /ai-agent_hu_7fe541058696b662.webp 1056w"
+                  sizes="min(528px, 100vw)"
+                  width="528"
+                  height="356"
+                />
+                <img
+                  src="/ai-agent_hu_38cf99c6d9d91173.png"
+                  srcset="/ai-agent_hu_9a80e3849382829c.png 320w, /ai-agent_hu_1e529d149e5dbd0c.png 480w, /ai-agent_hu_162474f18b354f5d.png 528w, /ai-agent_hu_2539c20a8902c5c2.png 640w, /ai-agent_hu_638c8aba2f3e56e3.png 768w, /ai-agent_hu_2398b41091091f27.png 1024w, /ai-agent_hu_38cf99c6d9d91173.png 1056w"
+                  sizes="min(528px, 100vw)"
+                  alt="AI Agent — resolves routine questions before they become a ticket"
+                  width="528"
+                  height="356"
+                  loading="lazy" decoding="async" class="b--u-rounded-8 u-maxw-6 u-ml-0 b--u-mb-4"
+                />
+              </picture>
+          <h3 class="b--u-text-xl b--u-mb-2 b--u-text-black-900 b--u-px-1 b--md:u-px-3">AI Agent</h3>
+          <p class="b--u-text-lg b--u-text-black-900 u-mb-0 b--u-px-1 b--md:u-px-3">Resolves up to 73% of routine questions in chat before they become a ticket, then hands off to a human with full context.</p>
+        </div>
+
+        <div>
+          <img src="/reply-suggestions_hu_43e143ac6f8afdb7.781038c97d21c1f94f2f203b30417c3149ea9276adaeef26e158caed507cc462.webp" srcset="/reply-suggestions_hu_4aeacddc144132fd.webp 360w, /reply-suggestions_hu_32be6ef67bca7566.webp 663w, /reply-suggestions_hu_a27c97914eb70ab5.webp 966w, /reply-suggestions_hu_f729e9a0bb45ed9e.webp 1269w, /reply-suggestions_hu_43e143ac6f8afdb7.webp 1572w" alt="Reply suggestions — drafts accurate replies from your help center"   class="b--u-rounded-8 u-maxw-6 u-ml-0 b--u-mb-4" width="528" height="356" loading="lazy"    >
+
+          <h3 class="b--u-text-xl b--u-mb-3 b--u-text-black-900 b--u-px-1 b--md:u-px-3">Reply suggestions</h3>
+          <p class="b--u-text-lg b--u-text-black-900 u-mb-0 b--u-px-1 b--md:u-px-3">Drafts accurate replies from your help center and product docs, so new teammates answer like seasoned ones from day one.</p>
+        </div>
+
+        <div>
+          <img src="/ticket-summary_hu_449221487ac8e950.ca4e3028e87705f35417f86816247521e567d041b92c6bb85dffebab7b2b016f.webp" srcset="/ticket-summary_hu_5cc6a5bb7653c11b.webp 360w, /ticket-summary_hu_4d4a7823ed7e56ae.webp 663w, /ticket-summary_hu_6e623414a604894.webp 966w, /ticket-summary_hu_b7721f5107032f81.webp 1269w, /ticket-summary_hu_449221487ac8e950.webp 1572w" alt="AI help desk feature: AI ticket summary view"   class="b--u-rounded-8 u-maxw-6 u-ml-0 b--u-mb-4" width="528" height="356" loading="lazy"    >
+
+          <h3 class="b--u-text-xl b--u-mb-2 b--u-text-black-900 b--u-px-1 b--md:u-px-3">Ticket summary</h3>
+          <p class="b--u-text-lg b--u-text-black-900 u-mb-0 b--u-px-1 b--md:u-px-3">Gives one-click insight into any ticket: the main issue, the solution stage, and the suggested next steps.</p>
+        </div>
+
+        <div>
+          <img src="/text-enhancements_hu_725d6c7d9dac6ba0.eb280098540171803d9ffa0c7489f3c108cc4f2d6b5a6f6cc2aee9f57a78d280.webp" srcset="/text-enhancements_hu_a2022bb7fa7f7b36.webp 360w, /text-enhancements_hu_fe0f03f5ac3717e6.webp 663w, /text-enhancements_hu_f93f34ff2d88ec5f.webp 966w, /text-enhancements_hu_b5490bac16628168.webp 1269w, /text-enhancements_hu_725d6c7d9dac6ba0.webp 1572w" alt="AI help desk: AI text enhancements view"   class="b--u-rounded-8 u-maxw-6 u-ml-0 b--u-mb-4" width="528" height="356" loading="lazy"    >
+
+          <h3 class="b--u-text-xl b--u-mb-2 b--u-text-black-900 b--u-px-1 b--md:u-px-3">Text enhancements</h3>
+          <p class="b--u-text-lg b--u-text-black-900 u-mb-0 b--u-px-1 b--md:u-px-3">Adjusts the tone of any reply, whether polite, formal, or casual, to match you and the customer you’re helping.</p>
+        </div>
+
+        <div>
+          <img src="/language-detection_hu_fd6031096a2ea03f.80bdd65786e5c1898d26cfe1130b0e9630082ade261b18ed9727e4a47e6d7c22.webp" srcset="/language-detection_hu_aee19c89ff155489.webp 360w, /language-detection_hu_d04fc62f3fb7a7f7.webp 663w, /language-detection_hu_24bcc0a7c23fe744.webp 966w, /language-detection_hu_85355a2eebf2c852.webp 1269w, /language-detection_hu_fd6031096a2ea03f.webp 1572w" alt="AI help desk: AI language detection view"   class="b--u-rounded-8 u-maxw-6 u-ml-0 b--u-mb-4" width="528" height="356" loading="lazy"    >
+
+          <h3 class="b--u-text-xl b--u-mb-2 b--u-text-black-900 b--u-px-1 b--md:u-px-3">Language detection</h3>
+          <p class="b--u-text-lg b--u-text-black-900 u-mb-0 b--u-px-1 b--md:u-px-3">Automatically detect a ticket’s language and route it to the right agent.</p>
+        </div>
+
+        <div>
+          <img src="/tag-suggestions_hu_8235362fad53aeb7.9a1b2d3853c9bd6e124c0f61861d0cd6c11700010738ec2f838b64af2966d10e.webp" srcset="/tag-suggestions_hu_95e6082504282799.webp 360w, /tag-suggestions_hu_aaae65e78b059ece.webp 663w, /tag-suggestions_hu_ea90ffcb763f6115.webp 966w, /tag-suggestions_hu_211a7ee27c0d117a.webp 1269w, /tag-suggestions_hu_8235362fad53aeb7.webp 1572w" alt="AI help desk: AI tag suggestions view"   class="b--u-rounded-8 u-maxw-6 u-ml-0 b--u-mb-4" width="528" height="356" loading="lazy"    >
+
+          <h3 class="b--u-text-xl b--u-mb-2 b--u-text-black-900 b--u-px-1 b--md:u-px-3">Tag suggestions</h3>
+          <p class="b--u-text-lg b--u-text-black-900 u-mb-0 b--u-px-1 b--md:u-px-3">Suggests the right tags as tickets arrive, so your queue stays organized and easy to search.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+
+<!-- Why choose -->
+<section class="o-container-xl b--u-mb-10 b--lg:u-mb-16">
+  <h2 class="b--u-text-black-900 b--u-text-3xl u-maxw-10 u-mx-auto u-text-center b--u-mb-3 u-text-balance">Why teams choose HelpDesk.com as ticketing system</h2>
+  <p class="b--u-text-black-700 b--u-text-lg u-maxw-10 u-mx-auto u-text-center b--u-mb-4 b--md:u-mb-6">Fast to set up service desk, lighter on your team, and secure by default.</p>
+  <div class="b--o-grid b--o-grid--1 b--md:o-grid--3 b--o-grid--gap-2 b--lg:o-grid--gap-4 b--u-mb-6">
+    <div class="radial-yellow-3 b--u-rounded-24 b--u-py-3 b--md:u-py-4 b--u-px-2 b--lg:u-px-3 u-flex u-flex-col u-items-center u-text-center" style="gap: 1.5rem;">
+      <img src="/icons/why-choose-click.5b5268b2b28b199e6dd93ba194ba9f61ddd032b8b8ef9162305ff21407200cd0.webp"  alt=""   class="" width="48" height="48" loading="lazy"   style="width:48px;height:48px;" >
+
+      <h3 class="b--u-text-xl b--u-text-black-900 u-mb-0">Live in minutes,<br>not weeks.</h3>
+      <p class="b--u-text-base b--u-text-black-900 u-mb-0">Browser-based, with desktop apps for Mac and Windows. Connect email, chat, WhatsApp, Messenger, and SMS and start handling tickets the same day.</p>
+    </div>
+    <div class="radial-yellow-3 b--u-rounded-24 b--u-py-3 b--md:u-py-4 b--u-px-2 b--lg:u-px-3 u-flex u-flex-col u-items-center u-text-center" style="gap: 1.5rem;">
+      <img src="/icons/why-choose-productivity.f592ec52201bb6019c9cdd9c8407617cae444fc0834310a5143715d8b816ac6f.webp"  alt=""   class="" width="48" height="48" loading="lazy"   style="width:48px;height:48px;" >
+
+      <h3 class="b--u-text-xl b--u-text-black-900 u-mb-0">Less manual work<br>on every ticket.</h3>
+      <p class="b--u-text-base b--u-text-black-900 u-mb-0">Automation rules, AI reply suggestions, summaries, and auto-tagging take the busywork off your team, so they spend their time on the cases that need a person.</p>
+    </div>
+    <div class="radial-yellow-3 b--u-rounded-24 b--u-py-3 b--md:u-py-4 b--u-px-2 b--lg:u-px-3 u-flex u-flex-col u-items-center u-text-center" style="gap: 1.5rem;">
+      <img src="/icons/why-choose-shield.e55547fc1f618b9be906c39a8a47648a434359eac2b08c514958073e2fa5f70b.webp"  alt=""   class="" width="48" height="48" loading="lazy"   style="width:48px;height:48px;" >
+
+      <h3 class="b--u-text-xl b--u-text-black-900 u-mb-0">Enterprise-grade<br>security.</h3>
+      <p class="b--u-text-base b--u-text-black-900 u-mb-0">SOC 2, GDPR, and PCI DSS (SAQ A) compliance, with role-based access, encryption, and audit logs to keep customer data protected.</p>
+    </div>
+  </div>
+  <div class="u-text-center">
+    
+    <a href="https://accounts.livechat.com/signup?source_id=why-choose-helpdesk&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.helpdesk.com%2F&amp;client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token" class="c-btn v--signup" data-controller="events" data-events-event="button register_redirect" data-events-content1="Why teams choose HelpDesk" data-events-content2="Start free 14-day trial" data-events-source-id="why-choose-helpdesk" data-action="click->events#send">Start free 14-day trial</a>
+
+    <p class="b--u-text-sm b--u-mt-2 u-text-center">
+      
+      <span class="u-inline-block">
+        <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" class="b--u-mr-0.5">
+          <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor"/>
+        </svg>
+      No credit card required
+    </span>
+    
+    
+    
+    </p>
+
+  </div>
+</section>
+
+<section class="o-container-xl b--u-mb-10 b--lg:u-mb-16">
+  <div class="home-migration b--u-rounded-16 b--u-px-3 b--sm:u-px-4 b--md:u-px-6 b--lg:u-px-8 b--u-py-5 b--md:u-py-6 b--lg:u-py-8">
+    <div class="b--o-grid b--o-grid--1 b--lg:o-grid--2 b--o-grid--gap-4 b--lg:o-grid--gap-6 u-items-center">
+      <div>
+        <img src="/homepage-migration-diagram.b56daa7cc4275858710eb8fad2463c7b979acd7b9432ede6464a5ff55496ba63.svg"  alt=""   class="home-migration__image u-mx-auto" width="658" height="491" loading="lazy"    >
+
+      </div>
+      <div class="u-text-center lg:u-text-left">
+        <h2 class="b--u-text-black-900 b--u-text-2xl b--u-mb-2 b--md:u-mb-3 u-text-balance">Migrate for free from another ticketing system</h2>
+        <p class="b--u-text-black-900 b--u-text-lg b--u-mb-3 b--md:u-mb-4 u-text-pretty">We support you through the whole migration, including your data, history, and workflows, with clear info on any costs, and we cover them where possible.</p>
+        <div class="u-flex u-flex-col sm:u-flex-row u-items-center u-justify-center lg:u-justify-start" style="gap: 1.5rem;">
+          
+          <a href="https://accounts.livechat.com/signup?source_id=migration-homepage&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.helpdesk.com%2F&amp;client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token" class="c-btn v--signup v--lg" data-controller="events" data-events-event="button register_redirect" data-events-content1="Migrate for free from another ticketing system" data-events-content2="Sign up free" data-events-source-id="migration-homepage" data-action="click->events#send">Sign up free</a>
+
+          <a href="javascript:LC_API.open_chat_window();" class="c-link b--u-text-lg b--u-text-bold b--u-text-blue-500" data-controller="events" data-events-event="widget" data-events-section="cta" data-events-content1="Chat with us" data-events-content2="Migrate for free from another ticketing system" data-action="click->events#send">Chat with us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Types of businesses -->
+<section class="o-container-xl b--u-mb-10 b--lg:u-mb-16">
+  <h2 class="b--u-text-black-900 b--u-text-3xl u-maxw-10 u-mx-auto u-text-center u-text-balance b--u-mb-3">Find a set of help services perfect for your business</h2>
+  <p class="b--u-text-black-700 b--u-text-lg u-maxw-10 u-mx-auto u-text-center b--u-mb-4 b--md:u-mb-6">Get flexible help desk software equipped with fundamental ticketing features. Scale it freely and combine it with other solutions as you grow.</p>
+
+  <div class="b--o-grid b--o-grid--1 b--sm:o-grid--2 b--o-grid--gap-2 b--lg:o-grid--gap-4">
+    <a href="/help-desk-software-small-business/" class="radial-green-11 b--u-rounded-24 b--u-py-4 b--md:u-py-6 b--lg:u-py-8 b--u-px-2 b--sm:u-px-4 b--md:u-px-5 b--lg:u-px-6 u-hover-lift u-hover-none" data-controller="events" data-events-event="box" data-events-action="linkclick" data-events-content1="Small business" data-events-content2="arrow image" data-action="click->events#send">
+      <div class="u-flex u-flex-col u-justify-between u-h-full">
+        <div>
+          <h3 class="b--u-text-2xl b--u-mb-2 b--md:u-mb-3 b--u-text-black-900">Small business</h3>
+          <p class="b--u-text-lg b--u-text-black-900 b--u-mb-3">Experience a blend of cost-effectiveness and scalability tailored for developing companies. With such an easy-to-use ticketing system, you can turn every interaction into an opportunity for customer delight.</p>
+        </div>
+        <div>
+        <img src="/arrow.0ce9f8b92d0497fe127d9c3011c492169ecfed0de3d6145cdf3f5c208bc35d9e.svg"  alt=""   class="u-w-auto u-ml-0 u-mb-0" width="38" height="26" loading="lazy"    >
+
+        </div>
+      </div>
+    </a>
+
+    <a href="/enterprise-help-desk-software/" class="radial-green-11 b--u-rounded-24 b--u-py-4 b--md:u-py-6 b--lg:u-py-8 b--u-px-2 b--sm:u-px-4 b--md:u-px-5 b--lg:u-px-6 u-hover-lift u-hover-none" data-controller="events" data-events-event="box" data-events-action="linkclick" data-events-content1="Enterprise" data-events-content2="arrow image" data-action="click->events#send">
+      <div class="u-flex u-flex-col u-justify-between u-h-full">
+        <div>
+          <h3 class="b--u-text-2xl b--u-mb-2 b--md:u-mb-3 b--u-text-black-900">Enterprise</h3>
+          <p class="b--u-text-lg b--u-text-black-900 b--u-mb-3">Upgrade interactions with AI-based features and effortless infrastructure management, all supported by the best security and data protection. Go for a system that perfectly aligns with the highest corporate standards and can keep you competitive and forward-thinking.</p>
+        </div>
+        <img src="/arrow.0ce9f8b92d0497fe127d9c3011c492169ecfed0de3d6145cdf3f5c208bc35d9e.svg"  alt=""   class="u-w-auto u-ml-0" width="38" height="26" loading="lazy"    >
+
+      </div>
+    </a>
+
+    <a href="/it-help-desk/" class="radial-green-11 b--u-rounded-24 b--u-py-4 b--md:u-py-6 b--lg:u-py-8 b--u-px-2 b--sm:u-px-4 b--md:u-px-5 b--lg:u-px-6 u-hover-lift u-hover-none" data-controller="events" data-events-event="box" data-events-action="linkclick" data-events-content1="IT help desk" data-events-content2="arrow image" data-action="click->events#send">
+      <div class="u-flex u-flex-col u-justify-between u-h-full">
+        <div>
+          <h3 class="b--u-text-2xl b--u-mb-2 b--md:u-mb-3 b--u-text-black-900">IT help desk</h3>
+          <p class="b--u-text-lg b--u-text-black-900 b--u-mb-3">Scale up your IT help desk support and manage every technical query, from the simplest to the most complex, through a robust, multi-tiered support structure. Provide round-the-clock and automated assistance and stay at the forefront of technology.</p>
+        </div>
+      <img src="/arrow.0ce9f8b92d0497fe127d9c3011c492169ecfed0de3d6145cdf3f5c208bc35d9e.svg"  alt=""   class="u-w-auto u-ml-0" width="38" height="26" loading="lazy"    >
+
+      </div>
+    </a>
+
+    <a href="/saas-help-desk/" class="radial-green-11 b--u-rounded-24 b--u-py-4 b--md:u-py-6 b--lg:u-py-8 b--u-px-2 b--sm:u-px-4 b--md:u-px-5 b--lg:u-px-6 u-hover-lift u-hover-none" data-controller="events" data-events-event="box" data-events-action="linkclick" data-events-content1="SaaS" data-events-content2="arrow image" data-action="click->events#send">
+      <div class="u-flex u-flex-col u-justify-between u-h-full">
+        <div>
+          <h3 class="b--u-text-2xl b--u-mb-2 b--md:u-mb-3 b--u-text-black-900">SaaS</h3>
+          <p class="b--u-text-lg b--u-text-black-900 b--u-mb-3">Handle software-related messages to improve user experience. Manage communication through email, chat, Messenger, and SMS, so your customers always find a helping hand.</p>
+        </div>
+        <img src="/arrow.0ce9f8b92d0497fe127d9c3011c492169ecfed0de3d6145cdf3f5c208bc35d9e.svg"  alt=""   class="u-w-auto u-ml-0" width="38" height="26" loading="lazy"    >
+
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- CTA with gradients -->
+<div class="u-maxw-16 u-mx-auto u-relative">
+  <div class="o-decor">
+    <img src="/gradient4.769471f72aa4dfc728c689ee3151285de18373f3aeb3a25f3e3f7a6c90a4d934.svg"  alt=""   class="u-hidden lg:u-block o-decor__item u-w-auto v--bottom" width="1100" height="1084" loading="lazy"   style="max-width: 1100px;transform: translate(70%,13%);" >
+
+    <img src="/gradient4.769471f72aa4dfc728c689ee3151285de18373f3aeb3a25f3e3f7a6c90a4d934.svg"  alt=""   class="u-hidden lg:u-block o-decor__item u-w-auto v--bottom" width="1000" height="985" loading="lazy"   style="max-width: 1000px;transform: translate(77%,29%);" >
+
+    <img src="/gradient3.55da0824b72d603ba8b1f946771f795356a436d4184dec78ea333d1cc36f4e69.svg"  alt=""   class="u-hidden lg:u-block o-decor__item u-w-auto v--bottom" width="1280" height="1155" loading="lazy"   style="max-width:1280px; transform: translate(-18%, 22%);" >
+
+  </div>
+  <div class="u-bg-white b--u-rounded-48 u-relative u-py-0 b--lg:u-py-10 b--u-mb-10 b--md:u-mb-12 b--lg:u-mb-16" style="border-radius: 48px;">
+    <div class="o-container-xl">
+      <div class="u-flex u-flex-col lg:u-flex-row u-justify-between">
+        <div class="u-basis-5 u-text-center lg:u-text-left u-self-center b--u-mb-3 lg:u-mb-0">
+          <h2 class="b--u-text-2xl b--u-mb-2.5">Save big time as a team during the free 14-day trial of the online ticketing system</h2>
+          <div>
+            <div class="u-maxw-4 u-mx-auto u-w-full u-maxw-4">
+              <a
+                href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token&amp;source_id=save-big-time&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.helpdesk.com%2F"
+                class="c-btn v--signup u-inline-flex u-items-center u-justify-center u-w-full u-py-md u-px-xl u-text-pretty"
+                data-controller="track"
+                data-track-event="register_redirect"
+                data-track-source-id="save-big-time"
+                data-track-content1="Save big time"
+                data-track-content2="Start free trial"
+                data-action="click->track#send"
+              >Start free trial</a>
+            </div>
+          </div>
+
+          <p class="b--u-text-sm b--u-mt-2 b--u-mb-4 b--lg:u-mb-6">
+            
+            <span class="u-inline-block b--u-mr-2 b--xl:u-mr-3">
+              <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" class="b--u-mr-0.5">
+                <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor"/>
+              </svg>
+            No credit card required
+          </span>
+          
+          
+            <span class="u-inline-block">
+              <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" class="b--u-mr-0.5">
+                <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor" />
+              </svg>
+            Free non-binding trial
+          </span>
+          
+          
+          </p>
+
+          <div class="u-flex u-flex-col md:u-flex-row u-items-center u-justify-center lg:u-justify-start" style="gap: 0.75rem;">
+            <p class="b--u-text-2xs b--u-text-black-600 u-mb-0" style="white-space: nowrap; flex-shrink: 0;">You'll be in<br>good&nbsp;company</p>
+            <div class="u-flex u-items-center u-flex-wrap u-justify-center" style="gap: 0.25rem; opacity: 0.6;">
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              <img src="/logos/clients/toyota.4a82b779741f9925129785958b1aada5755cace19aae3500ff5ccd9f19645bce.svg" class="u-maxw-2 u-hidden md:u-block" width="80" height="40" alt="Toyota logo" style="max-width:80px;max-height:40px;" loading="lazy">
+              
+              <img src="/logos/clients/toyota.4a82b779741f9925129785958b1aada5755cace19aae3500ff5ccd9f19645bce.svg" class="u-maxw-2 u-block md:u-hidden" width="80" height="40" alt="Toyota logo" style="max-width:80px;max-height:40px;" loading="lazy">
+
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              <img src="/logos/clients/sp-global.d5bfb699d6e257314aaa1ccb55e50a083aa6e611d0bf47d4dab3a91f800cbbe5.svg" class="u-maxw-2 u-hidden md:u-block" width="80" height="40" alt="S&amp;P Global logo" style="max-width:80px;max-height:40px;" loading="lazy">
+              
+              <img src="/logos/clients/sp-global.d5bfb699d6e257314aaa1ccb55e50a083aa6e611d0bf47d4dab3a91f800cbbe5.svg" class="u-maxw-2 u-block md:u-hidden" width="80" height="40" alt="S&amp;P Global logo" style="max-width:80px;max-height:40px;" loading="lazy">
+
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              <img src="/logos/clients/unilever.24d4dd7c1134c805918597a08787089e19f3968ae9740d363b43194c5d7ad53f.svg" class="u-maxw-2 u-hidden md:u-block" width="80" height="40" alt="Unilever logo" style="max-width:80px;max-height:40px;" loading="lazy">
+              
+              <img src="/logos/clients/unilever.24d4dd7c1134c805918597a08787089e19f3968ae9740d363b43194c5d7ad53f.svg" class="u-maxw-2 u-block md:u-hidden" width="80" height="40" alt="Unilever logo" style="max-width:80px;max-height:40px;" loading="lazy">
+
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              <img src="/logos/clients/paypal.d904484d4f741d92b5cdaa4d66ac36522eac3cb5383151baeb5c81460d99ed56.svg" class="u-maxw-2 u-hidden md:u-block" width="80" height="40" alt="PayPal logo" style="max-width:80px;max-height:40px;" loading="lazy">
+              
+              <img src="/logos/clients/paypal.d904484d4f741d92b5cdaa4d66ac36522eac3cb5383151baeb5c81460d99ed56.svg" class="u-maxw-2 u-block md:u-hidden" width="80" height="40" alt="PayPal logo" style="max-width:80px;max-height:40px;" loading="lazy">
+
+            </div>
+          </div>
+        </div>
+        <div class="u-basis-6">
+          <div class="radial-blue-4 b--u-mb-2.5 b--u-px-4 b--u-py-6 b--u-rounded-24" style="border-radius: 24px;">
+            <blockquote class="b--u-text-lg b--u-text-bold b--u-mb-2.5">We create workflows based on the results in the reports, and save a considerable amount of time.</blockquote>
+            <cite class="b--u-text-xs u-text-normal u-mb-0 u-pb-0 u-flex u-flex-col"><span class="b--u-text-bold">Irina Bokareva</span></cite>
+            <cite class="b--u-text-2xs u-text-normal u-mb-0 u-pb-0 u-flex u-flex-col"><span>Marketing Project Manager at Brastel Co., Ltd.</span></cite>
+          </div>
+
+          <div class="b--o-grid b--o-grid--1 b--md:o-grid--2 b--o-grid--gap-2">
+            <div class="radial-blue-5 b--u-rounded-24 b--u-p-4" style="border-radius:24px;">
+              <p class="b--u-text-sm">
+                <span class="b--u-text-3xl b--u-text-green-300 b--u-text-weight-700">35%</span>
+                <br>faster ticket resolution</p>
+            </div>
+
+            <div class="radial-blue-5 b--u-rounded-24 b--u-p-4" style="border-radius:24px;">
+              <p class="b--u-text-sm">
+                <span class="b--u-text-3xl b--u-text-green-300 b--u-text-weight-700">2,000</span>
+                <br>tickets a month <b>handled with automation</b>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Support -->
+<section class="support-team support-team--centered o-container b--u-py-6 b--md:u-py-10 b--lg:u-pb-16 u-bg-white">
+  <img src="/company/support/support-team-horizontal.cd1301f275844e758a0766171e5eb4197cc14fccc354e75f818c311863db556d.png" class="support-team__image b--u-mb-4" width="544" height="111" alt="HelpDesk.com Customer Success Team" title="Get to know our friendly HelpDesk.com Customer Success Team who make your experience smoother!" loading="lazy">
+  <div class="support-team__content b--u-mb-3">
+    <h2 class="support-team__headline b--u-text-black-900 b--u-mb-2">We&#39;re here for you 24/7/365</h2>
+    <p class="support-team__text b--u-text-black-900 u-mx-auto">When you need assistance, you can count on our Customer Success Team. They're strong, they're swift, and they'll help you no matter the time!</p>
+  </div>
+  <a href="javascript:LC_API.open_chat_window();" class="support-team__button c-btn v--dark b--u-text-base b--u-text-bold u-mb-0" data-controller="events" data-events-event="widget" data-events-section="cta" data-events-content1="Chat with us" data-action="click->events#send">Chat with us</a>
+</section>
+
+
+<!-- prefooter -->
+<section class="b--u-py-8 b--md:u-py-12 b--lg:u-py-16">
+  <div class="u-mx-auto u-px-md" style="max-width: 1040px;">
+    <h2 class="b--u-text-3xl b--u-text-black-900 b--u-mb-5 u-text-center">Experience effortless ticket management with HelpDesk.com</h2>
+    <div class="u-maxw-7 u-mx-auto">
+      <div>
+        <div class="u-w-full u-mx-auto u-w-full u-maxw-4">
+          <a
+            href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token&amp;source_id=prefooter&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.helpdesk.com%2F"
+            class="c-btn v--signup u-inline-flex u-items-center u-justify-center u-w-full u-py-md u-px-xl u-text-pretty"
+            data-controller="track"
+            data-track-event="register_redirect"
+            data-track-source-id="prefooter"
+            data-track-content1="Experience effortless ticket management with HelpDesk by Text"
+            data-track-content2="Start free trial"
+            data-action="click->track#send"
+          >Start free trial</a>
+        </div>
+      </div>
+
+      <p class="b--u-text-base b--u-mt-2 b--u-mb-5">
+        
+        <span class="u-inline-block b--u-mr-3">
+          <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" class="b--u-mr-0.5">
+            <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor"/>
+          </svg>
+        Free 14-day trial
+      </span>
+      
+      
+        <span class="u-inline-block">
+          <svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" class="b--u-mr-0.5">
+            <path d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z" fill="currentColor" />
+          </svg>
+        No credit card required
+      </span>
+      
+      
+      </p>
+
+      <div class="u-flex u-flex-col md:u-flex-row u-items-center" style="gap: 1.5rem;">
+        <p class="b--u-text-2xs b--u-text-black-600 u-mb-0" style="white-space: nowrap; flex-shrink: 0;">You'll be in<br>good&nbsp;company</p>
+        <div class="u-flex u-items-center u-flex-wrap u-justify-center" style="gap: 1rem; opacity: 0.6;">
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          <img src="/logos/clients/toyota.4a82b779741f9925129785958b1aada5755cace19aae3500ff5ccd9f19645bce.svg" class="u-maxw-2 u-hidden md:u-block" width="80" height="40" alt="Toyota logo" style="max-width:80px;max-height:40px;" loading="lazy">
+          
+          <img src="/logos/clients/toyota.4a82b779741f9925129785958b1aada5755cace19aae3500ff5ccd9f19645bce.svg" class="u-maxw-2 u-block md:u-hidden" width="80" height="40" alt="Toyota logo" style="max-width:80px;max-height:40px;" loading="lazy">
+
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          <img src="/logos/clients/sp-global.d5bfb699d6e257314aaa1ccb55e50a083aa6e611d0bf47d4dab3a91f800cbbe5.svg" class="u-maxw-2 u-hidden md:u-block" width="80" height="40" alt="S&amp;P Global logo" style="max-width:80px;max-height:40px;" loading="lazy">
+          
+          <img src="/logos/clients/sp-global.d5bfb699d6e257314aaa1ccb55e50a083aa6e611d0bf47d4dab3a91f800cbbe5.svg" class="u-maxw-2 u-block md:u-hidden" width="80" height="40" alt="S&amp;P Global logo" style="max-width:80px;max-height:40px;" loading="lazy">
+
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          <img src="/logos/clients/unilever.24d4dd7c1134c805918597a08787089e19f3968ae9740d363b43194c5d7ad53f.svg" class="u-maxw-2 u-hidden md:u-block" width="80" height="40" alt="Unilever logo" style="max-width:80px;max-height:40px;" loading="lazy">
+          
+          <img src="/logos/clients/unilever.24d4dd7c1134c805918597a08787089e19f3968ae9740d363b43194c5d7ad53f.svg" class="u-maxw-2 u-block md:u-hidden" width="80" height="40" alt="Unilever logo" style="max-width:80px;max-height:40px;" loading="lazy">
+
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          <img src="/logos/clients/paypal.d904484d4f741d92b5cdaa4d66ac36522eac3cb5383151baeb5c81460d99ed56.svg" class="u-maxw-2 u-hidden md:u-block" width="80" height="40" alt="PayPal logo" style="max-width:80px;max-height:40px;" loading="lazy">
+          
+          <img src="/logos/clients/paypal.d904484d4f741d92b5cdaa4d66ac36522eac3cb5383151baeb5c81460d99ed56.svg" class="u-maxw-2 u-block md:u-hidden" width="80" height="40" alt="PayPal logo" style="max-width:80px;max-height:40px;" loading="lazy">
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<div class="u-bg-gray-900">
+  <div class="u-maxw-16 u-mx-auto u-relative ">
+    <div class="u-maxw-14 u-mx-auto u-bg-transparent u-relative b--u-pt-6 b--u-pb-2 b--sm:u-pb-3 b--md:u-py-8 b--lg:u-py-10">
+      <div class="o-container">
+        <div id="faq" class="u-bg-gray-900" itemscope itemtype="https://schema.org/FAQPage">
+          <div data-controller="show-more-elements">
+            <h2 class="b--u-text-2xl u-text-center b--u-mb-2 b--md:u-mb-4 b--lg:u-mb-6">Frequently Asked Questions</h2>
+            <div class="faq b--o-grid b--o-grid--1 b--md:o-grid--2 b--o-grid--gap-0 b--md:o-grid--gap-4 u-mb-0">
+              <div>
+                
+                  
+                    
+                      <div class="u-accordion v--basic b--u-rounded-8 b--u-py-2 b--u-px-3 u-overflow-hidden b--u-mb-2"
+                           data-controller="accordion events"
+                           data-events-event="accordion"
+                           data-events-action="expand"
+                           data-events-content1="What is a help desk?"
+                           itemscope itemprop="mainEntity"
+                           itemtype="https://schema.org/Question">
+                        <div class="u-flex u-items-center u-justify-between u-cursor-pointer"
+                             data-action="click->accordion#toggle">
+                            <span itemprop="name">What is a help desk?</span>
+                            <button type="button" class="accordion-toggle b--u-bg-transparent" data-accordion-target="toggle" aria-expanded="false" aria-controls="frequently-asked-questions-answer-0" aria-label="What is a help desk?">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="10" fill="none"><path stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m.999 1 8 8 8-8"/></svg>
+                            </button>
+                        </div>
+                        <div id="frequently-asked-questions-answer-0" class="accordion-content" data-accordion-target="content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                          <div class="b--u-pt-2 b--u-pr-4">
+                            <p class="b--u-text-sm" itemprop="text">Help desk software supports customer service teams by organizing messages, managing support requests, and giving customers a <strong>single point of contact (SPOC)</strong>. It uses tickets, which is why it's also known as <a href='/features/ticket-management-functionality/' class='c-link b--u-text-bold' data-controller='events' data-events-event='click' data-events-action='link_click' data-events-content1='What is a help desk?' data-events-content2='Ticketing system software' data-action='click->events#send'>ticketing system software</a> or an online ticketing system. Reports help you track performance and improve your service strategy.</p>
+                          </div>
+                        </div>
+                      </div>
+                    
+                  
+                
+                  
+                
+                  
+                    
+                      <div class="u-accordion v--basic b--u-rounded-8 b--u-py-2 b--u-px-3 u-overflow-hidden b--u-mb-2"
+                           data-controller="accordion events"
+                           data-events-event="accordion"
+                           data-events-action="expand"
+                           data-events-content1="Is HelpDesk part of Text?"
+                           itemscope itemprop="mainEntity"
+                           itemtype="https://schema.org/Question">
+                        <div class="u-flex u-items-center u-justify-between u-cursor-pointer"
+                             data-action="click->accordion#toggle">
+                            <span itemprop="name">Is HelpDesk part of Text?</span>
+                            <button type="button" class="accordion-toggle b--u-bg-transparent" data-accordion-target="toggle" aria-expanded="false" aria-controls="frequently-asked-questions-answer-2" aria-label="Is HelpDesk part of Text?">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="10" fill="none"><path stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m.999 1 8 8 8-8"/></svg>
+                            </button>
+                        </div>
+                        <div id="frequently-asked-questions-answer-2" class="accordion-content" data-accordion-target="content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                          <div class="b--u-pt-2 b--u-pr-4">
+                            <p class="b--u-text-sm" itemprop="text">Yes. HelpDesk is part of the <strong>Text platform</strong>, the AI customer service platform. It works as a ticketing system for managing customer cases and connects with Text features such as AI Agent, a multichannel inbox, workflows, and revenue tools. Read more <a href='/about/' class='c-link b--u-text-bold' data-controller='events' data-events-event='click' data-events-action='link_click' data-events-content1='Is HelpDesk part of Text?' data-events-content2='About HelpDesk' data-action='click->events#send'>about HelpDesk and Text</a>.</p>
+                          </div>
+                        </div>
+                      </div>
+                    
+                  
+                
+                  
+                
+                  
+                    
+                      <div class="u-accordion v--basic b--u-rounded-8 b--u-py-2 b--u-px-3 u-overflow-hidden b--u-mb-2"
+                           data-controller="accordion events"
+                           data-events-event="accordion"
+                           data-events-action="expand"
+                           data-events-content1="Does HelpDesk provide 24/7 support?"
+                           itemscope itemprop="mainEntity"
+                           itemtype="https://schema.org/Question">
+                        <div class="u-flex u-items-center u-justify-between u-cursor-pointer"
+                             data-action="click->accordion#toggle">
+                            <span itemprop="name">Does HelpDesk provide 24/7 support?</span>
+                            <button type="button" class="accordion-toggle b--u-bg-transparent" data-accordion-target="toggle" aria-expanded="false" aria-controls="frequently-asked-questions-answer-4" aria-label="Does HelpDesk provide 24/7 support?">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="10" fill="none"><path stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m.999 1 8 8 8-8"/></svg>
+                            </button>
+                        </div>
+                        <div id="frequently-asked-questions-answer-4" class="accordion-content" data-accordion-target="content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                          <div class="b--u-pt-2 b--u-pr-4">
+                            <p class="b--u-text-sm" itemprop="text">Yes. HelpDesk provides <strong>24/7/365 support</strong>, so customers can reach the support team at any time for guidance.</p>
+                          </div>
+                        </div>
+                      </div>
+                    
+                  
+                
+                  
+                
+                  
+                    
+                      <div class="u-accordion v--basic b--u-rounded-8 b--u-py-2 b--u-px-3 u-overflow-hidden b--u-mb-2"
+                           data-controller="accordion events"
+                           data-events-event="accordion"
+                           data-events-action="expand"
+                           data-events-content1="Is HelpDesk software safe?"
+                           itemscope itemprop="mainEntity"
+                           itemtype="https://schema.org/Question">
+                        <div class="u-flex u-items-center u-justify-between u-cursor-pointer"
+                             data-action="click->accordion#toggle">
+                            <span itemprop="name">Is HelpDesk software safe?</span>
+                            <button type="button" class="accordion-toggle b--u-bg-transparent" data-accordion-target="toggle" aria-expanded="false" aria-controls="frequently-asked-questions-answer-6" aria-label="Is HelpDesk software safe?">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="10" fill="none"><path stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m.999 1 8 8 8-8"/></svg>
+                            </button>
+                        </div>
+                        <div id="frequently-asked-questions-answer-6" class="accordion-content" data-accordion-target="content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                          <div class="b--u-pt-2 b--u-pr-4">
+                            <p class="b--u-text-sm" itemprop="text">Yes. HelpDesk includes encryption, secure connections, role-based access, anti-spam protection, and audit logs, with <strong>SOC 2, GDPR, and PCI DSS SAQ A</strong> compliance. <a href='/secure-service-desk/' class='c-link b--u-text-bold' data-controller='events' data-events-event='click' data-events-action='link_click' data-events-content1='Is HelpDesk software safe?' data-events-content2='Discover security' data-action='click->events#send'>Discover security</a></p>
+                          </div>
+                        </div>
+                      </div>
+                    
+                  
+                
+                  
+                
+                  
+                    
+                      <div class="u-accordion v--basic b--u-rounded-8 b--u-py-2 b--u-px-3 u-overflow-hidden b--u-mb-2"
+                           data-controller="accordion events"
+                           data-events-event="accordion"
+                           data-events-action="expand"
+                           data-events-content1="Is HelpDesk a free software?"
+                           itemscope itemprop="mainEntity"
+                           itemtype="https://schema.org/Question">
+                        <div class="u-flex u-items-center u-justify-between u-cursor-pointer"
+                             data-action="click->accordion#toggle">
+                            <span itemprop="name">Is HelpDesk a free software?</span>
+                            <button type="button" class="accordion-toggle b--u-bg-transparent" data-accordion-target="toggle" aria-expanded="false" aria-controls="frequently-asked-questions-answer-8" aria-label="Is HelpDesk a free software?">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="10" fill="none"><path stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m.999 1 8 8 8-8"/></svg>
+                            </button>
+                        </div>
+                        <div id="frequently-asked-questions-answer-8" class="accordion-content" data-accordion-target="content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                          <div class="b--u-pt-2 b--u-pr-4">
+                            <p class="b--u-text-sm" itemprop="text">You can <a href='/free-help-desk/' class='c-link b--u-text-bold' data-controller='events' data-events-event='click' data-events-action='link_click' data-events-content1='Is HelpDesk a free software?' data-events-content2='Free trial' data-action='click->events#send'>try HelpDesk free for 14 days</a>, then choose the plan that fits your team.</p>
+                          </div>
+                        </div>
+                      </div>
+                    
+                  
+                
+                  
+                
+                  
+                    
+                      <div class="u-accordion v--basic b--u-rounded-8 b--u-py-2 b--u-px-3 u-overflow-hidden b--u-mb-2"
+                           data-controller="accordion events"
+                           data-events-event="accordion"
+                           data-events-action="expand"
+                           data-events-content1="Does HelpDesk have integrations?"
+                           itemscope itemprop="mainEntity"
+                           itemtype="https://schema.org/Question">
+                        <div class="u-flex u-items-center u-justify-between u-cursor-pointer"
+                             data-action="click->accordion#toggle">
+                            <span itemprop="name">Does HelpDesk have integrations?</span>
+                            <button type="button" class="accordion-toggle b--u-bg-transparent" data-accordion-target="toggle" aria-expanded="false" aria-controls="frequently-asked-questions-answer-10" aria-label="Does HelpDesk have integrations?">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="10" fill="none"><path stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m.999 1 8 8 8-8"/></svg>
+                            </button>
+                        </div>
+                        <div id="frequently-asked-questions-answer-10" class="accordion-content" data-accordion-target="content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                          <div class="b--u-pt-2 b--u-pr-4">
+                            <p class="b--u-text-sm" itemprop="text">Yes. HelpDesk connects to your tools through workflows in the Playbook. These <a href='/integrations/' class='c-link b--u-text-bold' data-controller='events' data-events-event='click' data-events-action='link_click' data-events-content1='Does HelpDesk have integrations?' data-events-content2='Help desk integrations' data-action='click->events#send'>help desk integrations</a> include predefined actions for software like <a href='/integrations/shopify/' class='c-link b--u-text-bold' data-controller='events' data-events-event='click' data-events-action='link_click' data-events-content1='Does HelpDesk have integrations?' data-events-content2='Shopify' data-action='click->events#send'>Shopify</a>, Salesforce, and <a href='/integrations/hubspot/' class='c-link b--u-text-bold' data-controller='events' data-events-event='click' data-events-action='link_click' data-events-content1='Does HelpDesk have integrations?' data-events-content2='HubSpot' data-action='click->events#send'>HubSpot</a>, plus webhooks and API connections. That's how HelpDesk works as a <a href='/crm-ticketing-system/' class='c-link b--u-text-bold' data-controller='events' data-events-event='click' data-events-action='link_click' data-events-content1='Does HelpDesk have integrations?' data-events-content2='CRM ticketing system' data-action='click->events#send'>CRM ticketing system</a>: customer context on every ticket, in step with your CRM.</p>
+                          </div>
+                        </div>
+                      </div>
+                    
+                  
+                
+                  
+                
+                  
+                    
+                      <div class="u-accordion v--basic b--u-rounded-8 b--u-py-2 b--u-px-3 u-overflow-hidden b--u-mb-2"
+                           data-controller="accordion events"
+                           data-events-event="accordion"
+                           data-events-action="expand"
+                           data-events-content1="Do you offer free migration?"
+                           itemscope itemprop="mainEntity"
+                           itemtype="https://schema.org/Question">
+                        <div class="u-flex u-items-center u-justify-between u-cursor-pointer"
+                             data-action="click->accordion#toggle">
+                            <span itemprop="name">Do you offer free migration?</span>
+                            <button type="button" class="accordion-toggle b--u-bg-transparent" data-accordion-target="toggle" aria-expanded="false" aria-controls="frequently-asked-questions-answer-12" aria-label="Do you offer free migration?">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="10" fill="none"><path stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m.999 1 8 8 8-8"/></svg>
+                            </button>
+                        </div>
+                        <div id="frequently-asked-questions-answer-12" class="accordion-content" data-accordion-target="content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                          <div class="b--u-pt-2 b--u-pr-4">
+                            <p class="b--u-text-sm" itemprop="text">Yes. Our team assists with migration from another ticketing system and covers costs where possible.</p>
+                          </div>
+                        </div>
+                      </div>
+                    
+                  
+                
+              </div>
+              <div>
+                
+                  
+                
+                  
+                    
+                      <div class="u-accordion v--basic b--u-rounded-8 b--u-py-2 b--u-px-3 u-overflow-hidden b--u-mb-2"
+                           data-controller="accordion events"
+                           data-events-event="accordion"
+                           data-events-action="expand"
+                           data-events-content1="How does a help desk work?"
+                           itemscope itemprop="mainEntity"
+                           itemtype="https://schema.org/Question">
+                        <div class="u-flex u-items-center u-justify-between u-cursor-pointer"
+                             data-action="click->accordion#toggle">
+                            <span itemprop="name">How does a help desk work?</span>
+                            <button type="button" class="accordion-toggle b--u-bg-transparent" data-accordion-target="toggle" aria-expanded="false" aria-controls="frequently-asked-questions-answer-1" aria-label="How does a help desk work?">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="10" fill="none"><path stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m.999 1 8 8 8-8"/></svg>
+                            </button>
+                        </div>
+                        <div id="frequently-asked-questions-answer-1" class="accordion-content" data-accordion-target="content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                          <div class="b--u-pt-2 b--u-pr-4">
+                            <p class="b--u-text-sm" itemprop="text">Customers send support requests through channels like email, chat, Messenger, or SMS. The help desk system sorts and prioritizes tickets, assigns them to the right agent or team, tracks progress, and helps close each case. That full cycle makes up the <a href='/services/' class='c-link b--u-text-bold' data-controller='events' data-events-event='click' data-events-action='link_click' data-events-content1='How does a help desk work?' data-events-content2='Help desk services' data-action='click->events#send'>help desk services</a> a support team delivers.</p>
+                          </div>
+                        </div>
+                      </div>
+                    
+                  
+                
+                  
+                
+                  
+                    
+                      <div class="u-accordion v--basic b--u-rounded-8 b--u-py-2 b--u-px-3 u-overflow-hidden b--u-mb-2"
+                           data-controller="accordion events"
+                           data-events-event="accordion"
+                           data-events-action="expand"
+                           data-events-content1="Can my help desk also drive sales?"
+                           itemscope itemprop="mainEntity"
+                           itemtype="https://schema.org/Question">
+                        <div class="u-flex u-items-center u-justify-between u-cursor-pointer"
+                             data-action="click->accordion#toggle">
+                            <span itemprop="name">Can my help desk also drive sales?</span>
+                            <button type="button" class="accordion-toggle b--u-bg-transparent" data-accordion-target="toggle" aria-expanded="false" aria-controls="frequently-asked-questions-answer-3" aria-label="Can my help desk also drive sales?">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="10" fill="none"><path stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m.999 1 8 8 8-8"/></svg>
+                            </button>
+                        </div>
+                        <div id="frequently-asked-questions-answer-3" class="accordion-content" data-accordion-target="content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                          <div class="b--u-pt-2 b--u-pr-4">
+                            <p class="b--u-text-sm" itemprop="text">Yes. Support conversations can include buying signals, such as questions about plans, upgrades, or product fit. Text helps surface those signals and track which conversations lead to orders, so your team can resolve issues and <a href='/sales/' class='c-link b--u-text-bold' data-controller='events' data-events-event='click' data-events-action='link_click' data-events-content1='Can my help desk also drive sales?' data-events-content2='Contribute to revenue' data-action='click->events#send'>contribute to revenue</a>.</p>
+                          </div>
+                        </div>
+                      </div>
+                    
+                  
+                
+                  
+                
+                  
+                    
+                      <div class="u-accordion v--basic b--u-rounded-8 b--u-py-2 b--u-px-3 u-overflow-hidden b--u-mb-2"
+                           data-controller="accordion events"
+                           data-events-event="accordion"
+                           data-events-action="expand"
+                           data-events-content1="How does HelpDesk handle tickets?"
+                           itemscope itemprop="mainEntity"
+                           itemtype="https://schema.org/Question">
+                        <div class="u-flex u-items-center u-justify-between u-cursor-pointer"
+                             data-action="click->accordion#toggle">
+                            <span itemprop="name">How does HelpDesk handle tickets?</span>
+                            <button type="button" class="accordion-toggle b--u-bg-transparent" data-accordion-target="toggle" aria-expanded="false" aria-controls="frequently-asked-questions-answer-5" aria-label="How does HelpDesk handle tickets?">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="10" fill="none"><path stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m.999 1 8 8 8-8"/></svg>
+                            </button>
+                        </div>
+                        <div id="frequently-asked-questions-answer-5" class="accordion-content" data-accordion-target="content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                          <div class="b--u-pt-2 b--u-pr-4">
+                            <p class="b--u-text-sm" itemprop="text">HelpDesk handles tickets through a structured process: ticket creation, assignment, tracking, prioritization, collaboration, resolution, closure, and reporting. Teams can use statuses, priorities, tags, custom fields, views, automation, workflows, and AI features to manage customer cases from one clear <a href='/features/ticket-management-functionality/' class='c-link b--u-text-bold' data-controller='events' data-events-event='click' data-events-action='link_click' data-events-content1='How does HelpDesk handle tickets?' data-events-content2='Ticket management system' data-action='click->events#send'>ticket management system</a>.</p>
+                          </div>
+                        </div>
+                      </div>
+                    
+                  
+                
+                  
+                
+                  
+                    
+                      <div class="u-accordion v--basic b--u-rounded-8 b--u-py-2 b--u-px-3 u-overflow-hidden b--u-mb-2"
+                           data-controller="accordion events"
+                           data-events-event="accordion"
+                           data-events-action="expand"
+                           data-events-content1="What&amp;#39;s the price of HelpDesk?"
+                           itemscope itemprop="mainEntity"
+                           itemtype="https://schema.org/Question">
+                        <div class="u-flex u-items-center u-justify-between u-cursor-pointer"
+                             data-action="click->accordion#toggle">
+                            <span itemprop="name">What&#39;s the price of HelpDesk?</span>
+                            <button type="button" class="accordion-toggle b--u-bg-transparent" data-accordion-target="toggle" aria-expanded="false" aria-controls="frequently-asked-questions-answer-7" aria-label="What&#39;s the price of HelpDesk?">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="10" fill="none"><path stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m.999 1 8 8 8-8"/></svg>
+                            </button>
+                        </div>
+                        <div id="frequently-asked-questions-answer-7" class="accordion-content" data-accordion-target="content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                          <div class="b--u-pt-2 b--u-pr-4">
+                            <p class="b--u-text-sm" itemprop="text">HelpDesk offers tiered plans for different team sizes and support needs, plus custom Enterprise options. For current plan details and pricing, check the <a href='/pricing/' class='c-link b--u-text-bold' data-controller='events' data-events-event='click' data-events-action='link_click' data-events-content1='Price of HelpDesk' data-events-content2='Check out pricing' data-action='click->events#send'>pricing page</a>.</p>
+                          </div>
+                        </div>
+                      </div>
+                    
+                  
+                
+                  
+                
+                  
+                    
+                      <div class="u-accordion v--basic b--u-rounded-8 b--u-py-2 b--u-px-3 u-overflow-hidden b--u-mb-2"
+                           data-controller="accordion events"
+                           data-events-event="accordion"
+                           data-events-action="expand"
+                           data-events-content1="How do you install HelpDesk?"
+                           itemscope itemprop="mainEntity"
+                           itemtype="https://schema.org/Question">
+                        <div class="u-flex u-items-center u-justify-between u-cursor-pointer"
+                             data-action="click->accordion#toggle">
+                            <span itemprop="name">How do you install HelpDesk?</span>
+                            <button type="button" class="accordion-toggle b--u-bg-transparent" data-accordion-target="toggle" aria-expanded="false" aria-controls="frequently-asked-questions-answer-9" aria-label="How do you install HelpDesk?">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="10" fill="none"><path stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m.999 1 8 8 8-8"/></svg>
+                            </button>
+                        </div>
+                        <div id="frequently-asked-questions-answer-9" class="accordion-content" data-accordion-target="content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                          <div class="b--u-pt-2 b--u-pr-4">
+                            <p class="b--u-text-sm" itemprop="text">HelpDesk is browser-based, with Mac and Windows desktop apps. Just sign in and start managing tickets.</p>
+                          </div>
+                        </div>
+                      </div>
+                    
+                  
+                
+                  
+                
+                  
+                    
+                      <div class="u-accordion v--basic b--u-rounded-8 b--u-py-2 b--u-px-3 u-overflow-hidden b--u-mb-2"
+                           data-controller="accordion events"
+                           data-events-event="accordion"
+                           data-events-action="expand"
+                           data-events-content1="Can HelpDesk automate tasks?"
+                           itemscope itemprop="mainEntity"
+                           itemtype="https://schema.org/Question">
+                        <div class="u-flex u-items-center u-justify-between u-cursor-pointer"
+                             data-action="click->accordion#toggle">
+                            <span itemprop="name">Can HelpDesk automate tasks?</span>
+                            <button type="button" class="accordion-toggle b--u-bg-transparent" data-accordion-target="toggle" aria-expanded="false" aria-controls="frequently-asked-questions-answer-11" aria-label="Can HelpDesk automate tasks?">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="10" fill="none"><path stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m.999 1 8 8 8-8"/></svg>
+                            </button>
+                        </div>
+                        <div id="frequently-asked-questions-answer-11" class="accordion-content" data-accordion-target="content" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                          <div class="b--u-pt-2 b--u-pr-4">
+                            <p class="b--u-text-sm" itemprop="text">Yes. HelpDesk can automate ticket creation, assignment, prioritization, escalation, communication, and resolution with <a href='/help-desk-automation/' class='c-link b--u-text-bold' data-controller='events' data-events-event='click' data-events-action='link_click' data-events-content1='Can HelpDesk automate tasks?' data-events-content2='Workflows' data-action='click->events#send'>workflows</a>, plus <a href='/ai/' class='c-link b--u-text-bold' data-controller='events' data-events-event='click' data-events-action='link_click' data-events-content1='Can HelpDesk automate tasks?' data-events-content2='AI Agent' data-action='click->events#send'>AI-driven resolution</a> via AI Agent.</p>
+                          </div>
+                        </div>
+                      </div>
+                    
+                  
+                
+                  
+                
+              </div>
+            </div>
+            
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    </div>
+  
+
+  
+    
+
+
+  
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+  
+
+
+
+
+  
+
+
+
+
+
+
+
+
+<footer class="u-bg-white b--u-text-black-900 b--u-pt-6">
+  <div class="u-border-b ">
+    <div class="o-container-xl">
+
+      <nav class="u-flex u-flex-wrap b--u-mb-4 ">
+        
+        <div class="u-flex-1 u-basis-6 sm:u-basis-4 lg:u-basis-2 b--u-mb-3 b--u-pr-4">
+          <p class="b--u-text-xs b--u-text-bold b--u-mb-2">Product</p>
+          <ul class="u-p-0 u-m-0">
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/pricing/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Product"
+                data-events-content2="Pricing"
+                
+              >
+                Pricing
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/features/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Product"
+                data-events-content2="Features"
+                
+              >
+                Features
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/ai/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Product"
+                data-events-content2="AI helpdesk"
+                
+              >
+                AI helpdesk
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/crm-ticketing-system/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Product"
+                data-events-content2="CRM Ticketing System"
+                
+              >
+                CRM Ticketing System
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/help-desk-automation/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Product"
+                data-events-content2="Help Desk Automation"
+                
+              >
+                Help Desk Automation
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/email-management-software/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Product"
+                data-events-content2="Email Management Software"
+                
+              >
+                Email Management Software
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/free-help-desk/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Product"
+                data-events-content2="Free Trial"
+                
+              >
+                Free Trial
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="https://news.helpdesk.com/en"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Product"
+                data-events-content2="News"
+                target="_blank" rel="noopener"
+              >
+                News
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="https://status.helpdesk.com/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Product"
+                data-events-content2="System Status"
+                target="_blank" rel="noopener"
+              >
+                System Status
+              </a>
+            </li>
+            
+          </ul>
+        </div>
+      
+        <div class="u-flex-1 u-basis-6 sm:u-basis-4 lg:u-basis-2 b--u-mb-3 b--u-pr-4">
+          <p class="b--u-text-xs b--u-text-bold b--u-mb-2">Solutions</p>
+          <ul class="u-p-0 u-m-0">
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/services/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Solutions"
+                data-events-content2="Help Desk Services"
+                
+              >
+                Help Desk Services
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/help-desk-software-small-business/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Solutions"
+                data-events-content2="Small Business"
+                
+              >
+                Small Business
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/enterprise-help-desk-software/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Solutions"
+                data-events-content2="Enterprise"
+                
+              >
+                Enterprise
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/it-help-desk/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Solutions"
+                data-events-content2="IT Help Desk"
+                
+              >
+                IT Help Desk
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/web-help-desk/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Solutions"
+                data-events-content2="Web Help Desk"
+                
+              >
+                Web Help Desk
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/saas-help-desk/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Solutions"
+                data-events-content2="SaaS Help Desk"
+                
+              >
+                SaaS Help Desk
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/cloud/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Solutions"
+                data-events-content2="Cloud Help Desk"
+                
+              >
+                Cloud Help Desk
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/email-ticketing-system/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Solutions"
+                data-events-content2="Email Ticketing System"
+                
+              >
+                Email Ticketing System
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/it-ticketing-system/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Solutions"
+                data-events-content2="IT Ticketing System"
+                
+              >
+                IT Ticketing System
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/remote-support/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Solutions"
+                data-events-content2="Online Help Desk"
+                
+              >
+                Online Help Desk
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/ecommerce/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Solutions"
+                data-events-content2="Ecommerce"
+                
+              >
+                Ecommerce
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/sales/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Solutions"
+                data-events-content2="Sales"
+                
+              >
+                Sales
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/industries/hr/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Solutions"
+                data-events-content2="HR"
+                
+              >
+                HR
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/industries/travel-help-desk/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Solutions"
+                data-events-content2="Travel"
+                
+              >
+                Travel
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/industries/property-management-help-desk/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Solutions"
+                data-events-content2="Property Management"
+                
+              >
+                Property Management
+              </a>
+            </li>
+            
+          </ul>
+        </div>
+      
+        <div class="u-flex-1 u-basis-6 sm:u-basis-4 lg:u-basis-2 b--u-mb-3 b--u-pr-4">
+          <p class="b--u-text-xs b--u-text-bold b--u-mb-2">Integrations</p>
+          <ul class="u-p-0 u-m-0">
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/integrations/shopify/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Integrations"
+                data-events-content2="Shopify"
+                
+              >
+                Shopify
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/integrations/wordpress/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Integrations"
+                data-events-content2="WordPress"
+                
+              >
+                WordPress
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/integrations/woocommerce/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Integrations"
+                data-events-content2="WooCommerce"
+                
+              >
+                WooCommerce
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/integrations/webflow/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Integrations"
+                data-events-content2="Webflow"
+                
+              >
+                Webflow
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/integrations/salesforce/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Integrations"
+                data-events-content2="Salesforce"
+                
+              >
+                Salesforce
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/integrations/hubspot/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Integrations"
+                data-events-content2="HubSpot"
+                
+              >
+                HubSpot
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/integrations/klaviyo/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Integrations"
+                data-events-content2="Klaviyo"
+                
+              >
+                Klaviyo
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/integrations/livechat/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Integrations"
+                data-events-content2="LiveChat"
+                
+              >
+                LiveChat
+              </a>
+            </li>
+            
+          </ul>
+        </div>
+      
+        <div class="u-flex-1 u-basis-6 sm:u-basis-4 lg:u-basis-2 b--u-mb-3 b--u-pr-4">
+          <p class="b--u-text-xs b--u-text-bold b--u-mb-2">Compare</p>
+          <ul class="u-p-0 u-m-0">
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/alternative/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Compare"
+                data-events-content2="Alternatives"
+                
+              >
+                Alternatives
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/comparison/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Compare"
+                data-events-content2="Comparisons"
+                
+              >
+                Comparisons
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/industries/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Compare"
+                data-events-content2="Industries"
+                
+              >
+                Industries
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/blog/integrations/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Compare"
+                data-events-content2="Top market integrations"
+                
+              >
+                Top market integrations
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/comparison/zendesk-helpdesk/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Compare"
+                data-events-content2="Zendesk Support"
+                
+              >
+                Zendesk Support
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/alternative/freshdesk-comparison/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Compare"
+                data-events-content2="Freshdesk"
+                
+              >
+                Freshdesk
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/integrations/livechat/#comparison"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Compare"
+                data-events-content2="LiveChat vs. HelpDesk.com"
+                
+              >
+                LiveChat vs. HelpDesk.com
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/learn/top-help-desk-softwares/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Compare"
+                data-events-content2="Best Help Desk Software for 2026"
+                
+              >
+                Best Help Desk Software for 2026
+              </a>
+            </li>
+            
+          </ul>
+        </div>
+      
+        <div class="u-flex-1 u-basis-6 sm:u-basis-4 lg:u-basis-2 b--u-mb-3 b--u-pr-4">
+          <p class="b--u-text-xs b--u-text-bold b--u-mb-2">Resources</p>
+          <ul class="u-p-0 u-m-0">
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/help/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Resources"
+                data-events-content2="Help Center"
+                
+              >
+                Help Center
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/case-study/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Resources"
+                data-events-content2="Case Studies"
+                
+              >
+                Case Studies
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/blog/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Resources"
+                data-events-content2="Blog"
+                
+              >
+                Blog
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/what-is-help-desk/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Resources"
+                data-events-content2="What is help desk"
+                
+              >
+                What is help desk
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/ai-email-generator/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Resources"
+                data-events-content2="AI Email Generator"
+                
+              >
+                AI Email Generator
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/free-contact-form/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Resources"
+                data-events-content2="Free Contact Form Builder"
+                
+              >
+                Free Contact Form Builder
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/csat-calculator/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Resources"
+                data-events-content2="Free CSAT Calculator"
+                
+              >
+                Free CSAT Calculator
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="https://api.helpdesk.com/docs"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Resources"
+                data-events-content2="API & Developers"
+                target="_blank" rel="noopener"
+              >
+                API & Developers
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/write-for-us/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Resources"
+                data-events-content2="Write For Us"
+                
+              >
+                Write For Us
+              </a>
+            </li>
+            
+          </ul>
+        </div>
+      
+        <div class="u-flex-1 u-basis-6 sm:u-basis-4 lg:u-basis-2 b--u-mb-3 b--u-pr-4">
+          <p class="b--u-text-xs b--u-text-bold b--u-mb-2">Company</p>
+          <ul class="u-p-0 u-m-0">
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/about/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Company"
+                data-events-content2="About HelpDesk.com"
+                
+              >
+                About HelpDesk.com
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="https://www.text.com/about/?internal_campaign=footer"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Company"
+                data-events-content2="About Text"
+                target="_blank" rel="noopener"
+              >
+                About <span class='b--u-text-bold'>Text</span>
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="https://www.text.com/partners/?internal_campaign=footer"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Company"
+                data-events-content2="Partner Program"
+                target="_blank" rel="noopener"
+              >
+                Partner Program
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="https://www.text.com/partners/find-a-partner/?internal_campaign=footer"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Company"
+                data-events-content2="Find a Partner"
+                target="_blank" rel="noopener"
+              >
+                Find a Partner
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="https://www.text.com/press/?internal_campaign=footer"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Company"
+                data-events-content2="Press"
+                target="_blank" rel="noopener"
+              >
+                Press
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="https://www.text.com/careers/?internal_campaign=footer"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Company"
+                data-events-content2="Careers"
+                target="_blank" rel="noopener"
+              >
+                Careers
+              </a>
+            </li>
+            
+            <li class="b--u-mb-2 b--lg:u-mb-1">
+              <a
+                href="/legal/"
+                class="b--u-text-xs c-link v--reset"
+                data-controller="events"
+                data-action="click->events#send"
+                data-events-event="navigation"
+                data-events-section="footer"
+                data-events-content1="Company"
+                data-events-content2="Legal"
+                
+              >
+                Legal
+              </a>
+            </li>
+            
+          </ul>
+        </div>
+      
+      </nav>
+
+      <div class="u-flex sm:u-items-center lg:u-justify-between u-flex-col lg:u-flex-row b--u-mb-6 b--md:u-mb-12 b--lg:u-mb-8">
+        <div class="u-hidden md:u-flex u-items-center u-flex-col md:u-flex-row b--u-mb-4 b--lg:u-mb-0.25">
+          <p class="b--u-text-sm b--u-text-bold b--u-mb-3 b--md:u-mb-0.25 b--u-mr-4">Start your free trial</p>
+          <a href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token&amp;source_id=footer_cta&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.helpdesk.com%2F"
+            class="c-btn v--sm v--signup"
+            data-controller="track"
+            data-track-event="register_redirect"
+            data-track-source-id="footer_cta"
+            data-track-content1="Start your free trial"
+            data-track-content2="Sign up free - Footer"
+            data-action="track#send"
+          >Sign up free</a>
+        </div>
+
+        <div class="md:u-hidden u-flex u-items-center u-justify-center u-flex-col b--u-mb-6 b--md:u-mb-0.25">
+          <p class="b--u-text-sm b--u-text-bold b--u-mb-3 b--md:u-mb-0.25">Start your free trial</p>
+          <a href="https://accounts.livechat.com/signup?client_id=fc7bf1555adb6d3d2a441f10fd5b6eb5&amp;redirect_uri=https%3A%2F%2Fwww.text.com%2Fapp&amp;response_type=token&amp;source_id=footer_cta&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.helpdesk.com%2F"
+            class="c-btn v--signup u-w-full u-maxw-3 u-mx-auto"
+            data-controller="track"
+            data-track-event="register_redirect"
+            data-track-source-id="footer_cta"
+            data-track-content1="Start your free trial"
+            data-track-content2="Sign up free - Footer"
+            data-action="track#send"
+          >Sign up free</a>
+        </div>
+
+        <div class="u-maxw-5 u-mx-auto lg:u-mr-0">
+          <div class="b--o-grid b--o-grid--gap-2.5 b--sm:o-grid--gap-4 b--md:o-grid--gap-4 b--o-grid--5">
+            
+            
+            <a href="https://www.linkedin.com/company/helpdeskcom" target="_blank" rel="nofollow noopener noreferrer" aria-label="LinkedIn link" class="u-text-gray-400 hover:u-text-gray-300" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Social media" data-events-content2="LinkedIn" data-action="click->events#send"><svg width="24" height="24" xmlns="http://www.w3.org/2000/svg"><path d="M20.45 20.45H16.9v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.95v5.66H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM3.55 20.45h3.57V9H3.55v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z" fill="currentColor" fill-rule="evenodd"/></svg>
+</a>
+            
+            
+            <a href="https://www.facebook.com/helpdesktool" target="_blank" rel="nofollow noopener noreferrer" aria-label="Facebook link" class="u-text-gray-400 hover:u-text-gray-300" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Social media" data-events-content2="Facebook" data-action="click->events#send"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M24 12a12 12 0 1 0-13.9 12v-8.5h-3v-3.4h3V9.4c0-3 1.8-4.6 4.6-4.6l2.6.2v3h-1.5c-1.5 0-2 .9-2 1.8v2.3h3.4l-.5 3.4h-2.8V24A12 12 0 0 0 24 12.1Z" fill="currentColor"/></svg></a>
+            
+            
+            <a href="https://x.com/intent/follow?screen_name=helpdeskcom" target="_blank" rel="nofollow noopener noreferrer" aria-label="Twitter link" class="u-text-gray-400 hover:u-text-gray-300" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Social media" data-events-content2="Twitter" data-action="click->events#send"><svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M24.2713 3H28.682L19.046 14.0133L30.382 29H21.506L14.554 19.9107L6.59932 29H2.18598L12.4927 17.22L1.61798 3H10.7193L17.0033 11.308L24.2713 3ZM22.7233 26.36H25.1673L9.39132 5.50133H6.76865L22.7233 26.36Z" fill="#111111"/>
+</svg>
+</a>
+            
+            
+            <a href="https://www.youtube.com/livechat?sub_confirmation=1" target="_blank" rel="nofollow noopener noreferrer" aria-label="YouTube link" class="u-text-gray-400 hover:u-text-gray-300" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Social media" data-events-content2="YouTube" data-action="click->events#send"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M9.5 15.6V8.8l6.5 3.4-6.5 3.4Zm14.3-8s-.3-1.6-1-2.3c-1-1-2-1-2.4-1C17 4 12 4 12 4s-5 0-8.4.2c-.5.1-1.5.1-2.4 1-.7.8-1 2.5-1 2.5L0 11.5v1.9c0 2 .2 3.9.2 3.9s.3 1.6 1 2.4c1 1 2.1.9 2.6 1 2 .2 8.2.2 8.2.2s5 0 8.4-.2c.5 0 1.5 0 2.4-1 .7-.8 1-2.4 1-2.4l.2-4v-1.8l-.2-3.8Z" fill="currentColor"/></svg></a>
+            
+            
+            <a href="https://www.producthunt.com/products/helpdesk" target="_blank" rel="nofollow noopener noreferrer" aria-label="Product Hunt link" class="u-text-gray-400 hover:u-text-gray-300" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Social media" data-events-content2="Product Hunt" data-action="click->events#send"><svg width="24" height="24" xmlns="http://www.w3.org/2000/svg"><path d="M13.6 8.4a1.8 1.8 0 1 1 0 3.6h-3.4V8.4h3.4zm0 6a4.2 4.2 0 1 0 0-8.4H7.8v12h2.4v-3.6h3.4zM12 0a12 12 0 1 1 0 24 12 12 0 0 1 0-24z" fill="currentColor" fill-rule="evenodd"/></svg>
+</a>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="o-container-xl u-text-gray-400">
+    <div class="b--u-pt-3 b--u-pb-16">
+  <p class="b--u-text-2xs u-mb-0 u-pb-0" style="color: inherit;">Copyright &copy; 2026 Text, Inc. All rights reserved</p>
+
+  <div class="b--u-pt-3">
+  <p class="b--u-text-2xs u-mb-0 u-pb-0" style="color: inherit;">
+    We use cookies and similar technologies to enhance your interactions with our website and Services, including when you reach out to us on chat. This comprises traffic analysis, delivering personalized content, and supporting our marketing efforts. By accessing our website, interacting with our Services, you agree to let us and our partners employ cookies and similar technologies on your computer or devices. Click the <a href="/legal/cookie-policy/" class="b--u-text-bold" style="color: inherit;" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Cookie Policy" data-action="click->events#send">Cookie Policy</a> to check how you can control the use of them through your device. To understand how we process your data, including through cookies, and different forms of interactions with us, please read our <a href="/legal/privacy-policy/" class="b--u-text-bold" style="color: inherit;" data-controller="events" data-events-event="navigation" data-events-section="footer" data-events-content1="Privacy Policy" data-action="click->events#send">Privacy Policy</a>.
+  </p>
+
+  
+</div>
+
+  
+
+
+</div>
+
+  </div>
+</footer>
+
+
+
+
+  
+
+  
+    
+  
+
+  
+    <script>
+      window.lc_exp = "hd_home_google_signup__a";
+    </script>
+  
+
+  
+  
+
+  
+      
+      <script async defer src="/dist/js/main.min.f066ddd73df9646a1fef92407215ffe5e927a7a8381f2a936e44721a61345286.js"></script>
+    
+
+  
+    
+
+
+
+  
+  
+
+  
+
+    <script>
+      window.__lc = window.__lc || {};
+      window.__lc.license = 19196658;
+      window.__lc.ga_version = 'gtm';
+      ;(function(n,t,c){function i(n){return e._h?e._h.apply(null,n):e._q.push(n)}var e={_q:[],_h:null,_v:"2.0",on:function(){i(["on",c.call(arguments)])},once:function(){i(["once",c.call(arguments)])},off:function(){i(["off",c.call(arguments)])},get:function(){if(!e._h)throw new Error("[LiveChatWidget] You can't use getters before load.");return i(["get",c.call(arguments)])},call:function(){i(["call",c.call(arguments)])},init:function(){var n=t.createElement("script");n.async=!0,n.type="text/javascript",n.src="https://cdn.livechatinc.com/tracking.js",t.head.appendChild(n)}};!n.__lc.asyncInit&&e.init(),n.LiveChatWidget=n.LiveChatWidget||e}(window,document,[].slice))
+    </script>
+    <noscript><a href="https://www.livechatinc.com/chat-with/19196658/" rel="nofollow">Chat with us</a>, powered by <a href="https://www.livechatinc.com/?welcome" rel="noopener nofollow" target="_blank">LiveChat</a></noscript>
+  
+
+  
+
+
+
+  
+
+  <script defer src="https://www.dwin1.com/75384.js" type="text/javascript" fetchpriority="low"></script>
+</body>
+
+</html>
+
+

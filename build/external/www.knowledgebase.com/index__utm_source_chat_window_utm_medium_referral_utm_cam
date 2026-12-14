@@ -1,0 +1,2477 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>📚 Knowledge Base Software &amp; Hosted Help Center for Your Customers</title>
+  <meta name="description" content="Knowledge base software for lightning-fast customer support and effortless self-service. Help your customers and support teams at the same time.">
+  <meta name="google-site-verification" content="BnqqITQbGD2SIGg8h5-AEsmOKQXLykeh21_6qcQvw9k" />
+  <meta name="ahrefs-site-verification" content="6d810ef475a91c2ae8bd79858c49652bf74456c2bf463297374ce63cfc5bf1f1">
+
+  
+  <link rel="canonical" href="https://www.knowledgebase.com/" />
+
+  
+
+  <link rel="alternate" hreflang="en" href="https://www.knowledgebase.com/" />
+  
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph":[{"@id":"https://www.text.com/#organization","@type":"Corporation","address":{"@type":"PostalAddress","addressCountry":"US","addressLocality":"Boston","addressRegion":"Massachusetts","postalCode":"02110","streetAddress":"101 Arch Street, 8th Floor"},"alternateName":["Text","Text HQ","LiveChat, Inc."],"areaServed":"Worldwide","brand":{"@id":"https://www.knowledgebase.com/#brand"},"contactPoint":[{"@type":"ContactPoint","areaServed":"Worldwide","availableLanguage":["en"],"contactType":"customer support","email":"support@text.com"},{"@type":"ContactPoint","areaServed":"Worldwide","availableLanguage":["en"],"contactType":"sales","email":"sales@text.com"}],"description":"Text, Inc. develops AI-powered customer service software, including LiveChat, ChatBot.com, HelpDesk.com, KnowledgeBase, OpenWidget, and Text. Used by tens of thousands of businesses worldwide to automate support and turn service into revenue.","foundingDate":"2023","image":{"@id":"https://www.text.com/#logo"},"legalName":"Text, Inc.","logo":{"@id":"https://www.text.com/#logo","@type":"ImageObject","caption":"Text","contentUrl":"https://www.text.com/og_logo.png","height":150,"url":"https://www.text.com/og_logo.png","width":150},"name":"Text, Inc.","parentOrganization":{"@id":"https://investor.text.com/#parent","@type":"Corporation","address":{"@type":"PostalAddress","addressCountry":"PL","addressLocality":"Wrocław","addressRegion":"dolnośląskie","postalCode":"53-033","streetAddress":"Zwycięska 47"},"name":"Text S.A.","tickerSymbol":"WSE:TXT","url":"https://investor.text.com/"},"sameAs":["https://www.facebook.com/TextHQ/","https://www.instagram.com/text_hq/","https://www.linkedin.com/company/text/","https://x.com/text_hq","https://www.youtube.com/@Text_HQ","https://www.wikidata.org/wiki/Q6658155","https://en.wikipedia.org/wiki/Text_(company)"],"url":"https://www.text.com/"},{"@id":"https://www.knowledgebase.com/#website","@type":"WebSite","alternateName":["KnowledgeBase.com","KnowledgeBase®","KnowledgeBase by Text"],"copyrightHolder":{"@id":"https://www.text.com/#organization"},"description":"KnowledgeBase is AI-powered knowledge base software and hosted help center for customer self-service. Built for support teams to publish articles fast, scale across multiple brands, and let visitors find answers 24/7.","inLanguage":"en","name":"KnowledgeBase","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":{"@type":"EntryPoint","urlTemplate":"https://www.knowledgebase.com/help/search/?query={search_term_string}"}},"publisher":{"@id":"https://www.text.com/#organization"},"url":"https://www.knowledgebase.com/"},{"@id":"https://www.knowledgebase.com/#software","@type":"WebApplication","applicationCategory":"BusinessApplication","applicationSubCategory":"Knowledge Base Software","brand":{"@id":"https://www.knowledgebase.com/#brand","@type":"Brand","description":"AI-powered knowledge base and hosted help center software, by Text, Inc.","logo":{"@type":"ImageObject","caption":"KnowledgeBase logo","contentUrl":"https://www.knowledgebase.com/design/images/knowledgebase/DIGITAL%20%28RGB%29/SVG/Mark_RGB_Purple.svg","encodingFormat":"image/svg+xml","url":"https://www.knowledgebase.com/design/images/knowledgebase/DIGITAL%20%28RGB%29/SVG/Mark_RGB_Purple.svg"},"name":"KnowledgeBase","sameAs":["https://www.linkedin.com/showcase/knowledgebasecom/","https://x.com/KnowledgeBaseAI"],"url":"https://www.knowledgebase.com/"},"description":"AI-powered knowledge base software and hosted help center for customer self-service. KnowledgeBase lets support teams publish unlimited articles, customize the help center, scale across multiple brands and languages, and use AI to generate content and surface instant answers with QuickAnswer. One plan, unlimited seats.","featureList":["AI-powered help center with QuickAnswer that returns instant, tailored answers to customer queries","Multiple knowledge bases (workspaces) for multi-brand support and internal documentation in one dashboard","AI article, title, and keyword generation in a Google Docs-style rich-text editor","Help center customization: custom domain, logo, favicon, colors, language, and password protection","Unlimited articles and unlimited seats on a single subscription","Built-in analytics, article feedback, drag-and-drop content management, statuses, and content import","Native integrations with LiveChat, ChatBot.com, HelpDesk.com, and Google Analytics"],"image":{"@id":"https://www.knowledgebase.com/#logo","@type":"ImageObject","caption":"KnowledgeBase","contentUrl":"https://www.knowledgebase.com/og-image.jpg","height":630,"url":"https://www.knowledgebase.com/og-image.jpg","width":1200},"name":"KnowledgeBase","offers":{"@id":"https://www.knowledgebase.com/#offers","@type":"AggregateOffer","availability":"https://schema.org/InStock","category":"subscription","highPrice":59,"lowPrice":0,"offerCount":3,"offers":[{"@type":"Offer","availability":"https://schema.org/InStock","category":"free-trial","description":"14-day free trial of KnowledgeBase, no credit card required.","eligibleDuration":{"@type":"QuantitativeValue","unitCode":"DAY","value":14},"name":"Free trial","price":0,"priceCurrency":"USD","url":"https://app.knowledgebase.ai/"},{"@type":"Offer","availability":"https://schema.org/InStock","category":"subscription","description":"One plan, all features, unlimited seats and unlimited articles. Billed annually (save 20%). Includes 1 knowledge base; additional knowledge bases from $21.99/mo.","name":"KnowledgeBase (annual)","price":49,"priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","billingDuration":{"@type":"QuantitativeValue","unitCode":"MON","value":12},"price":49,"priceCurrency":"USD","referenceQuantity":{"@type":"QuantitativeValue","name":"per knowledge base / month","unitCode":"MON","value":1},"unitCode":"MON"},"url":"https://www.knowledgebase.com/pricing/"},{"@type":"Offer","availability":"https://schema.org/InStock","category":"subscription","description":"One plan, all features, unlimited seats and unlimited articles. Billed monthly. Includes 1 knowledge base; additional knowledge bases from $24.99/mo.","name":"KnowledgeBase (monthly)","price":59,"priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":59,"priceCurrency":"USD","referenceQuantity":{"@type":"QuantitativeValue","name":"per knowledge base / month","unitCode":"MON","value":1},"unitCode":"MON"},"url":"https://www.knowledgebase.com/pricing/"}],"priceCurrency":"USD","seller":{"@id":"https://www.text.com/#organization"},"url":"https://www.knowledgebase.com/pricing/"},"operatingSystem":"Web Browser","provider":{"@id":"https://www.text.com/#organization"},"sameAs":["https://www.wikidata.org/wiki/Q139742112","https://www.producthunt.com/products/knowledge-base","https://www.g2.com/products/knowledgebase/reviews","https://www.capterra.com/p/248753/Knowledgebase/"],"screenshot":"https://www.knowledgebase.com/og-image.jpg","url":"https://www.knowledgebase.com/"},{"@id":"https://www.knowledgebase.com/#webpage","@type":"WebPage","about":{"@id":"https://www.text.com/#organization"},"description":"Knowledge base software for lightning-fast customer support and effortless self-service. Help your customers and support teams at the same time.","inLanguage":"en","isPartOf":{"@id":"https://www.knowledgebase.com/#website"},"mainEntity":{"@id":"https://www.knowledgebase.com/#software"},"name":"📚 Knowledge Base Software \u0026 Hosted Help Center for Your Customers","primaryImageOfPage":{"@id":"https://www.knowledgebase.com/#logo"},"url":"https://www.knowledgebase.com/"}]}
+</script>
+
+  
+
+  <link rel="icon" href="/favicon.ico">
+
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="📚 Knowledge Base Software &amp; Hosted Help Center for Your Customers" />
+  <meta property="og:description" content="Knowledge base software for lightning-fast customer support and effortless self-service. Help your customers and support teams at the same time." />
+  <meta property="og:url" content="https://www.knowledgebase.com/" />
+  <meta property="og:site_name" content="KnowledgeBase" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:description" content="Knowledge base software for lightning-fast customer support and effortless self-service. Help your customers and support teams at the same time." />
+  <meta name="twitter:title" content="📚 Knowledge Base Software &amp; Hosted Help Center for Your Customers" />
+  <meta name="twitter:site" content="@KnowledgeBaseAI" />
+
+  
+    <meta property="og:image" content="https://www.knowledgebase.com/og-image.61a5aaf608859b017721c71ab2ef7d8575967f88757b562dc84765d56713fbd7.jpg" />
+    <meta name="twitter:image" content="https://www.knowledgebase.com/og-image.61a5aaf608859b017721c71ab2ef7d8575967f88757b562dc84765d56713fbd7.jpg" />
+
+  
+    
+    <link rel="preload" as="style" href="/dist/css/main.dda5c6ffe50e615eb2547f1fd6950ce44adec77e6236b4b7b56e638e9c35e006.css">
+    <link rel="stylesheet" href="/dist/css/main.dda5c6ffe50e615eb2547f1fd6950ce44adec77e6236b4b7b56e638e9c35e006.css">
+  
+
+  <script>
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-5JDPXSM');
+  </script>
+
+  
+
+  
+</head>
+
+<body>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5JDPXSM" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  
+    
+
+
+  
+
+  
+
+
+
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+
+  <nav
+    class="c-productbar v--dark"
+    aria-label="Discover our products"
+  >
+    <p class="c-productbar__claim">Discover our products:</p>
+    <ul class="c-productbar__list">
+      
+        
+        <li class="c-productbar__item">
+          <a
+            href="https://www.text.com/?internal_campaign=product-cross-sell-topbar"
+            target="_blank"
+            rel="noreferrer"
+            class="c-productbar__link"
+            style="--ptb-hover-color: #FF0000;"
+            data-controller="track tippy"
+            data-track-category="Discover our products"
+            data-track-action="linkclick"
+            data-track-label="Text"
+            data-action="click->track#send"
+            data-tooltip="AI-powered support built to drive revenue."
+            data-placement="bottom"
+            data-theme="product-topbar
+              product-topbar-dark
+            "
+            data-max-width="none"
+          >
+            <span class="c-productbar__icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path fill-rule="evenodd" clip-rule="evenodd" d="M1.97363 3.0009C1.97363 2.41256 2.45058 1.93561 3.03893 1.93561H16.961C17.5493 1.93561 18.0263 2.41256 18.0263 3.0009V16.9991C18.0263 17.5874 17.5493 18.0644 16.961 18.0644H3.03893C2.45058 18.0644 1.97363 17.5874 1.97363 16.9991V3.0009ZM3.94727 3.90936H5.92967C5.92967 6.20678 7.7857 8.06119 10.0842 8.06119H16.0521V10.4215H5.78217C5.99305 12.6345 7.84909 14.3626 10.1265 14.3626C12.0666 14.3626 13.6695 13.1823 14.3021 11.2856H16.0525V16.0908H3.94727V3.90936Z" fill="currentColor"/><path class="c-productbar__text-knockout" d="M3.94727 3.90936H5.92967C5.92967 6.20678 7.7857 8.06119 10.0842 8.06119H16.0521V10.4215H5.78217C5.99305 12.6345 7.84909 14.3626 10.1265 14.3626C12.0666 14.3626 13.6695 13.1823 14.3021 11.2856H16.0525V16.0908H3.94727V3.90936Z" fill="#FCFCF7"/></svg></span>
+            <span class="c-productbar__name">Text</span>
+          </a>
+        </li>
+      
+        
+        <li class="c-productbar__item">
+          <a
+            href="https://www.livechat.com/?internal_campaign=product-cross-sell-topbar"
+            target="_blank"
+            rel="noreferrer"
+            class="c-productbar__link"
+            style="--ptb-hover-color: #FF5100;"
+            data-controller="track tippy"
+            data-track-category="Discover our products"
+            data-track-action="linkclick"
+            data-track-label="LiveChat"
+            data-action="click->track#send"
+            data-tooltip="Real-time conversations that convert."
+            data-placement="bottom"
+            data-theme="product-topbar
+              product-topbar-dark
+            "
+            data-max-width="none"
+          >
+            <span class="c-productbar__icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M14.4296 4.71962C11.58892 4.51557 8.42476 4.51557 5.58403 4.71962C4.98937 4.76233 4.53881 5.21766 4.4941 5.77422C4.35071 7.55911 4.33163 10.23321 4.46312 12.01629C4.50655 12.60519 5.02364 13.11079 5.72319 13.11079H7.91618V15.81599L5.72767 15.81449C3.71999 15.81449 1.91792 14.32639 1.76226 12.21539C1.62054 10.29362 1.64011 7.48044 1.7946 5.55736C1.94943 3.63007 3.4992 2.1542 5.39 2.01838C8.35992 1.80506 11.65376 1.80506 14.6237 2.01838C16.5145 2.1542 18.0642 3.63007 18.2191 5.55736C18.3736 7.48044 18.3668 10.29362 18.2251 12.21539C18.0694 14.32639 16.2715 15.82049 14.2638 15.82049L12.098 15.81899L7.91618 18.52419L7.91618 15.81599L12.0979 13.11079H14.2642C14.9637 13.11079 15.4808 12.60519 15.5242 12.01629C15.6557 10.23321 15.663 7.55911 15.5196 5.77422C15.4749 5.21766 15.0243 4.76233 14.4296 4.71962Z" fill="currentColor"/></svg></span>
+            <span class="c-productbar__name">LiveChat</span>
+          </a>
+        </li>
+      
+        
+        <li class="c-productbar__item">
+          <a
+            href="https://www.chatbot.com/?internal_campaign=product-cross-sell-topbar"
+            target="_blank"
+            rel="noreferrer"
+            class="c-productbar__link"
+            style="--ptb-hover-color: #0066FF;"
+            data-controller="track tippy"
+            data-track-category="Discover our products"
+            data-track-action="linkclick"
+            data-track-label="ChatBot.com"
+            data-action="click->track#send"
+            data-tooltip="Automate conversations, generate leads."
+            data-placement="bottom"
+            data-theme="product-topbar
+              product-topbar-dark
+            "
+            data-max-width="none"
+          >
+            <span class="c-productbar__icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6.68154 7.99568C6.38882 7.87108 6.04128 8.08335 6.04128 8.40148V10.0329C6.04128 10.2593 6.16389 10.4677 6.36881 10.564C6.99319 10.8575 8.43199 11.4412 9.99941 11.4412C11.5668 11.4412 13.0056 10.8575 13.63 10.564C13.8349 10.4677 13.9575 10.2593 13.9575 10.0329V8.40148C13.9575 8.08335 13.61 7.87108 13.3173 7.99568C12.5951 8.30312 11.3446 8.73305 9.99941 8.73305C8.65422 8.73305 7.40376 8.30312 6.68154 7.99568Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M5.72767 15.8145L7.91618 15.816L7.91619 18.5242L12.098 15.819L14.2638 15.8205C16.2715 15.8205 18.0694 14.3264 18.2251 12.2154C18.3668 10.2936 18.3736 7.48044 18.2191 5.55737C18.0642 3.63008 16.5145 2.1542 14.6237 2.01839C11.6538 1.80507 8.35992 1.80507 5.39 2.01839C3.49921 2.1542 1.94943 3.63008 1.79461 5.55737C1.64012 7.48044 1.62054 10.2936 1.76226 12.2154C1.91792 14.3264 3.72 15.8145 5.72767 15.8145ZM5.58403 4.71963C8.42476 4.51558 11.5889 4.51558 14.4297 4.71963C15.0243 4.76234 15.4749 5.21767 15.5196 5.77423C15.663 7.55912 15.6557 10.2332 15.5242 12.0163C15.4808 12.6052 14.9637 13.1108 14.2642 13.1108H12.0979L7.91618 15.816V13.1108H5.72319C5.02364 13.1108 4.50655 12.6052 4.46312 12.0163C4.33163 10.2332 4.35071 7.55912 4.4941 5.77423C4.53882 5.21767 4.98938 4.76234 5.58403 4.71963Z" fill="currentColor"/></svg></span>
+            <span class="c-productbar__name">ChatBot.com</span>
+          </a>
+        </li>
+      
+        
+        <li class="c-productbar__item">
+          <a
+            href="https://www.helpdesk.com/?internal_campaign=product-cross-sell-topbar"
+            target="_blank"
+            rel="noreferrer"
+            class="c-productbar__link"
+            style="--ptb-hover-color: #2FC774;"
+            data-controller="track tippy"
+            data-track-category="Discover our products"
+            data-track-action="linkclick"
+            data-track-label="HelpDesk.com"
+            data-action="click->track#send"
+            data-tooltip="Effortless ticketing and team collaboration."
+            data-placement="bottom"
+            data-theme="product-topbar
+              product-topbar-dark
+            "
+            data-max-width="none"
+          >
+            <span class="c-productbar__icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5.43735 16.8958C6.95819 17.0208 8.479 17.0833 9.99983 17.0833C11.52067 17.0833 13.0415 17.0208 14.5624 16.9167C16.5207 16.75 18.0624 15.0417 18.2082 12.875C18.2124 12.8155 18.2166 12.7577 18.2206 12.7015C18.2957 11.65372 18.3332 11.13023 18.3332 10.04281V7.94027L15.6248 10.29444C15.606 11.29222 15.6477 11.55453 15.5827 12.40764C15.5758 12.4986 15.5683 12.5964 15.5603 12.7028C15.4978 13.5153 14.9978 14.182 14.3936 14.2237C11.47696 14.4737 8.56235 14.4583 5.64569 14.2083C5.04152 14.1667 4.5415 13.5 4.479 12.6875C4.47256 12.6022 4.46637 12.5208 4.46043 12.4426C4.38948 11.50896 4.35403 11.02048 4.35403 10.02084L4.35446 9.99857C4.37515 8.92238 4.39624 7.82577 4.479 6.72917C4.5415 5.9375 5.0207 5.29167 5.60403 5.20833H14.2436L10.12756 8.82329L8.35654 7.19544L6.33437 8.97126L10.10315 12.43526L18.3328 5.20833H18.3332V2.5H5.43735C3.47902 2.66667 1.93735 4.375 1.79152 6.54167C1.70819 7.70834 1.6665 8.875 1.6665 10.02084C1.6665 11.11665 1.70463 11.66177 1.78084 12.7076C1.78432 12.7553 1.78788 12.8041 1.79152 12.8542C1.93735 15.0208 3.47902 16.7292 5.43735 16.8958Z" fill="currentColor"/></svg></span>
+            <span class="c-productbar__name">HelpDesk.com</span>
+          </a>
+        </li>
+      
+    </ul>
+  </nav>
+
+  <div
+    class="c-navbar u-border-b 
+      u-bg-gray-100 u-text-white u-border-gray-300
+    "
+    data-controller="show"
+  >
+    <div class="c-navbar__content">
+      
+      <a href="/" class="c-navbar__logo"
+        ><img
+          src="/images/logo-dark-mode.svg"
+          alt="KnowledgeBase logo"
+          class=""
+          width="214"
+      /></a>
+
+      <button
+        class="c-navbar__button v--dark-mode"
+        aria-expanded="false"
+        data-action="show#toggle"
+      >
+        <span data-show-target="content">Menu</span>
+        <span hidden data-show-target="content">Close</span>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 17 16"
+          width="20"
+          class="u-ml-xs"
+        >
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          >
+            <path d="M1 3.5h15" class="c-navbar__button__bar" />
+            <path d="M1 8h15" class="c-navbar__button__bar" />
+            <path d="M1 12.5h15" class="c-navbar__button__bar" />
+          </g>
+        </svg>
+      </button>
+
+      <nav
+        class="c-menu 
+          u-bg-gray-100 v--dark-mode
+         lg:u-ml-2xl"
+        data-controller="menu"
+        data-show-target="content"
+        hidden
+      >
+        <ul>
+          <li data-menu-target="root">
+            <div class="c-menu__item v--top" data-menu-target="top">
+              Product<span class="c-menu__arrow"
+                ><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.6666 6L7.99992 10.6667L3.33325 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</span
+              >
+            </div>
+            <div
+              class="c-menu__sub v--button 
+                v--dark-mode
+              "
+              style="width: 40rem"
+            >
+              <div class="c-menu__split">
+                <div>
+                  <p class="c-menu__header u-mt-1">
+                    <a href="/features/" data-menu-target="top">Features</a>
+                  </p>
+                  <ul>
+                    <li>
+                      <a
+                        href="/features/#knowledge-management"
+                        class="c-menu__item u-flex u-items-center"
+                      >
+                        <div class="u-hidden lg:u-block u-basis-2 u-pr-sm">
+                          <svg
+                            class="u-block u-mx-auto"
+                            width="20"
+                            height="17"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="M10 2.3A8.2 8.2 0 0114.5 1c1.7 0 3.3.5 4.5 1.3v13a8.2 8.2 0 00-4.5-1.3c-1.7 0-3.3.5-4.5 1.3m0-13v13-13zm0 0A8.2 8.2 0 005.5 1C3.8 1 2.2 1.5 1 2.3v13A8.2 8.2 0 015.5 14c1.7 0 3.3.5 4.5 1.3v-13z"
+                              stroke="
+                                #fff
+                              "
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                          </svg>
+                        </div>
+                        <div class="u-mt-2xs u-basis-11">
+                          Knowledge Management
+                        </div>
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="/features/#knowledge-visualization"
+                        class="c-menu__item u-flex u-items-center"
+                      >
+                        <div class="u-hidden lg:u-block u-basis-2 u-pr-sm">
+                          <svg
+                            class="u-block u-mx-auto"
+                            width="22"
+                            height="16"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="M14 8a3 3 0 11-6 0 3 3 0 016 0v0z"
+                              stroke="
+                                #fff
+                              "
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                            <path
+                              d="M1.5 8a10 10 0 0119 0 10 10 0 01-19 0z"
+                              stroke="
+                                #fff
+                              "
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                          </svg>
+                        </div>
+                        <div class="u-mt-2xs u-basis-11">
+                          Knowledge Visualisation
+                        </div>
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="/features/#reporting"
+                        class="c-menu__item u-flex u-items-center"
+                      >
+                        <div class="u-hidden lg:u-block u-basis-2 u-pr-sm">
+                          <svg
+                            class="u-block u-mx-auto"
+                            width="20"
+                            height="20"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="M9 1a9 9 0 1010 10H9V1z"
+                              stroke="
+                                #fff
+                              "
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                            <path
+                              d="M18.5 7H13V1.5A9 9 0 0118.5 7z"
+                              stroke="
+                                #fff
+                              "
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                          </svg>
+                        </div>
+                        <div class="u-mt-2xs u-basis-11">Reporting</div>
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="/integrations/livechat/"
+                        class="c-menu__item u-flex u-items-center"
+                      >
+                        <div class="u-hidden lg:u-block u-basis-2 u-pr-sm">
+                          <svg
+                            class="u-block u-mx-auto"
+                            width="24"
+                            height="24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="M23.9 15A5.7 5.7 0 0118 20H15L9 24v-3.9l6-3.9H18a1.8 1.8 0 001.9-1.6v-9a1.7 1.7 0 00-1.7-1.5 104.1 104.1 0 00-12.7 0 1.7 1.7 0 00-1.5 1.5c-.3 3-.3 6 0 9a1.8 1.8 0 001.7 1.6H9v3.9H5.8a5.7 5.7 0 01-5.7-5.2 72 72 0 010-9.6 5.6 5.6 0 015.3-5 93.7 93.7 0 0113.2 0 5.6 5.6 0 015.2 5 72 72 0 010 9.6z"
+                              fill="#FF5100"
+                            />
+                          </svg>
+                        </div>
+                        <div class="u-mt-2xs u-basis-11">
+                          LiveChat Integration
+                        </div>
+                      </a>
+                    </li>
+                  </ul>
+                  <a
+                    href="https://app.knowledgebase.ai/?source_id=header_submenu_signup&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.knowledgebase.com%2F"
+                    class="c-menu__sub__button 
+                      u-bg-black
+                     u-text-p6"
+                    data-controller="track signup"
+                    data-track-category="Signup"
+                    data-track-action="Signup Redirect"
+                    data-track-label="Start a free 14-day trial"
+                    data-action="track#send"
+                  >
+                    <span class="u-mr-xs">Start a free 14-day trial</span>
+                    <svg
+                      width="16"
+                      height="16"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M14 8H2m7.3-4.7L14 8 9.3 3.3zM14 8l-4.7 4.7L14 8z"
+                        stroke="
+                          #fff
+                        "
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                </div>
+
+                <div>
+                  <p class="c-menu__header u-mt-1">Solutions</p>
+                  <ul>
+                    <li>
+                      <a
+                        href="/customer-support-knowledge-base/"
+                        class="c-menu__item u-flex u-items-start"
+                      >
+                        <span class="c-menu__icon"
+                          ><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5.1 17.8a14 14 0 0113.8 0M15 10a3 3 0 11-6 0 3 3 0 016 0zm6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span
+                        >
+                        KnowledgeBase for Support Teams
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li data-menu-target="root">
+            <a
+              class="c-menu__item v--top"
+              href="/pricing/"
+              data-menu-target="top"
+              >Pricing</a
+            >
+          </li>
+          <li data-menu-target="root">
+            <a class="c-menu__item v--top" href="/help/" data-menu-target="top"
+              >Help&nbsp;Center</a
+            >
+          </li>
+          <li data-menu-target="root">
+            <a class="c-menu__item v--top" href="/blog/" data-menu-target="top"
+              >Blog</a
+            >
+          </li>
+        </ul>
+        <div class="v--only-mobile u-p-lg u-mt-auto u-mb-0">
+          <form
+            action="https://app.knowledgebase.ai/"
+            method="GET"
+            data-controller="track signup"
+            data-track-category="Signup"
+            data-track-action="Signup Redirect"
+            data-track-label="navigation_mobile"
+            data-action="track#send"
+            class="o-input-group u-mb-lg"
+          >
+            <input type="hidden" name="source_id" value="header_mobile_menu_form_signup" />
+<input type="hidden" name="source_type" value="website" />
+<input type="hidden" name="source_url" value="https://www.knowledgebase.com/" />
+
+            <input
+              type="email"
+              name="email"
+              class=""
+              style="border-color: #767680;"
+              placeholder="Enter your email"
+              aria-label="Business Email"
+              required
+            />
+            <div class="o-input-group__append">
+              <button type="submit" class="c-btn v--signup">
+                Sign up free
+              </button>
+            </div>
+          </form>
+          <p class="u-text-center">
+            <a
+              href="https://app.knowledgebase.ai/?source_id=header_mobile_menu_form_login&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.knowledgebase.com%2F"
+              data-controller="track signup"
+              data-track-category="Log In Button"
+              data-track-action="Instant Login"
+              data-track-label="navigation_mobile"
+              data-action="track#send"
+            >
+              Already a customer? <span class="u-text-primary">Log in</span>
+            </a>
+          </p>
+        </div>
+      </nav>
+
+      <div class="c-navbar__actions">
+        <a
+          href="https://app.knowledgebase.ai/?source_id=header_login&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.knowledgebase.com%2F"
+          class="u-text-p7-bold 
+            u-text-white
+           u-pt-xs u-pb-2xs u-px-sm"
+          data-controller="track signup"
+          data-track-category="Log In Button"
+          data-track-action="Instant Login"
+          data-track-label="Top Nav"
+          data-action="track#send"
+        >
+          Log in
+        </a>
+        <span data-controller="highlight-signup">
+          <a
+            href="https://app.knowledgebase.ai/?source_id=header_signup&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.knowledgebase.com%2F"
+            class="c-btn v--secondary 
+              v--dark-mode
+             v--sm"
+            data-highlight-signup-target="button"
+            data-controller="track signup"
+            data-track-category="Signup"
+            data-track-action="Signup Redirect"
+            data-track-label="Top Nav"
+            data-action="track#send"
+            >Sign up free</a
+          >
+        </span>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  
+
+  
+    <div class="o-wrapper">
+      
+<section class="u-relative u-bg-gray-100 u-text-white" data-controller="home">
+  <div class="o-container u-Pb-md md:u-pb-0 u-Pt-md md:u-pt-xl lg:u-Pt-lg u-relative">
+    <div class="o-decor">
+      <img src="hero-illustration-left.png" class="u-hidden lg:u-block o-decor__item v--left u-Ml-2xl u--Mt-lg" alt="" height="534" width="580" loading="eager" style="width: 580px;" />
+    </div>
+    <div class="o-decor u--mt-xl">
+      <img src="hero-illustration-right.png" class="u-hidden lg:u-block o-decor__item u-w-auto v--right u-Mr-2xl u--Mt-xl" alt="" height="699" width="810" loading="eager" style="width: 810px;" >}}
+    </div>
+    <div class="u-text-center">
+      <h1 class="u-text-p1">AI-powered knowledge base<br>at your customers’ service</h1>
+      <p class="u-text-p5 u-maxw-7 u-mx-auto">Knowledge base software for lightning-fast customer support and effortless self-service.</p>
+      <a
+        href="https://app.knowledgebase.ai/?source_id=button_signup&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.knowledgebase.com%2F"
+        class="o-signup-element t-homepage-signup-button c-btn v--signup v--lg u-mx-auto u-mb-sm u-border-3"
+        data-controller="track signup"
+        data-track-category="Signup"
+        data-track-action="Signup Redirect"
+        data-track-label="hero"
+        data-action="track#send"
+        >Sign up free</a
+      >
+
+      <img
+        src="/customers.b3f40c44ff836fcdec06cf81d90cbf302ea1ef27e21515529b96f2ac5d21d190.png"
+        
+          srcset="/customers_hu_7ef579612ef14417.png 360w, /customers_hu_6fa2812ff12fc4f4.png 590w, /customers_hu_179cda778f04b3b5.png 820w, /customers_hu_c9ab8b3282ae40ed.png 1050w, /customers_hu_775746ff0f0e6fa3.png 1280w"
+        
+        alt=""
+        class="u-Mb-lg u-Mt-md u-hidden md:u-block u-maxw-10"
+        width="1112"
+        height="35"
+        loading="eager"
+        
+        
+      />
+
+      <img
+        src="/customers-mobile.2bf150df73d59994db5f3d1271a0534cf874fb3e317153423c11e923ae373fc9.png"
+        
+          srcset="/customers-mobile_hu_3447b0fdcf8457c0.png 360w, /customers-mobile_hu_a1336855a12366d8.png 367w, /customers-mobile_hu_3c9bd63ba012157c.png 374w, /customers-mobile_hu_db9ada4f725bfba6.png 381w, /customers-mobile_hu_a06d9c83e8624098.png 388w"
+        
+        alt=""
+        class="u-Mb-md u-Mt-xs md:u-mb-0 md:u-hidden"
+        width="320"
+        height="56"
+        loading="eager"
+        
+        style="width: 320px;"
+      />
+
+    </div>
+    <div class="t-homepage-app u-relative">
+      <div class="o-decor">
+        <img
+          src="/dust-1.074ca5bdaeb8b847c522ae943b285fcbe287464801824a004c0af82bc15c282f.svg"
+          
+          alt=""
+          class="u-hidden lg:u-block o-decor__item u-maxw-4 v--left u-Ml-xl u-Mt-md"
+          width="377"
+          height="585"
+          loading="eager"
+          
+          
+        />
+
+      </div>
+      <div class="o-decor">
+        <img
+          src="/dust-2.93ba42f3530842edfcbb39ff097b6fbffa40fc0620b04efe324dbfc04a325b9f.svg"
+          
+          alt=""
+          class="u-hidden lg:u-block o-decor__item u-maxw-2 v--right v--bottom u-mr-md u-Mb-lg"
+          width="208"
+          height="260"
+          loading="eager"
+          
+          
+        />
+
+      </div>
+      <h2 class="u-text-p2 u-text-center u-Mt-md">Watch KnowledgeBase in action</h2>
+      <div class="wistia_responsive_padding t-homepage-demo" style="padding:56.25% 0 0 0;position:relative;">
+        <div class="wistia_responsive_wrapper" style="height:100%;left:0;position:absolute;top:0;width:100%;">
+          <div class="wistia_embed wistia_async_b0pqz6s07k videoFoam=true controlsVisibleOnLoad=false" style="height:100%;position:relative;width:100%">
+            <div class="wistia_swatch" style="height:100%;left:0;opacity:0;overflow:hidden;position:absolute;top:0;transition:opacity 200ms;width:100%;">
+              <img src="https://fast.wistia.com/embed/medias/b0pqz6s07k/swatch" style="filter:blur(5px);height:100%;object-fit:contain;width:100%;" alt="KnowledgeBase dashboard" height="627" width="1105" aria-hidden="true" onload="this.parentNode.style.opacity=1;" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div style="margin-top: -1px"><svg
+  width="1440"
+  height="36"
+  viewBox="0 0 1440 36"
+  class="u-block"
+  xmlns="http://www.w3.org/2000/svg"
+  style="width: 100%; height: auto;"
+  preserveAspectRatio="none"
+>
+  <rect width="100%" height="100%" fill="#1b1b20" />
+  <path
+    d="M1440 36V8.2s-105.6-1.2-160.7-6a877 877 0 00-150.5 2.5c-42.1 3.9-140 15-223 15C754 19.6 700.3 6.8 548.8 7c-143.7 0-273.4 11.5-350 12.6-76.6 1.2-198.8 0-198.8 0V36h1440z"
+    fill="#fff"
+  />
+</svg>
+</div>
+
+
+<section>
+  <div class="u-bg-white u-Pt-lg md:u-Pt-xl">
+    <div class="o-container u-maxw-11 u-relative">
+      <section class="o-feature u-Mb-lg" id="quick-answer">
+        <div>
+          <div class="md:u--Mr-3xl md:u--Ml-xl sm:u--Mr-lg u--Mr-md u--Ml-md">
+            <div
+              data-controller="lazyplay"
+              class="u-relative u-px-md md:u-Px-md u-mb-md"
+              style="
+                max-width:505px;
+              max-height:331px;"
+            >
+              <video
+                
+                  autoplay
+                
+            
+                loop
+                playsinline
+                muted
+                src="/quick-answer.5e0b7f58360bce87574a833f10723b07b1fedc8d692442350716683080e43d31.mp4"
+                width="505"
+                height="331"
+                title="KnowledgeBase quick answer preview"
+                
+                data-lazyplay-target="video"
+              ></video>
+            
+              
+            </div>
+
+          </div>
+        </div>
+        <div class="u-pt-xl">
+          <h3 class="u-text-p2 u-mb-lg">AI search<br/> = faster answers</h3>
+          <p class="u-text-p5 u-mb-md"><b>QuickAnswer</b> provides your customers with <b>tailored and immediate</b> answers to a query without the need to scroll an article.</p>
+          <a
+            href="https://app.knowledgebase.ai/?source_id=quick_answer_signup&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.knowledgebase.com%2F"
+            class="o-signup-element c-btn v--primary"
+            data-controller="track signup"
+            data-track-category="Signup"
+            data-track-action="Signup Redirect"
+            data-track-label="Help your customer faster"
+            data-action="track#send"
+            >Help your customer faster</a
+          >
+
+        </div>
+      </section>
+      <section class="o-feature v--inverse u-Mb-lg" id="workspaces">
+        <div>
+          <div class="md:u--Ml-2xl md:u--Mr-3xl sm:u--Ml-md u--Ml-2xl u--Mr-md">
+            <picture>
+                  <source
+                    type="image/avif"
+                    srcset="/hero-pic-workspaces_hu_a8f98d6859726af3.avif 320w, /hero-pic-workspaces_hu_df96d5e3a9bb61c8.avif 480w, /hero-pic-workspaces_hu_5229c4f3321d9ef3.avif 640w, /hero-pic-workspaces_hu_15969e08ec44af6c.avif 764w, /hero-pic-workspaces_hu_1cc04c3e8c8b67b0.avif 768w, /hero-pic-workspaces_hu_e9f7913321d33e17.avif 1024w, /hero-pic-workspaces_hu_167a2d24e474e62e.avif 1280w, /hero-pic-workspaces_hu_65883fa7466df14.avif 1528w"
+                    sizes="min(764px, 100vw)"
+                    width="764"
+                    height="605"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="/hero-pic-workspaces_hu_5a23e0966b31ac1f.webp 320w, /hero-pic-workspaces_hu_bb94ba09f2ac6db6.webp 480w, /hero-pic-workspaces_hu_83891d272172d9f7.webp 640w, /hero-pic-workspaces_hu_6bb9f340ef0c4946.webp 764w, /hero-pic-workspaces_hu_bc432f7b21f32a53.webp 768w, /hero-pic-workspaces_hu_13674ea0e33f0f23.webp 1024w, /hero-pic-workspaces_hu_70b7cdd037015fd2.webp 1280w, /hero-pic-workspaces_hu_dcbf1e6cdec9aadf.webp 1528w"
+                    sizes="min(764px, 100vw)"
+                    width="764"
+                    height="605"
+                  />
+                  <img
+                    src="/hero-pic-workspaces_hu_8b887fe951d1c5e2.png"
+                    srcset="/hero-pic-workspaces_hu_c196ee96ccc4e7b4.png 320w, /hero-pic-workspaces_hu_ab7b7ef7d9b9dcbb.png 480w, /hero-pic-workspaces_hu_f646a41538d06b19.png 640w, /hero-pic-workspaces_hu_d4dd6ef2103236f0.png 764w, /hero-pic-workspaces_hu_2d952fc90a467953.png 768w, /hero-pic-workspaces_hu_614ed3e4553010fa.png 1024w, /hero-pic-workspaces_hu_c4d48dff60da21f2.png 1280w, /hero-pic-workspaces_hu_8b887fe951d1c5e2.png 1528w"
+                    sizes="min(764px, 100vw)"
+                    alt="KnowledgeBase workspaces preview"
+                    width="764"
+                    height="605"
+                    loading="lazy" decoding="async" class="u-px-md md:u-Px-md u-mb-md"
+                  />
+                </picture>
+          </div>
+        </div>
+        <div class="u-pt-xl">
+          <h3 class="u-text-p2 u-mb-lg">One tool, many knowledge bases</h3>
+          <p class="u-text-p5 u-mb-md">Scale your customer support and manage different knowledge bases in one, easy-to-use dashboard.</p>
+          <a
+            href="https://app.knowledgebase.ai/?source_id=workspaces_signup&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.knowledgebase.com%2F"
+            class="o-signup-element c-btn v--primary"
+            data-controller="track signup"
+            data-track-category="Signup"
+            data-track-action="Signup Redirect"
+            data-track-label="Try multiple knowledge bases"
+            data-action="track#send"
+            >Try multiple knowledge bases</a
+          >
+
+        </div>
+      </section>
+      <section class="o-feature u-Mb-lg" id="ai-features">
+        <div>
+          <div class="md:u--Mr-xl md:u--Ml-3xl sm:u--Mr-lg u--Mr-md u--Ml-md">
+            <img
+              src="/hero-pic-ai.7b69105ad67757ba28c04309cb636d85376cdd624388a69cd5e6211dfed57e83.png"
+              
+                srcset="/hero-pic-ai_hu_85aa0d1acc35a4d7.png 360w, /hero-pic-ai_hu_9dfec360ea0eb65a.png 599w, /hero-pic-ai_hu_97c85a8f57fe369e.png 838w, /hero-pic-ai_hu_1d246fe7e7a935c3.png 1077w, /hero-pic-ai_hu_5abb7d8c643a9c3.png 1316w"
+              
+              alt="Article generation example"
+              class="u-px-md md:u-Px-md u-mb-md"
+              width="656"
+              height="583"
+              loading="lazy"
+              
+              
+            />
+
+          </div>
+        </div>
+        <div class="u-pt-xl">
+          <h3 class="u-text-p2 u-mb-lg">Use AI to generate articles in seconds</h3>
+          <p class="u-text-p5 u-mb-md">Let AI create articles, titles and keywords, so you can save time on editing and focus on more important tasks.</p>
+          <a
+            href="https://app.knowledgebase.ai/article/create?source_id=ai_features_signup&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.knowledgebase.com%2F"
+            class="o-signup-element c-btn v--primary"
+            data-controller="track signup"
+            data-track-category="Signup"
+            data-track-action="Signup Redirect"
+            data-track-label="Create your first AI article"
+            data-action="track#send"
+            >Create your first AI article</a
+          >
+
+        </div>
+      </section>
+    </div>
+  </div>
+</section>
+
+<div style="margin-top: -1px"><svg
+  width="1440"
+  height="36"
+  viewBox="0 0 1440 36"
+  class="u-block"
+  xmlns="http://www.w3.org/2000/svg"
+  style="width: 100%; height: auto;"
+  preserveAspectRatio="none"
+>
+  <rect width="100%" height="100%" fill="#fff" />
+  <path
+    d="M1440 36V8.2s-105.6-1.2-160.7-6a877 877 0 00-150.5 2.5c-42.1 3.9-140 15-223 15C754 19.6 700.3 6.8 548.8 7c-143.7 0-273.4 11.5-350 12.6-76.6 1.2-198.8 0-198.8 0V36h1440z"
+    fill="#f6f6f7"
+  />
+</svg>
+</div>
+
+<section class="u-bg-gray-900 u-Pt-lg md:u-Pt-3xl u-Pb-xl lg:u-Pb-2xl">
+  <div class="o-container u-maxw-8">
+    <div class="u-text-center u-Mb-lg">
+      <h2 class="u-text-p2 u-mb-md">Help more people faster</h2>
+      <p class="u-text-p5">Encourage self-service so that your customers can solve their problems anytime. Give your support teams a tool to significantly decrease the total case handling time.</p>
+    </div>
+  </div>
+  <div class="o-container u-relative">
+    <div class="o-decor u--ml-xl">
+      <img
+        src="/dust-3.690747167baf93e1d03bf67a1436022cf3e1a4a0789880c6529e17a8e1cf4e33.svg"
+        
+        alt=""
+        class="u-hidden lg:u-block o-decor__item u-w-auto v--bottom u--Ml-2xl u--Mb-2xl"
+        width="1392"
+        height="824"
+        loading="lazy"
+        
+        
+      />
+
+    </div>
+
+    <div class="u-maxw-11 u-mx-auto u-relative">
+      <div class="lg:u-flex lg:u--mx-md">
+        <div class="u-basis-6 u-flex u-mx-auto u-Mb-md lg:u-mb-0 u-maxw-6 md:u-px-md">
+          <div class="u-text-black v--no-underline u-block u-bg-white u-border-2 u-rounded u-px-xl md:u-Px-md u-pt-lg md:u-pt-xl u-Pb-md md:u-Pb-lg hover:u-border-black t-hover u-shadow-lg o-block-link">
+            <img
+              src="/kb-for-customers.7606447997ab6a32d8f837feff383b8bdb7f60f0d52a5ad4a08ec84a3f2c7577.png"
+              
+                srcset="/kb-for-customers_hu_1b2e29728d021219.png 360w, /kb-for-customers_hu_682276030420bc13.png 418w, /kb-for-customers_hu_9ab2cd95075244cc.png 476w, /kb-for-customers_hu_a5aea791a7548fd8.png 534w, /kb-for-customers_hu_843ba3ad0fdb1ea1.png 592w"
+              
+              alt="KnowledgeBase benefits for customers"
+              class="u-px-md md:u-Px-md u-mb-md"
+              width="295"
+              height="200"
+              loading="lazy"
+              
+              
+            />
+
+            <h3 class="u-text-p4 u-mb-lg">A knowledge base<br>for <span class="u-bg-accent u-rounded u-px-2xs">customers</span></h3>
+            <p class="u-text-p6 u-mb-md">Some people want to find answers on their own. Provide 24/7 self-service, and give your website visitors the answers they need, even with no support team around.</p>
+            <p class="u-text-p6-bold">
+              <a
+                href="#for-customers"
+                class="c-link"
+                data-controller="track"
+                data-track-category="Interactions"
+                data-track-action="Link Click"
+                data-track-label="See more benefits for customers"
+                data-action="track#send"
+              >See more benefits for customers</a>
+            </p>
+          </div>
+        </div>
+        <div class="u-basis-6 u-flex u-mx-auto u-maxw-6 md:u-px-md">
+          <div class="u-text-black v--no-underline u-block u-bg-white u-border-2 u-rounded u-px-xl md:u-Px-md u-pt-lg md:u-pt-xl u-Pb-md md:u-Pb-lg hover:u-border-black t-hover u-shadow-lg o-block-link">
+            <img
+              src="/kb-for-customer-support-teams.b8807c9f27e53271b37294beb4ec8f43cda258d762dd873c0343277d414a562b.png"
+              
+                srcset="/kb-for-customer-support-teams_hu_c0c33a300268b240.png 360w, /kb-for-customer-support-teams_hu_e2c0864943c4adda.png 371w, /kb-for-customer-support-teams_hu_76125738c8b77423.png 382w, /kb-for-customer-support-teams_hu_d7a918da3b68bb71.png 393w, /kb-for-customer-support-teams_hu_facd57432248952c.png 404w"
+              
+              alt="KnowledgeBase benefits for support teams"
+              class="u-px-lg md:u-Px-xl u-mb-lg"
+              width="201"
+              height="204"
+              loading="lazy"
+              
+              
+            />
+
+            <h3 class="u-text-p4 u-mb-lg">A knowledge base for <span class="u-bg-accent u-rounded u-px-2xs">support teams</span></h3>
+            <p class="u-text-p6 u-mb-md">Your support teams don’t have to learn all the answers by heart. They have KnowledgeBase to quickly look up the answers to customers’ questions.</p>
+            <p class="u-text-p6-bold">
+              <a
+                href="#for-agents"
+                class="c-link"
+                data-controller="track"
+                data-track-category="Interactions"
+                data-track-action="Link Click"
+                data-track-label="See more benefits for support teams"
+                data-action="track#send"
+              >See more benefits for support teams</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div style="margin-top: -1px"><svg
+  width="1440"
+  height="36"
+  viewBox="0 0 1440 36"
+  class="u-block"
+  xmlns="http://www.w3.org/2000/svg"
+  style="width: 100%; height: auto;"
+  preserveAspectRatio="none"
+>
+  <rect width="100%" height="100%" fill="#f6f6f7" />
+  <path
+    d="M1440 36V8.2s-105.6-1.2-160.7-6a877 877 0 00-150.5 2.5c-42.1 3.9-140 15-223 15C754 19.6 700.3 6.8 548.8 7c-143.7 0-273.4 11.5-350 12.6-76.6 1.2-198.8 0-198.8 0V36h1440z"
+    fill="#fff"
+  />
+</svg>
+</div>
+
+<section>
+
+  <div class="u-bg-white u-Pt-lg md:u-Pt-xl">
+
+    <div class="o-container u-maxw-11 u-relative">
+
+      <div class="o-decor u--mt-lg">
+        <img
+          src="/dust-4.b89832342dca461842c0722a692fbcfe849229700fa077b88a22c7466e84644b.svg"
+          
+          alt=""
+          class="u-hidden md:u-block o-decor__item u-w-auto v--left u-Ml-lg u--Mt-2xl"
+          width="348"
+          height="433"
+          loading="lazy"
+          
+          
+        />
+
+      </div>
+
+      <h2 class="u-text-p1 u-text-center md:u-px-lg u-mb-0 md:u-mb-xl">KnowledgeBase gives you the best of both worlds</h2>
+
+      <section class="o-feature v--inverse u-Mb-lg" id="for-customers">
+        <div>
+          <div class="md:u--Ml-2xl md:u--Mr-3xl sm:u--Ml-lg u--Ml-xl u--Mr-3xl">
+            <img
+              src="/kb-for-customers-2.762d263779c012a609a16560b0bbb8a72247b67763399a00d07e015cae3c37c0.png"
+              
+                srcset="/kb-for-customers-2_hu_48a34ec61b9c1df3.png 360w, /kb-for-customers-2_hu_4045a83bc6453695.png 690w, /kb-for-customers-2_hu_63d0b5d4a0a4394a.png 1020w, /kb-for-customers-2_hu_c68d6fc6b5f9e95e.png 1350w, /kb-for-customers-2_hu_93dabd0de6d9b8aa.png 1680w"
+              
+              alt="An example of a hosted help center"
+              class="md:u--Mr-xl"
+              width="842"
+              height="607"
+              loading="lazy"
+              
+              
+            />
+
+          </div>
+        </div>
+        <div class="u-pt-xl">
+          <h3 class="u-text-p2 u-mb-lg">The customers’ world</h3>
+          <p class="u-text-p5 u-mb-md">Chances are that your customers try to answer their questions alone before they reach out to your support agents. Help them solve their problems at their own pace.</p>
+        </div>
+      </section>
+
+      <div class="o-columns v--two">
+
+        <div class="u-basis-6 u-Mb-lg">
+          <img
+            src="/self-service.1b1a58a4cc3661186b17252e85f6a817de3fe8b8fb9187610da15a36697258fb.png"
+            
+              srcset="/self-service_hu_cf8ed1285f881e42.png 360w, /self-service_hu_57e67bbfb3eee938.png 492w, /self-service_hu_89d9edd2e44e4fea.png 624w, /self-service_hu_608a79de079e70ca.png 756w, /self-service_hu_467cecb0b28033fe.png 888w"
+            
+            alt="An example of a message to customers"
+            class="u-mb-lg md:u-Mb-md"
+            width="445"
+            height="250"
+            loading="lazy"
+            
+            
+          />
+
+          <h4 class="u-text-p3 u-mb-md">Self-service around the clock</h4>
+          <p class="u-text-p5">Help your customers find answers to their questions on their own. Anytime.</p>
+        </div>
+
+        <div class="u-basis-6 u-Mb-lg">
+          <img
+            src="/knowledge-management.7d3db7910d0e6faee5e190696b6bc2f4be3a8d677e3228530a4532888af8e58f.png"
+            
+              srcset="/knowledge-management_hu_2bf781a9d742dd3b.png 360w, /knowledge-management_hu_ec361306859210ca.png 492w, /knowledge-management_hu_ca8061c1ed246311.png 624w, /knowledge-management_hu_d05e1fc544692908.png 756w, /knowledge-management_hu_c72fbcaa7e285426.png 888w"
+            
+            alt="An example of a hosted help center"
+            class="u-mb-lg md:u-Mb-md"
+            width="445"
+            height="250"
+            loading="lazy"
+            
+            
+          />
+
+          <h4 class="u-text-p3 u-mb-md">Improved knowledge management</h4>
+          <p class="u-text-p5">Give your customers more ways to find the information they need whenever they want to contact your business.</p>
+        </div>
+
+        <div class="u-basis-6 u-Mb-lg">
+          <img
+            src="/organic-traffic.56faf6d6149efbe5604c82a946d52418c788a1bde9af2d3a33f1607e2eaec9eb.png"
+            
+              srcset="/organic-traffic_hu_4c7fb40b5860c3cb.png 360w, /organic-traffic_hu_949d306364123996.png 492w, /organic-traffic_hu_1ee5c553ad7e4ddc.png 624w, /organic-traffic_hu_5cc9d25260003fc7.png 756w, /organic-traffic_hu_9289e1aa9b5291.png 888w"
+            
+            alt="Search bar inside KnowledgeBase"
+            class="u-mb-lg md:u-Mb-md"
+            width="445"
+            height="250"
+            loading="lazy"
+            
+            
+          />
+
+          <h4 class="u-text-p3 u-mb-md">More organic traffic</h4>
+          <p class="u-text-p5">Implement an SEO-friendly knowledge base and get more potential customers by ranking higher in search results.</p>
+        </div>
+
+        <div class="u-basis-6 u-Mb-lg">
+          <img
+            src="/reduced-workload.122fac33ecbce2ed688981c82cf18b0ea1cc0722eea583d63377e4d90c45b7a2.png"
+            
+              srcset="/reduced-workload_hu_354ec0ee5d56cc64.png 360w, /reduced-workload_hu_2db1acc691c772f2.png 492w, /reduced-workload_hu_375b156d162d1e3b.png 624w, /reduced-workload_hu_719096a5cceec540.png 756w, /reduced-workload_hu_fdff863398546801.png 888w"
+            
+            alt="An example of a help center article"
+            class="u-mb-lg md:u-Mb-md"
+            width="445"
+            height="250"
+            loading="lazy"
+            
+            
+          />
+
+          <h4 class="u-text-p3 u-mb-md">Reduced workload for support teams</h4>
+          <p class="u-text-p5">Provide your customers with in-depth articles that will help them solve their problems without contacting your support team.</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div style="margin-bottom: -1px"><svg
+  width="1440"
+  height="36"
+  viewBox="0 0 1440 36"
+  class="u-block"
+  xmlns="http://www.w3.org/2000/svg"
+  style="width: 100%; height: auto;"
+  preserveAspectRatio="none"
+>
+  <rect width="100%" height="100%" fill="#fff" />
+  <path
+    d="M1440 36V8.2s-105.6-1.2-160.7-6a877 877 0 00-150.5 2.5c-42.1 3.9-140 15-223 15C754 19.6 700.3 6.8 548.8 7c-143.7 0-273.4 11.5-350 12.6-76.6 1.2-198.8 0-198.8 0V36h1440z"
+    fill="#1b1b20"
+  />
+</svg>
+</div>
+
+  <section class="u-bg-gray-100 u-Pt-lg u-pb-xl u-relative" style="z-index: 2;">
+    <div class="o-container u-relative">
+      <div class="o-decor u--mt-lg">
+        <img
+          src="/dust-5.2d8fb9027e6c58eba000fa930fd63e601124377958bc47a2f4990053a45d5d02.png"
+          
+            srcset="/dust-5_hu_b5da134053e5d12e.png 360w, /dust-5_hu_b69f2406e1847a17.png 432w, /dust-5_hu_4ade4e0d81a50855.png 504w, /dust-5_hu_46ce82342b212056.png 576w, /dust-5_hu_8bc4b41200d7b17e.png 648w"
+          
+          alt=""
+          class="u-hidden md:u-block o-decor__item u-w-auto v--left u-maxw-4 u--mt-lg"
+          width="325"
+          height="194"
+          loading="lazy"
+          
+          
+        />
+
+      </div>
+      <div class="o-decor u--mt-lg">
+        <img
+          src="/dust-6.fc5c5ed5dad6dea97e28262bf8c5edf7af13a25141e153f1bb4c40e05a84ed18.png"
+          
+            srcset="/dust-6_hu_9fc6cc0bd656bd9f.png 360w, /dust-6_hu_1648fc1ddd407002.png 528w, /dust-6_hu_c25779b128339763.png 696w, /dust-6_hu_47c93031d949d734.png 864w, /dust-6_hu_3c32f6266497ea41.png 1032w"
+          
+          alt=""
+          class="u-hidden md:u-block o-decor__item u-w-auto v--right u-maxw-5 u-Mr-2xl u--Mt-lg"
+          width="517"
+          height="265"
+          loading="lazy"
+          
+          
+        />
+
+      </div>
+      <div class="lg:u-flex">
+        <div class="u-basis-12 u-text-center lg:u-text-left">
+          <h3 class="u-text-p3 u-mb-0"><span class="u-bg-accent u-rounded u-px-xs">Provide 24/7 self-service</span></h3>
+          <p class="u-text-p5 u-text-white">Answer more questions in less time</p>
+        </div>
+        <div class="u-basis-12">
+          <div class="u-mb-sm o-signup-element">
+            <form
+              action="https://app.knowledgebase.ai/"
+              method="GET"
+              data-controller="track signup"
+              data-track-category="Signup"
+              data-track-action="Signup Redirect"
+              data-track-label="banner"
+              data-action="track#send"
+            >
+              <input type="hidden" name="source_id" value="form_signup" />
+          <input type="hidden" name="source_type" value="website" />
+          <input type="hidden" name="source_url" value="https://www.knowledgebase.com/" />
+          
+              <div
+                class="u-maxw-6 u-flex u-flex-col sm:u-flex-row"
+              >
+                <input
+                  type="email"
+                  name="email"
+                  class="u-mr-xs u-mb-xs sm:u-mb-0"
+                  style="min-width: 14rem; height:58px;"
+                  placeholder="Enter your email"
+                  aria-label="Business Email"
+                  required
+                />
+                <button
+                  type="submit"
+                  class="c-btn v--signup "
+                  style="height:58px;"
+                >
+                  Sign up free
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <p class="u-Mb-md u-text-white u-mb-0 u-text-p8 u-text-center lg:u-text-left">
+            
+              <span class="u-mr-md u-inline-block u-pb-0">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="11"
+                  height="8"
+                  class="u-mr-xs"
+                >
+                  <path
+                    d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z"
+                    fill="currentColor"
+                  ></path>
+                </svg>
+                Up to 14 days of free trial
+              </span>
+            
+            
+              <span class="u-mr-md u-inline-block u-pb-0">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="11"
+                  height="8"
+                  class="u-mr-xs"
+                >
+                  <path
+                    d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z"
+                    fill="currentColor"
+                  ></path>
+                </svg>
+                No credit card required
+              </span>
+            
+            
+              <span class="u-mr-md u-inline-block u-pb-0">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="11"
+                  height="8"
+                  class="u-mr-xs"
+                >
+                  <path
+                    d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z"
+                    fill="currentColor"
+                  ></path>
+                </svg>
+                24/7 support
+              </span>
+            
+          
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div style="margin-top: -1px"><svg
+  width="1440"
+  height="36"
+  viewBox="0 0 1440 36"
+  class="u-block"
+  xmlns="http://www.w3.org/2000/svg"
+  style="width: 100%; height: auto;"
+  preserveAspectRatio="none"
+>
+  <rect width="100%" height="100%" fill="#1b1b20" />
+  <path
+    d="M1440 36V8.2s-105.6-1.2-160.7-6a877 877 0 00-150.5 2.5c-42.1 3.9-140 15-223 15C754 19.6 700.3 6.8 548.8 7c-143.7 0-273.4 11.5-350 12.6-76.6 1.2-198.8 0-198.8 0V36h1440z"
+    fill="#fff"
+  />
+</svg>
+</div>
+
+  <div class="u-bg-white u-Pt-xl u-relative">
+
+    <div class="o-container-xl u-relative">
+      <div class="u--Mx-3xl">
+        <div class="u-relative">
+          <div class="o-decor u--Mt-2xl u-pt-lg" style="z-index: 1">
+            <img
+              src="/deco-1.49a14a22f167abf8dd60c9666c82f5778975b07a967635acdf7c084664eaedd3.svg"
+              
+              alt=""
+              class="u-hidden md:u-block o-decor__item u--Ml-md u--Mt-3xl"
+              width="1809"
+              height="733"
+              loading="lazy"
+              
+              
+            />
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="o-container u-maxw-11 u-relative">
+      <section class="o-feature u-Mb-xl lg:u--Ml-lg" id="for-agents">
+        <div>
+          <div class="u--Ml-2xl u--Mr-md sm:u--Ml-3xl md:u--Ml-2xl lg:u-mr-0">
+            <img
+              src="/kb-for-customer-support-teams-2.5a7b29a56b9d387558ee67e14efac64c5c83fd3193c91fd5104eeb05d13b993f.png"
+              
+                srcset="/kb-for-customer-support-teams-2_hu_1de6c2e2b11f2654.png 360w, /kb-for-customer-support-teams-2_hu_b57b3688f51bbe66.png 588w, /kb-for-customer-support-teams-2_hu_1c6b33b671b89712.png 816w, /kb-for-customer-support-teams-2_hu_c67caf9940868361.png 1044w, /kb-for-customer-support-teams-2_hu_e1f26335f72219ca.png 1272w"
+              
+              alt="KnowledgeBase dashboard"
+              class="u--Mt-lg"
+              width="637"
+              height="586"
+              loading="lazy"
+              
+              
+            />
+
+          </div>
+        </div>
+        <div class="u-pt-xl">
+          <h3 class="u-text-p2 u-mb-lg">The agents’ world</h3>
+          <p class="u-text-p5 u-mb-md">It's ok not to have answers to every question. No one does, and your agents aren't encyclopedias. KnowledgeBase has got them covered.</p>
+        </div>
+      </section>
+
+      <div class="o-columns v--two">
+
+        <div class="u-Mb-lg">
+          <img
+            src="/quicker-response-time.02277d8efea2eb532a6ec816f5bf36f05088cd2042d3b14a22029569c5bab49b.png"
+            
+              srcset="/quicker-response-time_hu_3b1b15302526a081.png 360w, /quicker-response-time_hu_d418cb5e75f1b151.png 492w, /quicker-response-time_hu_bde09493e8666a75.png 624w, /quicker-response-time_hu_fc53a1c21eedb43.png 756w, /quicker-response-time_hu_628c2843968ed8c1.png 888w"
+            
+            alt="KnowledgeBase inside LiveChat Agent app"
+            class="u-mb-lg md:u-Mb-md"
+            width="445"
+            height="250"
+            loading="lazy"
+            
+            
+          />
+
+          <h4 class="u-text-p3 u-mb-md">Quicker response time</h4>
+          <p class="u-text-p5">Help your customer support teams to easily find the information they need when they don’t know the answer on the spot.</p>
+        </div>
+
+        <div class="u-Mb-lg">
+          <img
+            src="/consistent-tone.df3937f47e1139880a3bccf42e2ece8d7db4c20b2645d44b20a7831d645b39ce.png"
+            
+              srcset="/consistent-tone_hu_753bd1cdd33b21cb.png 360w, /consistent-tone_hu_f1dff99a7ab6ec43.png 492w, /consistent-tone_hu_6fd32335114d735b.png 624w, /consistent-tone_hu_4f112d5a1d0d7456.png 756w, /consistent-tone_hu_182fe8c0a10af8b7.png 888w"
+            
+            alt="Images of different agents using KnowledgeBase"
+            class="u-mb-lg md:u-Mb-md"
+            width="445"
+            height="250"
+            loading="lazy"
+            
+            
+          />
+
+          <h4 class="u-text-p3 u-mb-md">Consistent tone of voice</h4>
+          <p class="u-text-p5">Stay on-brand and answer repeated questions in one style, regardless of who's on duty.</p>
+        </div>
+
+      </div>
+
+      <div class="u-Mb-lg">
+        <img
+          src="/prioritized-tasks.da581c8d512a074d4af78840cc769616f095749e751a01988fe1c882ef5665cf.png"
+          
+            srcset="/prioritized-tasks_hu_2840cf3c07e890f6.png 360w, /prioritized-tasks_hu_56308cffa4a872ee.png 730w, /prioritized-tasks_hu_6d9935f2b896ed16.png 1100w, /prioritized-tasks_hu_ab25302990727b66.png 1470w, /prioritized-tasks_hu_f05dbb7b3a2f5b0.png 1840w"
+          
+          alt="An example of a conversation flow"
+          class="u-Mb-md u-hidden md:u-block"
+          width="920"
+          height="250"
+          loading="lazy"
+          
+          
+        />
+
+        <img
+          src="/prioritized-tasks-mobile.5803bc310b6dc2033ea2f172832703f5d70d788407cac2658539844fcf40358e.png"
+          
+            srcset="/prioritized-tasks-mobile_hu_7b14d01fae24ca06.png 360w, /prioritized-tasks-mobile_hu_f2c145bc54a56deb.png 492w, /prioritized-tasks-mobile_hu_75e066c7a7382ccd.png 624w, /prioritized-tasks-mobile_hu_a1ecdaa75df5e551.png 756w, /prioritized-tasks-mobile_hu_c1e93cb052a2f638.png 888w"
+          
+          alt="An example of a conversation flow"
+          class="u-Mb-md md:u-hidden"
+          width="445"
+          height="250"
+          loading="lazy"
+          
+          
+        />
+
+        <h4 class="u-text-p3 u-mb-md">Prioritized tasks</h4>
+        <div class="md:u-flex">
+          <div class="u-basis-11 md:u-Pr-xl">
+            <p class="u-text-p5">Save your support team’s time and have them focus on more urgent tasks when customers are asking the same questions.</p>
+          </div>
+          <div class="u-basis-3">
+            <a
+              href="/features/"
+              class="c-btn v--primary u-w-full"
+              data-controller="track"
+              data-track-category="Interactions"
+              data-track-action="Link Click"
+              data-track-label="See all features"
+              data-action="track#send"
+            >See all features</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<div style="margin-bottom: -1px"><svg
+  width="1440"
+  height="36"
+  viewBox="0 0 1440 36"
+  class="u-block"
+  xmlns="http://www.w3.org/2000/svg"
+  style="width: 100%; height: auto;"
+  preserveAspectRatio="none"
+>
+  <rect width="100%" height="100%" fill="#fff" />
+  <path
+    d="M1440 36V8.2s-105.6-1.2-160.7-6a877 877 0 00-150.5 2.5c-42.1 3.9-140 15-223 15C754 19.6 700.3 6.8 548.8 7c-143.7 0-273.4 11.5-350 12.6-76.6 1.2-198.8 0-198.8 0V36h1440z"
+    fill="#1b1b20"
+  />
+</svg>
+</div>
+
+<div class="u-bg-gray-100 u-Py-lg md:u-Py-xl lg:u-Py-2xl">
+  <div class="o-container u-relative">
+
+    <div class="o-decor">
+      <img
+        src="/dust-7.0a7e65aca6a180d1d7998893ff7f6dfba852e48b0be410483b49552fd10a4a75.svg"
+        
+        alt=""
+        class="u-hidden lg:u-block o-decor__item u-maxw-2 v--left u-Ml-md u--Mt-2xl"
+        width="131"
+        height="100"
+        loading="lazy"
+        
+        
+      />
+
+    </div>
+
+    <div class="o-decor u--Mt-md">
+      <img
+        src="/dust-8.96e797e739e9b9f14abc667ec34b8facc66717963a95ecc330f9b23ac3c03c4d.svg"
+        
+        alt=""
+        class="u-hidden lg:u-block o-decor__item u-maxw-3 v--right u-Mr-3xl u--Mt-2xl"
+        width="313"
+        height="285"
+        loading="lazy"
+        
+        
+      />
+
+    </div>
+
+    <div class="o-decor u--Mb-md">
+      <img
+        src="/dust-9.64abc8370fd044f7984170e7cf134954a1d01710d9727e5a322407971f95b517.svg"
+        
+        alt=""
+        class="u-hidden lg:u-block o-decor__item u-maxw-5 v--under v--left v--bottom u--Ml-lg u--Mb-3xl"
+        width="407"
+        height="534"
+        loading="lazy"
+        
+        
+      />
+
+    </div>
+
+    <div class="o-decor u--mb-xl">
+      <img
+        src="/dust-10.1cca262d904d766f5c7db204756107ed0c9a82f1774a4d8949fa309a5992989e.svg"
+        
+        alt=""
+        class="u-hidden lg:u-block o-decor__item u-maxw-3 u-px-md v--right v--bottom u-Mr-md u--Mb-2xl"
+        width="215"
+        height="245"
+        loading="lazy"
+        
+        
+      />
+
+    </div>
+
+    <div class="lg:u-flex u-flex-wrap u--mx-md u-relative">
+
+      <div class="u-basis-6 u-px-md u-Mb-md u-flex">
+        <blockquote class="u-bg-white u-rounded u-Px-sm md:u-Px-lg u-Py-md">
+          <p class="u-text-p5 u-mb-xl u-text-quote">What we value a lot about KnowledgeBase is the ability to <strong>customize its look so that it stays consistent with our design</strong>. Adding our logo, custom domain, and a favicon makes it feel like an integral part of our website.</p>
+          <div class="md:u-flex u-items-center">
+            <div>
+              <img
+                src="/living-well.9f5eaa89fe2d18ea1b23828a13750712dbc1bc92b54d5e10dac2989ca7d8f737.png"
+                
+                  srcset="/living-well_hu_82fc7db520d8793d.png 360w, /living-well_hu_1b9e7d05da7b0bc5.png 353w, /living-well_hu_7bcbe199c2623e10.png 346w, /living-well_hu_4f021b7779c81ee5.png 339w, /living-well_hu_1a7133bcf0df2f9b.png 332w"
+                
+                alt="LivingWell logo"
+                class="u-maxw-2 u-ml-0 u-mr-lg u-mb-md md:u-mb-0"
+                width="166"
+                height="37"
+                loading="lazy"
+                
+                
+              />
+
+            </div>
+            <p class="u-text-p8 u-mb-0"><strong>Nabila Gardner</strong>,<br>from LivingWell</p>
+          </div>
+        </blockquote>
+      </div>
+
+      <div class="u-basis-6 u-px-md u-Mb-md u-flex">
+        <blockquote class="u-bg-white u-rounded u-Px-sm md:u-Px-lg u-Py-md">
+          <p class="u-text-p5 u-mb-xl lg:u-Mb-md u-text-quote">Our customers want to learn more about video making techniques. With KnowledgeBase, they can browse our resources at their own pace and <strong>solve their problems without contacting our customer support</strong>.</p>
+          <div class="md:u-flex u-items-center">
+            <div>
+              <img
+                src="/pearl-mountain.710d9e9f2a6f750fb6d21b48c61d40a302aa77549a2c5dbf293734ae6708019b.png"
+                
+                  srcset="/pearl-mountain_hu_b528996535bd66bc.png 360w, /pearl-mountain_hu_b54e62d2fb4827c8.png 308w, /pearl-mountain_hu_dc1b41e22ba8bf4e.png 256w, /pearl-mountain_hu_dfdb9eec690f6f0e.png 204w, /pearl-mountain_hu_86991c2ae79ba7c0.png 152w"
+                
+                alt="PearlMountain logo"
+                class="u-maxw-1 u-ml-0 u-mr-lg u-mb-md md:u-mb-0"
+                width="76"
+                height="76"
+                loading="lazy"
+                
+                
+              />
+
+            </div>
+            <p class="u-text-p8 u-mb-0"><strong>David Lin</strong>,<br>from PearlMountain</p>
+          </div>
+        </blockquote>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<section class="u-bg-white u-Py-md md:u-Py-lg lg:u-Py-xl u-relative">
+  <div class="o-container">
+    <div class="lg:u-flex">
+      <div class="u-basis-6 lg:u-pr-xl">
+        <img
+          src="/marcos.969ed89e5ef493707fd00bea8f265d8648ed347c0e269d87209796b070f75d99.png"
+          
+            srcset="/marcos_hu_e4b4006c7f82ea83.png 360w, /marcos_hu_c16c2f05e5eefd6.png 492w, /marcos_hu_26f556d57413fa2c.png 624w, /marcos_hu_dde370bf799443c6.png 756w, /marcos_hu_99e7a61b117bbac8.png 888w"
+          
+          alt="Marcos Bravo, LiveChat’s Brand Ambassador"
+          class="u-maxw-6 u-Mb-lg lg:u-mb-0"
+          width="445"
+          height="472"
+          loading="lazy"
+          
+          
+        />
+
+      </div>
+      <div class="u-basis-8 lg:u-pt-xl lg:u-Pl-xl">
+        <h2 class="u-text-p2 u-mb-xl">What’s a knowledge base?</h2>
+        <p class="u-text-p5-bold u-mb-xl">Knowledge base software helps you manage and share your team’s internal knowledge, and build a public help center for your customers.<p>
+        <p class="u-text-p6">On the one hand, a knowledge base gives your customers a hosted help center so they can find answers on their own before starting a chat or when your support team isn't around. On the other hand, it gives your support team a helping hand anytime they need to answer questions they don’t know the answer to on the spot.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="b--u-pt-8 b--md:u-pt-8 b--u-pb-8 b--md:u-pb-8 b--u-bg-black-50 u-border-b u-border-gray-800">
+  <div class="o-container-xl u-w-full u-mx-auto b--u-px-2 b--sm:u-px-4 b--md:u-px-6 b--lg:u-px-12 b--u-py-4 b--md:u-py-12">
+    <div>
+      <div data-controller="show-more-elements">
+        <h2 class="b--u-text-xl b--u-mb-3" id="faq">Frequently Asked Questions</h2>
+        <div class="faq b--o-grid b--o-grid--1 b--md:o-grid--2 b--o-grid--gap-0 b--md:o-grid--gap-4 b--u-mb-6">
+          <div>
+            <div class="c-faq-entry u-bg-white u-rounded-md u-shadow u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+              <button data-action="accordion-tile#toggleAnswer" class="c-faq-entry-question b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">What is a knowledge base?</button>
+              <p class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">
+                A knowledge base is a centralized and structured repository of information and data that serves as a source of knowledge within an organization and outside of it. 
+                <br />
+                <br />
+                When it comes to internal use, a knowledge base can store different types of information: internal policies, updates, onboarding materials, strategies, summaries, company values, Standard Operating Procedures, and more. 
+                <br />
+                <br />
+                On the outside, a knowledge base can also supplement customer support. A self service customer knowledge base is available 24/7 and can contain answers to common questions or information about a product, service, or a particular topic. 
+              </p>
+            </div>
+            <div class="c-faq-entry u-bg-white u-rounded-md u-shadow u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+              <button data-action="accordion-tile#toggleAnswer" class="c-faq-entry-question b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">How to create a knowledge base?</button>
+              <p class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">
+                To create a knowledge base, follow these steps:
+              </p>
+              <ol class="c-faq-entry-answer b--u-text-sm b--u-pr-4">
+                <li>Choose the platform: Select a suitable platform or knowledge base software to host and manage your content. You can try KnowledgeBase for free.</li>
+                <li>Identify the purpose and scope: Determine the main topics and categories to cover in your knowledge base.</li>
+                <li>Gather relevant information: Collect existing documentation, FAQs, and other resources to include in your knowledge base.</li>
+                <li>Organize the content: Create a logical structure with categories and subcategories to make it easy for users to navigate.</li>
+                <li>Write and format the articles: Craft clear, concise, and user-friendly articles with a consistent writing style and use visual elements like images or videos when necessary.</li>
+                <li>Test and iterate: Before launching, test the knowledge base with a small group to gather feedback and make improvements. After publishing, make sure you check analytics for more insights.</li>
+              </ol>
+            </div>
+            <div class="c-faq-entry u-bg-white u-rounded-md u-shadow u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+              <button data-action="accordion-tile#toggleAnswer" class="c-faq-entry-question b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">What is a knowledge base article?</button>
+              <p class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">
+                A knowledge base article is a standalone piece of content in a knowledge base. The article addresses a specific topic, question, or problem. It provides in-depth information, step-by-step instructions, troubleshooting tips, or solutions to help users resolve their issues independently.
+              </p>
+            </div>
+            <div class="c-faq-entry u-bg-white u-rounded-md u-shadow u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+              <button data-action="accordion-tile#toggleAnswer" class="c-faq-entry-question b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">How to write a knowledge base article?</button>
+              <p class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">
+                There are a few things to keep in mind when writing a knowledge base article. To write an effective knowledge base article:
+              </p>
+              <ol class="c-faq-entry-answer b--u-text-sm b--u-pr-4">
+                <li>Start with a clear and descriptive title.</li>
+                <li>Use a friendly and conversational tone, avoiding technical jargon.</li>
+                <li>Structure the article logically with headings and subheadings.</li>
+                <li>Provide step-by-step instructions or guidance.</li>
+                <li>Use visuals like images or screenshots to illustrate complex concepts.</li>
+                <li>Include relevant links to related articles or external resources.</li>
+                <li>Keep the content concise and to the point.</li>
+                <li>Test the article with a few users to ensure its clarity and helpfulness.</li>
+              </ol>
+            </div>
+            <div class="c-faq-entry u-bg-white u-rounded-md u-shadow u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+              <button data-action="accordion-tile#toggleAnswer" class="c-faq-entry-question b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">How to create a knowledge base for employees?</button>
+              <p class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">
+                When you sign up for KnowledgeBase, the tool offers two knowledge bases which are called Workspaces. One can be developed for customer self service and the other for internal use. A knowledge base for employees can contain: 
+              </p>
+              <ol class="c-faq-entry-answer b--u-text-sm b--u-pr-4">
+                <li>Identify the key topics and information that employees need for their roles.</li>
+                <li>Include essential company policies, procedures, and guidelines.</li>
+                <li>Organize the content into categories, such as HR, IT, product information, etc.</li>
+                <li>Ensure the knowledge base is easily searchable and accessible to all employees.</li>
+                <li>Encourage feedback and contributions from employees to keep the knowledge base up-to-date and relevant.</li>
+              </ol>
+            </div>
+          </div>
+          <div>
+            <div class="c-faq-entry u-bg-white u-rounded-md u-shadow u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+              <button data-action="accordion-tile#toggleAnswer" class="c-faq-entry-question b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">What is a customer service knowledge base?</button>
+              <p class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">
+                A customer service knowledge base is a specialized repository of support-related articles, guides, and resources designed to assist customers in finding solutions to their problems without contacting customer support. It contains frequently asked questions, troubleshooting tips, product usage guides, and other relevant information that empowers customers to resolve issues independently. 
+                <br />
+                <br />
+                The great benefit of a customer service knowledge base is that customers can solve their problems anytime they want, even when support agents are offline.
+              </p>
+            </div>
+            <div class="c-faq-entry u-bg-white u-rounded-md u-shadow u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+              <button data-action="accordion-tile#toggleAnswer" class="c-faq-entry-question b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">What is knowledge base software?</button>
+              <p class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">
+                Knowledge base software is a dedicated tool that lets you create, organize, and manage a knowledge base. It often comes with features like content editing, categorization, search, analytics, and user feedback, making it easier for businesses to build and maintain an effective knowledge base.
+              </p>
+            </div>
+            <div class="c-faq-entry u-bg-white u-rounded-md u-shadow u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+              <button data-action="accordion-tile#toggleAnswer" class="c-faq-entry-question b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">What is knowledge base management?</button>
+              <p class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">
+                Knowledge base management refers to the ongoing process of maintaining and updating the content within a knowledge base. It involves reviewing existing articles, adding new information, removing outdated content, and ensuring that all articles remain accurate, relevant, and up-to-date. Effective knowledge base management ensures that users can rely on the information provided and have a positive experience when using the knowledge base.
+              </p>
+            </div>
+            <div class="c-faq-entry u-bg-white u-rounded-md u-shadow u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+              <button data-action="accordion-tile#toggleAnswer" class="c-faq-entry-question b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">What makes a good knowledge base?</button>
+              <p class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">
+                A good knowledge base is characterized by:
+              </p>
+              <ol class="c-faq-entry-answer b--u-text-sm b--u-pr-4">
+                <li>Clear and user-friendly navigation, making it easy for users to find relevant information.</li>
+                <li>Well-organized categories and tags for efficient content browsing.</li>
+                <li>Search functionality that delivers accurate and relevant results.</li>
+                <li>Concise and straightforward articles with practical solutions.</li>
+                <li>Regular updates and maintenance to ensure accuracy and relevance.</li>
+                <li>Visual elements like images or videos to enhance understanding.</li>
+                <li>Integration of user feedback and continuous improvement based on user needs.</li>
+                <li>Multichannel access, allowing users to access the knowledge base from various devices and platforms.</li>
+              </ol>
+            </div>
+            <div class="c-faq-entry u-bg-white u-rounded-md u-shadow u-hover-lift b--u-mb-2" data-controller="accordion-tile" data-accordion-tile-target="answer">
+              <button data-action="accordion-tile#toggleAnswer" class="c-faq-entry-question b--u-px-2 b--u-pr-8 b--u-py-2 u-w-full u-block u-text-left u-bg-white u-rounded-md">Is knowledge base expensive?</button>
+              <p class="c-faq-entry-answer b--u-text-sm b--u-px-2 b--u-pr-4 u-overflow-auto">
+                It depends, because there are tools of various potential and capabilities you pay for. The cost of a knowledge base can vary widely based on several factors:
+              </p>
+
+              <ol class="c-faq-entry-answer b--u-text-sm b--u-pr-4">
+                <li>Platform: There are many platforms available for creating and maintaining knowledge bases, ranging from free, open-source solutions to paid, enterprise-level platforms. Examples include Confluence, Zendesk, and Freshdesk, among others.</li>
+                <li>Customization: A custom-built knowledge base tailored to specific needs can be more expensive than out-of-the-box solutions. Custom features, design, and integrations can add to the cost.</li>
+                <li>Maintenance: A knowledge base isn't a one-time investment. It requires regular updates to ensure accuracy and relevance, and this maintenance can incur costs, especially if you need dedicated staff or third-party services.</li>
+                <li>Hosting and infrastructure: Depending on the scale, you might need to invest in hosting, servers, and other infrastructure elements. Cloud-based solutions might come with recurring fees.</li>
+                <li>Integration: Integrating the knowledge base with other systems or platforms (e.g., CRM systems, chatbots) can also add to the cost.</li>
+                <li>Licensing: Some platforms require licensing fees, either one-time or recurring, based on the number of users, the volume of content, or other metrics.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="https://fast.wistia.com/embed/medias/b0pqz6s07k.jsonp" async></script>
+<script src="https://fast.wistia.com/assets/external/E-v1.js" async></script>
+
+    </div>
+  
+
+  
+    
+
+
+
+
+
+  <section class="u-bg-accent o-wrapper-xy">
+    <div class="o-container u-relative u-Py-lg md:u-Py-xl">
+      <div role="presentation" class="o-decor">
+        <img
+          src="/images/dust-prefooter-left.svg"
+          alt=""
+          width="396"
+          height="311"
+          loading="lazy"
+          class="u-hidden md:u-block o-decor__item u-w-auto v--under v--left u-Mt-xl u-Ml-lg"
+        />
+        <img
+          src="/images/dust-prefooter-right.svg"
+          alt=""
+          width="382"
+          height="464"
+          loading="lazy"
+          class="u-hidden md:u-block o-decor__item u-w-auto u-w-auto v--under v--right u-Mt-xl u-Mr-lg"
+        />
+      </div>
+      <div class="u-relative">
+        <p
+          class="
+            u-maxw-9
+          
+           u-mx-auto u-text-center u-text-p2 u-Mb-sm md:u-Mb-lg"
+        >
+          Help your customers and support teams at the same time
+        </p>
+
+        <form
+          action="https://app.knowledgebase.ai/"
+          method="GET"
+          data-controller="track signup"
+          data-track-category="Signup"
+          data-track-action="Signup Redirect"
+          data-track-label="prefooter"
+          data-action="track#send"
+          class="u-mb-md"
+        >
+          <input type="hidden" name="source_id" value="prefooter_signup" />
+<input type="hidden" name="source_type" value="website" />
+<input type="hidden" name="source_url" value="https://www.knowledgebase.com/" />
+
+          <div class="u-maxw-6 u-mx-auto u-flex u-flex-col sm:u-flex-row">
+            <input
+              type="email"
+              name="email"
+              class="u-mr-xs u-mb-xs sm:u-mb-0"
+              style="min-width: 14rem; height:58px;"
+              placeholder="Enter your email"
+              aria-label="Business Email"
+              required
+            />
+            <button type="submit" class="c-btn v--signup" style="height:58px;">
+              Sign up free
+            </button>
+          </div>
+        </form>
+
+        <p class="u-Mb-md u-mb-0 u-text-p6 u-text-center">
+          <span class="u-mr-md u-inline-block u-pb-0">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="11"
+              height="8"
+              class="u-mr-xs"
+            >
+              <path
+                d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z"
+                fill="currentColor"
+              ></path>
+            </svg>
+            Up to 14 days of free trial
+          </span>
+
+          <span class="u-mr-md u-inline-block u-pb-0">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="11"
+              height="8"
+              class="u-mr-xs"
+            >
+              <path
+                d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z"
+                fill="currentColor"
+              ></path>
+            </svg>
+            No credit card required
+          </span>
+
+          <span class="u-mr-md u-inline-block u-pb-0">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="11"
+              height="8"
+              class="u-mr-xs"
+            >
+              <path
+                d="M9.1.3L4 5.4l-2-2c-.3-.3-.7-.4-1-.3S0 3.5 0 4c0 .4 0 .8.3 1l2.8 2.8c.2.2.5.3.8.3s.6-.1.8-.3l6-5.9c.3-.2.4-.6.3-1a1 1 0 0 0-.8-.8c-.4 0-.8 0-1 .3z"
+                fill="currentColor"
+              ></path>
+            </svg>
+            24/7 support
+          </span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+    
+  
+  
+  
+  
+
+
+  <section
+    class="t-footer-products-section
+      v--dark u-bg-gray-100 u-text-white
+    
+      u-border-t
+      u-border-gray-200
+    "
+  >
+    <div class="o-container u-maxw-12 u-mx-auto t-footer-products__container">
+      <h2 class="u-text-center t-footer-products__title">
+        Discover our products
+      </h2>
+      <div class="t-footer-products">
+        <a
+          href="https://www.text.com/?internal_campaign=product-cross-sell-footer"
+          target="_blank"
+          rel="noopener"
+          class="t-footer-products__card t-footer-products__card--text c-link v--reset"
+          data-controller="track"
+          data-track-category="Discover our products"
+          data-track-action="linkclick"
+          data-track-label="Text"
+          data-action="click->track#send"
+        >
+          <div class="t-footer-products__image">
+            
+
+
+
+
+
+
+
+
+  
+
+  
+  
+  
+
+
+
+
+<img
+  class="t-footer-products__image-asset" src="/images/footer/cta-text-product--dark_hu_343101c1c718aede.6c43521dcc6a700252b228fd14012fbd151c41e1f65ab7584de4c2cceb3a7a96.webp" alt="Text AI customer support dashboard recommending granite-style table lamps and confirming a customer order." width="672" height="408" loading="lazy"
+    type="image/webp"
+  
+/>
+
+          </div>
+
+          <div class="t-footer-products__body">
+            <div class="t-footer-products__icon">
+              
+                
+                
+                
+                
+                
+                
+                <span class="t-footer-products__icon-asset"
+                  ><svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 14.1311C12 12.9541 12.9541 12 14.1311 12H41.8689C43.0459 12 44 12.9541 44 14.1311V41.8689C44 43.0459 43.0459 44 41.8689 44H14.1311C12.9541 44 12 43.0459 12 41.8689V14.1311Z" fill="#FF0000"/>
+<path d="M15.9492 15.8154H19.915C19.915 20.4114 23.628 24.1212 28.2262 24.1212H40.165V28.843H19.62C20.0418 33.2701 23.7548 36.7272 28.3107 36.7272C32.192 36.7272 35.3986 34.3658 36.6641 30.5716H40.1658V40.1843H15.9492V15.8154Z" fill="#FCFCF7"/>
+</svg>
+</span
+                >
+              
+            </div>
+
+            <div class="t-footer-products__text-content">
+              <div class="t-footer-products__copy">
+                <div class="t-footer-products__heading">
+                  <h3 class="u-mb-0">Text</h3>
+                  <span class="t-footer-products__chip">New</span>
+                </div>
+                <p class="u-mb-0">AI-powered support built to drive revenue</p>
+              </div>
+
+              <span class="t-footer-products__button">See more</span>
+            </div>
+          </div>
+        </a>
+
+        <div class="t-footer-products__stack">
+          
+            <a
+              href="https://www.livechat.com/?internal_campaign=product-cross-sell-footer"
+              target="_blank"
+              rel="noopener"
+              class="t-footer-products__card t-footer-products__card--product c-link v--reset"
+              data-controller="track"
+              data-track-category="Discover our products"
+              data-track-action="linkclick"
+              data-track-label="LiveChat"
+              data-action="click->track#send"
+            >
+              <div class="t-footer-products__product">
+                <div class="t-footer-products__icon">
+                  
+                  
+                    
+                    
+                    
+                    
+                    
+                    <span class="t-footer-products__icon-asset"
+                      ><?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 24.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Logo_1_" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 80 80" style="enable-background:new 0 0 80 80;" xml:space="preserve">
+<style type="text/css">
+	.t-footer-products-livechat-st0{fill:#FFFFFF;}
+	.t-footer-products-livechat-st1{fill:#FF5100;}
+</style>
+<g id="Layer_2_1_">
+	<g id="Logo">
+		<rect class="t-footer-products-livechat-st0" width="80" height="80"/>
+		<g id="Mark">
+			<path class="t-footer-products-livechat-st1" d="M59.8,44.8c-0.4,4.9-4.6,8.7-9.5,8.7H45L35,60v-6.5L45,47h5.2c1.5,0,2.8-1.1,3-2.7c0.3-5,0.3-10-0.1-15
+				c-0.1-1.4-1.2-2.5-2.6-2.5c-3.4-0.1-7-0.3-10.6-0.3s-7.2,0.1-10.6,0.4c-1.4,0.1-2.5,1.2-2.6,2.5c-0.4,5-0.4,10-0.1,15
+				c0.2,1.6,1.5,2.7,3.1,2.6H35v6.5h-5.2c-4.9,0.1-9.1-3.7-9.5-8.7c-0.3-5.3-0.3-10.7,0.1-16c0.4-4.6,4.1-8.2,8.6-8.5
+				c3.5-0.2,7.2-0.4,11-0.4s7.5,0.1,11,0.4c4.6,0.3,8.3,3.9,8.7,8.5C60,34.2,60.1,39.5,59.8,44.8z"/>
+		</g>
+	</g>
+</g>
+</svg>
+</span
+                    >
+                  
+                </div>
+
+                <div class="t-footer-products__copy">
+                  <h3 class="u-mb-0">LiveChat</h3>
+                  <p class="u-mb-0">Real-time conversations that convert</p>
+                </div>
+              </div>
+            </a>
+          
+            <a
+              href="https://www.chatbot.com/?internal_campaign=product-cross-sell-footer"
+              target="_blank"
+              rel="noopener"
+              class="t-footer-products__card t-footer-products__card--product c-link v--reset"
+              data-controller="track"
+              data-track-category="Discover our products"
+              data-track-action="linkclick"
+              data-track-label="ChatBot.com"
+              data-action="click->track#send"
+            >
+              <div class="t-footer-products__product">
+                <div class="t-footer-products__icon">
+                  
+                  
+                    
+                    
+                    
+                    
+                    
+                    <span class="t-footer-products__icon-asset"
+                      ><svg id="Logos" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><defs><style>.t-footer-products-chatbot-cls-1{fill:#fff;}.t-footer-products-chatbot-cls-2{fill:#06f;}</style></defs><rect class="t-footer-products-chatbot-cls-1" width="80" height="80"/><g id="Mark"><path class="t-footer-products-chatbot-cls-2" d="M49.5,35.7v3.9a1.44,1.44,0,0,1-.8,1.3A21.82,21.82,0,0,1,40,43a21.82,21.82,0,0,1-8.7-2.1,1.44,1.44,0,0,1-.8-1.3V35.7a1.11,1.11,0,0,1,1.1-1.1.94.94,0,0,1,.4.1,20.72,20.72,0,0,0,8,1.8,20.67,20.67,0,0,0,7.95-1.75,1.08,1.08,0,0,1,1.45.6A.45.45,0,0,1,49.5,35.7Z"/><path class="t-footer-products-chatbot-cls-2" d="M59.75,44.85a9.44,9.44,0,0,1-9.5,8.65H45L35,60V53.5L45,47h5.25a3,3,0,0,0,3-2.65,107.28,107.28,0,0,0-.1-15,2.79,2.79,0,0,0-2.6-2.55c-3.4-.15-7-.3-10.6-.3s-7.2.1-10.6.35a2.75,2.75,0,0,0-2.6,2.55,115.51,115.51,0,0,0-.1,15A2.92,2.92,0,0,0,29.75,47H35v6.5H29.75a9.41,9.41,0,0,1-9.5-8.65,113.93,113.93,0,0,1,.1-16A9.28,9.28,0,0,1,29,20.35c3.5-.25,7.25-.35,11-.35s7.5.1,11,.4a9.28,9.28,0,0,1,8.65,8.5A121.28,121.28,0,0,1,59.75,44.85Z"/></g></svg></span
+                    >
+                  
+                </div>
+
+                <div class="t-footer-products__copy">
+                  <h3 class="u-mb-0">ChatBot.com</h3>
+                  <p class="u-mb-0">Automate conversations, generate leads</p>
+                </div>
+              </div>
+            </a>
+          
+            <a
+              href="https://www.helpdesk.com/?internal_campaign=product-cross-sell-footer"
+              target="_blank"
+              rel="noopener"
+              class="t-footer-products__card t-footer-products__card--product c-link v--reset"
+              data-controller="track"
+              data-track-category="Discover our products"
+              data-track-action="linkclick"
+              data-track-label="HelpDesk.com"
+              data-action="click->track#send"
+            >
+              <div class="t-footer-products__product">
+                <div class="t-footer-products__icon">
+                  
+                  
+                    
+                    
+                    
+                    
+                    
+                    <span class="t-footer-products__icon-asset"
+                      ><svg id="Logos" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><defs><style>.t-footer-products-helpdesk-cls-1{fill:#fff;}.t-footer-products-helpdesk-cls-2{fill:#2fc774;}</style></defs><rect class="t-footer-products-helpdesk-cls-1" width="80" height="80"/><g id="Mark"><path class="t-footer-products-helpdesk-cls-2" d="M40,37.85l10.3-8.73L40.13,29c-3.6,0-7.2,0-10.6.22a2.76,2.76,0,0,0-2.63,2.52c-.23,2.1-.36,4.75-.39,7.35l0,1.45c0,2.65,0,5.25.21,7.35a2.79,2.79,0,0,0,2.57,2.53,150,150,0,0,0,21.2.26,2.74,2.74,0,0,0,2.63-2.47c.18-2,.31-4.45.39-7l6.56-5.52L60,40.94v.4c0,2.65-.17,5.3-.39,7.45a9.28,9.28,0,0,1-8.76,8.39c-3.55.26-7.3.36-11.05.32s-7.5-.24-11-.53a9.28,9.28,0,0,1-8.54-8.61c-.18-2.25-.24-5-.21-7.85l0-1.45c0-2.8.17-5.6.4-7.9a9.27,9.27,0,0,1,8.75-8.39c3.55-.21,7.3-.31,11.05-.27l20,.24-.08,6.5L39.92,46.35l-9.25-8.21L35.62,34Z"/></g></svg></span
+                    >
+                  
+                </div>
+
+                <div class="t-footer-products__copy">
+                  <h3 class="u-mb-0">HelpDesk.com</h3>
+                  <p class="u-mb-0">Effortless ticketing and team collaboration</p>
+                </div>
+              </div>
+            </a>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+  
+
+
+
+<footer
+  class="
+    u-bg-gray-100 u-text-white
+  "
+>
+  <div
+    class="u-border-b u-pt-8 
+      u-border-gray-200
+    "
+  >
+    <div class="o-container-xl">
+      <nav class="u-flex u-flex-wrap u-mb-4 u-items-start">
+        <div
+          class="u-flex-1 u-basis-12 md:u-basis-4 lg:u-basis-3 u-mb-3 u-flex md:u-block u-items-center"
+        >
+          
+          <div>
+            <a href="/" class="u-maxw-3 u-block u-mb-2">
+              <img
+                src="/images/logo-dark-mode.svg"
+                alt="KnowledgeBase logo"
+                class="sm:u-pr-4"
+                width="214"
+              />
+            </a>
+            <p class="u-text-sm sm:u-pr-4">
+              Guide&nbsp;and&nbsp;educate&nbsp;customers
+            </p>
+          </div>
+        </div>
+        <div
+          class="u-flex u-flex-wrap u-flex-1 u-basis-12 md:u-basis-8 xl:u-basis-9"
+        >
+          
+            <div
+              class="u-flex-1 u-basis-6 sm:u-basis-4 lg:u-basis-2 u-mb-3 u-pr-4"
+            >
+              <p class="u-text-xs u-text-bold u-mb-2">Product</p>
+              <ul class="u-p-0 u-m-0">
+                
+                  <li class="u-mb-2 lg:u-mb-1">
+                    <a
+                      href="https://app.knowledgebase.ai/?source_id=footer_product_signup&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.knowledgebase.com%2F"
+                      target="_blank"
+                      rel="noopener"
+                      class="u-text-xs c-link v--reset u-block"
+                      data-controller="track signup"
+                      data-track-category="Signup"
+                      data-track-action="Signup Redirect"
+                      data-track-label="Footer - Product: Free Trial"
+                      data-action="track#send"
+                    >
+                      Free Trial
+                    </a>
+                  </li>
+                
+                
+                  <li class="u-mb-2 lg:u-mb-1">
+                    <a
+                      href="/pricing/"
+                      class="u-text-xs c-link v--reset u-block"
+                      
+                      >Pricing</a
+                    >
+                  </li>
+                
+                  <li class="u-mb-2 lg:u-mb-1">
+                    <a
+                      href="/features/"
+                      class="u-text-xs c-link v--reset u-block"
+                      
+                      >Features</a
+                    >
+                  </li>
+                
+                  <li class="u-mb-2 lg:u-mb-1">
+                    <a
+                      href="/features/#knowledge-management"
+                      class="u-text-xs c-link v--reset u-block"
+                      
+                      >Knowledge Management</a
+                    >
+                  </li>
+                
+                  <li class="u-mb-2 lg:u-mb-1">
+                    <a
+                      href="/features/#knowledge-visualization"
+                      class="u-text-xs c-link v--reset u-block"
+                      
+                      >Knowledge Visualisation</a
+                    >
+                  </li>
+                
+                  <li class="u-mb-2 lg:u-mb-1">
+                    <a
+                      href="/features/#reporting"
+                      class="u-text-xs c-link v--reset u-block"
+                      
+                      >Reporting</a
+                    >
+                  </li>
+                
+                  <li class="u-mb-2 lg:u-mb-1">
+                    <a
+                      href="/integrations/livechat/"
+                      class="u-text-xs c-link v--reset u-block"
+                      
+                      >LiveChat Integration</a
+                    >
+                  </li>
+                
+              </ul>
+            </div>
+          
+            <div
+              class="u-flex-1 u-basis-6 sm:u-basis-4 lg:u-basis-2 u-mb-3 u-pr-4"
+            >
+              <p class="u-text-xs u-text-bold u-mb-2">Solutions</p>
+              <ul class="u-p-0 u-m-0">
+                
+                
+                  <li class="u-mb-2 lg:u-mb-1">
+                    <a
+                      href="/customer-support-knowledge-base/"
+                      class="u-text-xs c-link v--reset u-block"
+                      
+                      >Customer support knowledge base</a
+                    >
+                  </li>
+                
+              </ul>
+            </div>
+          
+            <div
+              class="u-flex-1 u-basis-6 sm:u-basis-4 lg:u-basis-2 u-mb-3 u-pr-4"
+            >
+              <p class="u-text-xs u-text-bold u-mb-2">Resources</p>
+              <ul class="u-p-0 u-m-0">
+                
+                
+                  <li class="u-mb-2 lg:u-mb-1">
+                    <a
+                      href="/help/"
+                      class="u-text-xs c-link v--reset u-block"
+                      
+                      >Help Center</a
+                    >
+                  </li>
+                
+                  <li class="u-mb-2 lg:u-mb-1">
+                    <a
+                      href="https://www.text.com/press/?internal_campaign=footer"
+                      class="u-text-xs c-link v--reset u-block"
+                      
+                        target="_blank" rel="noopener"
+                      
+                      >Press</a
+                    >
+                  </li>
+                
+                  <li class="u-mb-2 lg:u-mb-1">
+                    <a
+                      href="/blog/"
+                      class="u-text-xs c-link v--reset u-block"
+                      
+                      >Blog</a
+                    >
+                  </li>
+                
+              </ul>
+            </div>
+          
+            <div
+              class="u-flex-1 u-basis-6 sm:u-basis-4 lg:u-basis-2 u-mb-3 u-pr-4"
+            >
+              <p class="u-text-xs u-text-bold u-mb-2">Text Company</p>
+              <ul class="u-p-0 u-m-0">
+                
+                
+                  <li class="u-mb-2 lg:u-mb-1">
+                    <a
+                      href="https://text.com/?internal_campaign=footer"
+                      class="u-text-xs c-link v--reset u-block"
+                      
+                        target="_blank" rel="noopener"
+                      
+                      >About <span class='b--u-text-bold'>Text</span></a
+                    >
+                  </li>
+                
+                  <li class="u-mb-2 lg:u-mb-1">
+                    <a
+                      href="https://www.text.com/careers/?internal_campaign=footer"
+                      class="u-text-xs c-link v--reset u-block"
+                      
+                        target="_blank" rel="noopener"
+                      
+                      >Careers</a
+                    >
+                  </li>
+                
+                  <li class="u-mb-2 lg:u-mb-1">
+                    <a
+                      href="javascript:LC_API.open_chat_window();"
+                      class="u-text-xs c-link v--reset u-block"
+                      
+                      >Chat With Us</a
+                    >
+                  </li>
+                
+                  <li class="u-mb-2 lg:u-mb-1">
+                    <a
+                      href="https://incubator.text.com/?internal_campaign=footer"
+                      class="u-text-xs c-link v--reset u-block"
+                      
+                        target="_blank" rel="noopener"
+                      
+                      >Text Incubator</a
+                    >
+                  </li>
+                
+                  <li class="u-mb-2 lg:u-mb-1">
+                    <a
+                      href="/legal/"
+                      class="u-text-xs c-link v--reset u-block"
+                      
+                      >Legal</a
+                    >
+                  </li>
+                
+              </ul>
+            </div>
+          
+        </div>
+      </nav>
+
+      <div
+        class="u-flex sm:u-items-center lg:u-justify-between u-flex-col lg:u-flex-row u-mb-6 md:u-mb-12 lg:u-mb-8"
+      >
+        <div>
+          <div
+            class="u-hidden md:u-flex u-items-center u-flex-col md:u-flex-row u-mb-4 lg:u-mb-0"
+          >
+            <p class="u-text-sm u-text-bold u-mb-3 md:u-mb-0 u-mr-4">
+              Start your free trial
+            </p>
+            
+            <div class="u-hidden md:u-block u-mb-4 lg:u-mb-0">
+              <a
+                href="https://app.knowledgebase.ai/?source_id=footer_signup&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.knowledgebase.com%2F"
+                class="c-btn v--sm v--signup"
+                data-controller="track signup"
+                data-track-category="Signup"
+                data-track-action="Signup Redirect"
+                data-track-label="footer"
+                data-action="track#send"
+                >Sign up free</a
+              >
+            </div>
+            
+            <div class="md:u-hidden u-flex u-items-center u-mb-6 md:u-mb-0">
+              <a
+                href="https://app.knowledgebase.ai/?source_id=footer_mobile_signup&amp;source_type=website&amp;source_url=https%3A%2F%2Fwww.knowledgebase.com%2F"
+                class="c-btn v--signup u-w-full u-maxw-3 u-mx-auto"
+                data-controller="track signup"
+                data-track-category="Signup"
+                data-track-action="Signup Redirect"
+                data-track-label="footer_mobile"
+                data-action="track#send"
+                >Sign up free</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="u-maxw-5 u-mx-auto lg:u-mr-0">
+          <div
+            class="o-grid o-grid--gap-6 md:o-grid--gap-4 o-grid--4 sm:o-grid--8"
+          >
+            
+              
+              <a
+                href="https://twitter.com/KnowledgeBaseAI"
+                class="
+                  u-text-white hover:u-text-gray-800
+                "
+                ><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" id="icon-twitter" aria-labelledby="icon-twitter-title">
+  <title id="icon-twitter-title">Twitter</title>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M21.2 5a5 5 0 0 0 2.1-2.6c-1 .5-2 1-3 1.2a5 5 0 0 0-8.6 3.3l.1 1.2A14 14 0 0 1 1.7 2.9a5 5 0 0 0 1.5 6.6c-.8 0-1.6-.3-2.2-.6a5 5 0 0 0 4 4.9 5 5 0 0 1-2.3 0 5 5 0 0 0 4.6 3.5 9.9 9.9 0 0 1-7.3 2A14 14 0 0 0 21.5 6.8 10 10 0 0 0 24 4.4c-.9.4-1.8.7-2.8.8Z" fill="currentColor"/>
+</svg></a
+              >
+            
+              
+              <a
+                href="https://www.linkedin.com/showcase/knowledgebaseai/"
+                class="
+                  u-text-white hover:u-text-gray-800
+                "
+                ><svg role="img" width="24" height="24" xmlns="http://www.w3.org/2000/svg" id="icon-linkedin" aria-labelledby="icon-linkedin-title"><title id="icon-linkedin-title">LinkedIn</title><path d="M20.45 20.45H16.9v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.95v5.66H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM3.55 20.45h3.57V9H3.55v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z" fill="currentColor" fill-rule="evenodd"/></svg>
+</a
+              >
+            
+              
+              <a
+                href="https://www.facebook.com/knowledgebaseapp/"
+                class="
+                  u-text-white hover:u-text-gray-800
+                "
+                ><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" id="icon-facebook" aria-labelledby="icon-facebook-title">
+  <title id="icon-facebook-title">Facebook</title>
+  <path d="M24 12a12 12 0 1 0-13.9 12v-8.5h-3v-3.4h3V9.4c0-3 1.8-4.6 4.6-4.6l2.6.2v3h-1.5c-1.5 0-2 .9-2 1.8v2.3h3.4l-.5 3.4h-2.8V24A12 12 0 0 0 24 12.1Z" fill="currentColor"/>
+</svg></a
+              >
+            
+              
+              <a
+                href="https://www.youtube.com/livechat?sub_confirmation=1"
+                class="
+                  u-text-white hover:u-text-gray-800
+                "
+                ><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" id="icon-youtube" aria-labelledby="icon-youtube-title">
+  <title id="icon-youtube-title">YouTube</title>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.5 15.6V8.8l6.5 3.4-6.5 3.4Zm14.3-8s-.3-1.6-1-2.3c-1-1-2-1-2.4-1C17 4 12 4 12 4s-5 0-8.4.2c-.5.1-1.5.1-2.4 1-.7.8-1 2.5-1 2.5L0 11.5v1.9c0 2 .2 3.9.2 3.9s.3 1.6 1 2.4c1 1 2.1.9 2.6 1 2 .2 8.2.2 8.2.2s5 0 8.4-.2c.5 0 1.5 0 2.4-1 .7-.8 1-2.4 1-2.4l.2-4v-1.8l-.2-3.8Z" fill="currentColor"/>
+</svg></a
+              >
+            
+              
+              <a
+                href="https://www.instagram.com/livechat/"
+                class="
+                  u-text-white hover:u-text-gray-800
+                "
+                ><svg role="img" width="24" height="24" xmlns="http://www.w3.org/2000/svg" id="icon-instagram" aria-labelledby="icon-instagram-title"><title id="icon-instagram-title">Instagram</title><path d="M12 0c3.26 0 3.67.01 4.95.07a8.8 8.8 0 0 1 2.91.56c.79.3 1.46.72 2.13 1.38a5.88 5.88 0 0 1 1.38 2.13c.3.76.5 1.64.56 2.91.06 1.28.07 1.7.07 4.95 0 3.26-.01 3.67-.07 4.95a8.8 8.8 0 0 1-.56 2.91c-.3.79-.72 1.46-1.38 2.13a5.88 5.88 0 0 1-2.13 1.38c-.76.3-1.64.5-2.91.56-1.28.06-1.7.07-4.95.07-3.26 0-3.67-.01-4.95-.07a8.8 8.8 0 0 1-2.91-.56 5.88 5.88 0 0 1-2.13-1.38 5.88 5.88 0 0 1-1.38-2.13 8.8 8.8 0 0 1-.56-2.91A85.12 85.12 0 0 1 0 12c0-3.26.01-3.67.07-4.95a8.8 8.8 0 0 1 .56-2.91c.3-.79.72-1.46 1.38-2.13A5.88 5.88 0 0 1 4.14.63 8.8 8.8 0 0 1 7.05.07C8.33.01 8.75 0 12 0zm4.85 2.23A83.28 83.28 0 0 0 12 2.16c-3.2 0-3.58.01-4.85.07-1.17.06-1.8.25-2.23.42-.56.21-.96.47-1.38.9-.42.41-.68.81-.9 1.37a6.64 6.64 0 0 0-.4 2.23A83.28 83.28 0 0 0 2.15 12c0 3.2.01 3.58.07 4.85.06 1.17.25 1.8.42 2.23.21.56.47.96.9 1.38.41.42.81.68 1.37.9.43.16 1.06.35 2.23.4 1.27.07 1.65.08 4.85.08 3.2 0 3.58-.01 4.85-.07a6.64 6.64 0 0 0 2.23-.42c.56-.21.96-.47 1.38-.9.42-.41.68-.81.9-1.37.16-.43.35-1.06.4-2.23.07-1.27.08-1.65.08-4.85 0-3.2-.01-3.58-.07-4.85a6.64 6.64 0 0 0-.42-2.23 3.72 3.72 0 0 0-.9-1.38 3.72 3.72 0 0 0-1.37-.9 6.64 6.64 0 0 0-2.23-.4zM12 5.83a6.16 6.16 0 1 1 0 12.33 6.16 6.16 0 0 1 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm7.85-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z" fill="currentColor" fill-rule="evenodd"/></svg>
+</a
+              >
+            
+              
+              <a
+                href="https://www.producthunt.com/posts/knowledge-base"
+                class="
+                  u-text-white hover:u-text-gray-800
+                "
+                ><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" id="icon-producthunt" aria-labelledby="icon-producthunt-title">
+  <title id="icon-producthunt-title">Product Hunt</title>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M10.2 14.4h3.4a4.2 4.2 0 1 0 0-8.4H7.8v12h2.4v-3.6ZM0 12a12 12 0 1 1 24 0 12 12 0 0 1-24 0Zm10.2-3.6h3.4a1.8 1.8 0 1 1 0 3.6h-3.4V8.4Z" fill="currentColor"/>
+</svg></a
+              >
+            
+              
+              <a
+                href="https://dribbble.com/livechat"
+                class="
+                  u-text-white hover:u-text-gray-800
+                "
+                ><svg role="img" width="24" height="24" xmlns="http://www.w3.org/2000/svg" id="icon-dribbble" aria-labelledby="icon-dribbble-title"><title id="icon-dribbble-title">Dribbble</title><path d="M20 5.5c-.3.3-2 2.5-5.8 4a30.8 30.8 0 0 1 1 2 24 24 0 0 1 7 .4c0-2.4-.8-4.6-2.3-6.4M9.6 2.1c.3.3 2.1 2.9 3.8 6 3.7-1.4 5.2-3.5 5.4-3.8a10.2 10.2 0 0 0-9.2-2.2M2 9.9c.4 0 4.6 0 9.4-1.2-1.7-3-3.5-5.6-3.8-6-2.8 1.4-5 4-5.6 7.2m2.4 9a16.3 16.3 0 0 1 8.7-7 34 34 0 0 0-.8-1.7c-5.1 1.6-10.1 1.5-10.5 1.5v.3c0 2.6 1 5 2.6 6.9M16 21.5c-.1-1-.7-4-2.2-7.8a14 14 0 0 0-8 6.4A10.2 10.2 0 0 0 16 21.5m6.1-7.9a15 15 0 0 0-6.4-.4c1.4 3.7 2 6.7 2 7.3 2.3-1.5 4-4 4.4-6.9M12 24a12 12 0 1 1 0-24 12 12 0 0 1 0 24" fill="currentColor" fill-rule="evenodd"/></svg>
+</a
+              >
+            
+              
+              <a
+                href="https://github.com/livechat"
+                class="
+                  u-text-white hover:u-text-gray-800
+                "
+                ><svg role="img" width="24" height="24" xmlns="http://www.w3.org/2000/svg" id="icon-github" aria-labelledby="icon-github-title"><title id="icon-github-title">GitHub</title><path d="M23.2 6.1A12.3 12.3 0 0 0 12.4 0 12.3 12.3 0 0 0 1.7 6.1 12 12 0 0 0 0 12.3c0 2.7.8 5 2.4 7.2C4 21.7 6 23.2 8.5 24l.6-.1c.2-.2.3-.3.3-.5a365.7 365.7 0 0 0 0-2.3H9l-1 .1a7 7 0 0 1-1-.1c-.4 0-.8-.2-1.1-.5a2 2 0 0 1-.8-1l-.1-.3a4 4 0 0 0-.5-.8 2 2 0 0 0-.7-.7h-.1a1.2 1.2 0 0 1-.4-.5v-.1L4 17h.3l.8.4c.3.2.6.5.8.9.2.4.5.7.9 1 .3.2.7.3 1 .3h1l.7-.3c0-.7.3-1.3.8-1.7-.7 0-1.2-.1-1.7-.3-.5 0-1-.3-1.5-.6a4.3 4.3 0 0 1-2.2-2.7 8 8 0 0 1-.3-2.4c0-1.3.4-2.4 1.3-3.3-.4-1-.4-2.1 0-3.3.4-.1.9 0 1.5.2a9.8 9.8 0 0 1 2 1 11.6 11.6 0 0 1 6.2 0l.7-.3 1.4-.7c.6-.2 1-.3 1.4-.2.4 1.2.5 2.3 0 3.3 1 .9 1.4 2 1.4 3.3A8 8 0 0 1 20 14a5 5 0 0 1-.8 1.7l-1.3 1c-.6.3-1 .5-1.6.6-.5.2-1 .3-1.6.3.5.5.8 1.3.8 2.3v3.4c0 .2 0 .3.2.5h.7a12.2 12.2 0 0 0 8.5-11.6 12 12 0 0 0-1.7-6.2z" fill="currentColor" fill-rule="evenodd"/></svg>
+</a
+              >
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div
+    class="o-container-xl u-text-gray-700"
+  >
+    <div class="u-pt-3 u-pb-16">
+  <p class="u-text-p9 u-mb-0 u-pb-0" style="color: inherit;">
+    Copyright &copy; 2026 Text, Inc. All rights reserved
+  </p>
+
+  <div class="u-pt-3">
+  <p class="u-text-p9 u-mb-0 u-pb-0" style="color: inherit">
+    We use cookies and similar technologies to enhance your interactions with
+    our website and Services, including when you reach out to us on chat. This
+    comprises traffic analysis, delivering personalized content, and supporting
+    our marketing efforts. By accessing our website, interacting with our
+    Services, you agree to let us and our partners employ cookies and similar
+    technologies on your computer or devices. Click the
+    <a
+      href="/legal/cookie-policy/"
+      class="b--u-text-bold"
+      style="color: inherit"
+      >Cookie Policy</a
+    >
+    to check how you can control the use of them through your device. To
+    understand how we process your data, including through cookies, and
+    different forms of interactions with us, please read our
+    <a
+      href="/legal/privacy-policy/"
+      class="b--u-text-bold"
+      style="color: inherit"
+      >Privacy Policy</a
+    >.
+  </p>
+
+  
+</div>
+
+</div>
+
+  </div>
+</footer>
+
+
+  
+
+  
+  
+
+  
+    <script async defer src="/dist/js/main.f71cb46951aecf44d71329862aaa4ad1ac3f1a44b56c1164c111b8983e84bc68.js"></script>
+  
+    <script>
+        window.__lc = window.__lc || {};
+        window.__lc.license = 19196658;
+        
+        window.__lc.ga_version = 'gtm';
+        ;(function(n,t,c){function i(n){return e._h?e._h.apply(null,n):e._q.push(n)}var e={_q:[],_h:null,_v:"2.0",on:function(){i(["on",c.call(arguments)])},once:function(){i(["once",c.call(arguments)])},off:function(){i(["off",c.call(arguments)])},get:function(){if(!e._h)throw new Error("[LiveChatWidget] You can't use getters before load.");return i(["get",c.call(arguments)])},call:function(){i(["call",c.call(arguments)])},init:function(){var n=t.createElement("script");n.async=!0,n.type="text/javascript",n.src="https://cdn.livechatinc.com/tracking.js",t.head.appendChild(n)}};!n.__lc.asyncInit&&e.init(),n.LiveChatWidget=n.LiveChatWidget||e}(window,document,[].slice))
+
+        window.LiveChatWidget?.on("ready", () => {
+          const customerData = window.LiveChatWidget.get("customer_data");
+              
+          window.LiveChatWidget.call("update_session_variables", {
+            og_cv_is_returning: customerData.isReturning ? "true" : "false",
+          });
+        });
+    </script>
+    <noscript><a href="https://www.livechatinc.com/chat-with/1520/" rel="nofollow">Chat with us</a>, powered by <a href="https://www.livechatinc.com/?welcome" rel="noopener nofollow" target="_blank">LiveChat</a></noscript>
+  
+  <script defer src="https://www.dwin1.com/75384.js" type="text/javascript" fetchpriority="low"></script>
+</body>
+
+</html>

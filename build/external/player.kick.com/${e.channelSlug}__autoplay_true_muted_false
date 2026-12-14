@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>KICK - Player</title>
+    <base href="/" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/apple-icon.png" sizes="180x180" type="image/png" />
+    <script type="module" crossorigin src="/assets/index-CyLGqkwf.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-e9lYVEvS.css">
+  </head>
+
+  <body class="bg-surface-lowest w-xvw overflow-x-hidden">
+    <div id="root"></div>
+  <script>window.__CF$cv$params={r:'a69a741bac49a4a8',t:'MTc5NzIyMjQxOQ==',u:'01a272cdcd7f77b98b12321764c7fddc',ut:'CtJj7tcLqA0aMJ9FVZXfpX14d23WWv_hlbEz1JdLwqzjDL8Ixj6QTlWG1m1kvxmea1VXoIxVKvTxewibUKufddJbaxwklioDx7obF6QurRGbqAvn519o-sC6n_wWvaO30OZPazysQvWrf0IBoFjTuWfTUAoLh24Kv1qBWSvHO4UrRgRTMU4sBtArxMcGDmIAWQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a69a741bac49a4a8',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>

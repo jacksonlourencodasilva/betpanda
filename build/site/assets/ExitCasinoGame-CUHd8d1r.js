@@ -1,0 +1,2 @@
+import{r as o,j as n}from"./Maintenance-DmfzGwWb.js";import{a2 as e}from"./load-CzN9YOby.js";import"./index-Co_Ub5Te.js";class i extends o.Component{constructor(t){super(t)}componentDidMount(){let t;window.parent?.parent?t=window.parent.parent:window.parent&&(t=window.parent),t.postMessage({action:"exitCasinoGame"},"*"),window.location!==window.parent.location||this.props.history.push("/casino")}render(){return n.jsx("div",{})}}const w=e(i);export{i as ExitCasinoGame,w as default};
+//# sourceMappingURL=ExitCasinoGame-CUHd8d1r.js.map

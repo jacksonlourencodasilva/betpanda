@@ -1,0 +1,2129 @@
+
+
+
+
+
+
+
+
+
+<!doctype html>
+<html 
+      lang="ru-x-mtfrom-en"
+      dir="ltr">
+  <head>
+    <meta name="google-signin-client-id" content="721724668570-nbkv1cfusk7kk4eni4pjvepaus73b13t.apps.googleusercontent.com"><meta name="google-signin-scope"
+          content="profile email https://www.googleapis.com/auth/developerprofiles https://www.googleapis.com/auth/developerprofiles.award https://www.googleapis.com/auth/devprofiles.full_control.firstparty"><meta property="og:site_name" content="Google for Developers">
+    <meta property="og:type" content="website"><meta name="theme-color" content="#1a73e8"><meta charset="utf-8">
+    <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+
+    <link rel="manifest" href="/_pwa/developers/manifest.json"
+          crossorigin="use-credentials">
+    <link rel="preconnect" href="//www.gstatic.com" crossorigin>
+    <link rel="preconnect" href="//fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="//www.google-analytics.com" crossorigin><link rel="stylesheet" href="//fonts.googleapis.com/css?family=Google+Sans+Flex:400,500|Roboto:400,400italic,500,500italic,700,700italic|Roboto+Mono:400,500,700&display=swap">
+      <link rel="stylesheet"
+            href="//fonts.googleapis.com/css2?family=Material+Icons&family=Material+Symbols+Outlined&display=block"><link rel="stylesheet" href="https://www.gstatic.com/devrel-devsite/prod/v232d6f776a9644ee3096ba254fe535cb5225e90d24b04a7f40f8213a9d757ea9/developers/css/app.css">
+      <link rel="shortcut icon" href="https://www.gstatic.com/devrel-devsite/prod/v232d6f776a9644ee3096ba254fe535cb5225e90d24b04a7f40f8213a9d757ea9/developers/images/favicon-new.png">
+    <link rel="apple-touch-icon" href="https://www.gstatic.com/devrel-devsite/prod/v232d6f776a9644ee3096ba254fe535cb5225e90d24b04a7f40f8213a9d757ea9/developers/images/touchicon-180-new.png"><link rel="canonical" href="https://developers.google.com/recaptcha/docs/faq?hl=ru"><link rel="search" type="application/opensearchdescription+xml"
+            title="Google for Developers" href="https://developers.google.com/s/opensearch.xml?hl=ru">
+      <link rel="alternate" hreflang="en"
+          href="https://developers.google.com/recaptcha/docs/faq" /><link rel="alternate" hreflang="x-default" href="https://developers.google.com/recaptcha/docs/faq" /><link rel="alternate" hreflang="ar"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=ar" /><link rel="alternate" hreflang="bn"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=bn" /><link rel="alternate" hreflang="zh-Hans"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=zh-cn" /><link rel="alternate" hreflang="zh-Hant"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=zh-tw" /><link rel="alternate" hreflang="fa"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=fa" /><link rel="alternate" hreflang="fr"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=fr" /><link rel="alternate" hreflang="de"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=de" /><link rel="alternate" hreflang="he"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=he" /><link rel="alternate" hreflang="hi"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=hi" /><link rel="alternate" hreflang="id"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=id" /><link rel="alternate" hreflang="it"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=it" /><link rel="alternate" hreflang="ja"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=ja" /><link rel="alternate" hreflang="ko"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=ko" /><link rel="alternate" hreflang="pl"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=pl" /><link rel="alternate" hreflang="pt-BR"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=pt-br" /><link rel="alternate" hreflang="ru"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=ru" /><link rel="alternate" hreflang="es-419"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=es-419" /><link rel="alternate" hreflang="th"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=th" /><link rel="alternate" hreflang="tr"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=tr" /><link rel="alternate" hreflang="vi"
+          href="https://developers.google.com/recaptcha/docs/faq?hl=vi" /><link rel="alternate" type="text/markdown" href="https://developers.google.com/recaptcha/docs/faq.md.txt"><title>Часто задаваемые вопросы &nbsp;|&nbsp; reCAPTCHA &nbsp;|&nbsp; Google for Developers</title>
+
+<meta property="og:title" content="Часто задаваемые вопросы &nbsp;|&nbsp; reCAPTCHA &nbsp;|&nbsp; Google for Developers"><meta name="description" content="Здесь вы найдете ответы на вопросы о reCAPTCHA Enterprise, версиях, ограничениях, настройке и многом другом.">
+  <meta property="og:description" content="Здесь вы найдете ответы на вопросы о reCAPTCHA Enterprise, версиях, ограничениях, настройке и многом другом."><meta property="og:url" content="https://developers.google.com/recaptcha/docs/faq?hl=ru"><meta property="og:image" content="https://www.gstatic.com/devrel-devsite/prod/v232d6f776a9644ee3096ba254fe535cb5225e90d24b04a7f40f8213a9d757ea9/developers/images/opengraph/google-blue.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675"><meta property="og:locale" content="ru"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    
+    "headline": "Часто задаваемые вопросы"
+  }
+</script><script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [{
+      "@type": "ListItem",
+      "position": 1,
+      "name": "reCAPTCHA",
+      "item": "https://developers.google.com/recaptcha"
+    },{
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Часто задаваемые вопросы",
+      "item": "https://developers.google.com/recaptcha/docs/faq"
+    }]
+  }
+  </script><link rel="alternate machine-translated-from" hreflang="en"
+        href="https://developers.google.com/recaptcha/docs/faq?hl=en">
+  
+
+  
+
+  
+
+  
+
+
+    </head>
+  <body class="color-scheme--light"
+        template="page"
+        theme="google-blue"
+        type="article"
+        
+        
+        
+        layout="docs"
+        
+        
+        
+        
+        
+          
+            concierge='closed'
+          
+        
+        display-toc
+        pending>
+  
+    <devsite-progress type="indeterminate" id="app-progress"></devsite-progress>
+  
+  
+    <a href="#main-content" class="skip-link button">
+      
+      Перейти к основному контенту
+    </a>
+    <section class="devsite-wrapper">
+      <devsite-cookie-notification-bar></devsite-cookie-notification-bar>
+        <devsite-header role="banner">
+  
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="devsite-header--inner" data-nosnippet>
+  <div class="devsite-top-logo-row-wrapper-wrapper">
+    <div class="devsite-top-logo-row-wrapper">
+      <div class="devsite-top-logo-row">
+        <button type="button" id="devsite-hamburger-menu"
+          class="devsite-header-icon-button button-flat material-icons gc-analytics-event"
+          data-category="Site-Wide Custom Events"
+          data-label="Navigation menu button"
+          visually-hidden
+          aria-label="Открыть меню">
+        </button>
+        
+<div class="devsite-product-name-wrapper">
+
+  
+    
+  
+  <a href="https://developers.google.com/recaptcha?hl=ru">
+    
+  <div class="devsite-product-logo-container"
+       
+       
+       
+    size="medium"
+  >
+  
+    <picture>
+      
+      <img class="devsite-product-logo"
+           alt="reCAPTCHA"
+           src="https://www.gstatic.com/images/icons/material/product/2x/recaptcha_48dp.png"
+           srcset=" https://www.gstatic.com/images/icons/material/product/2x/recaptcha_48dp.png"
+           sizes="64px"
+           loading="lazy"
+           >
+    </picture>
+  
+  </div>
+  
+  </a>
+  
+
+  
+
+
+
+  
+  
+  <span class="devsite-product-name">
+    <ul class="devsite-breadcrumb-list"
+  >
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+    
+    
+      
+      
+        
+  <a href="https://developers.google.com/recaptcha?hl=ru"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Upper Header"
+      
+        data-value="1"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="1"
+      
+        track-metadata-eventdetail="reCAPTCHA"
+      
+    >
+    
+          reCAPTCHA
+        
+  </a>
+  
+      
+    
+  </li>
+  
+</ul>
+  </span>
+
+</div>
+        <div class="devsite-top-logo-row-middle">
+          <div class="devsite-header-upper-tabs">
+            
+           </div>
+          
+<devsite-search
+    enable-signin
+    enable-search
+    enable-suggestions
+      enable-query-completion
+    
+    enable-search-summaries
+    project-name="reCAPTCHA"
+    tenant-name="Google for Developers"
+    project-scope="/recaptcha"
+    url-scoped="https://developers.google.com/s/results/recaptcha?hl=ru"
+    
+    
+    
+    >
+  <form class="devsite-search-form" action="https://developers.google.com/s/results?hl=ru" method="GET">
+    <div class="devsite-search-container">
+      <button type="button"
+              search-open
+              class="devsite-search-button devsite-header-icon-button button-flat material-icons"
+              
+              aria-label="Открыть поиск"></button>
+      <div class="devsite-searchbox">
+        <input
+          aria-activedescendant=""
+          aria-autocomplete="list"
+          
+          aria-label="Результаты поиска"
+          aria-expanded="false"
+          aria-haspopup="listbox"
+          autocomplete="off"
+          class="devsite-search-field devsite-search-query"
+          name="q"
+          
+          placeholder="Результаты поиска"
+          role="combobox"
+          type="text"
+          value=""
+          >
+          <div class="devsite-search-image material-icons" aria-hidden="true">
+            
+              <svg class="devsite-search-ai-image" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <g clip-path="url(#clip0_6641_386)">
+                    <path d="M19.6 21L13.3 14.7C12.8 15.1 12.225 15.4167 11.575 15.65C10.925 15.8833 10.2333 16 9.5 16C7.68333 16 6.14167 15.375 4.875 14.125C3.625 12.8583 3 11.3167 3 9.5C3 7.68333 3.625 6.15 4.875 4.9C6.14167 3.63333 7.68333 3 9.5 3C10.0167 3 10.5167 3.05833 11 3.175C11.4833 3.275 11.9417 3.43333 12.375 3.65L10.825 5.2C10.6083 5.13333 10.3917 5.08333 10.175 5.05C9.95833 5.01667 9.73333 5 9.5 5C8.25 5 7.18333 5.44167 6.3 6.325C5.43333 7.19167 5 8.25 5 9.5C5 10.75 5.43333 11.8167 6.3 12.7C7.18333 13.5667 8.25 14 9.5 14C10.6667 14 11.6667 13.625 12.5 12.875C13.35 12.1083 13.8417 11.15 13.975 10H15.975C15.925 10.6333 15.7833 11.2333 15.55 11.8C15.3333 12.3667 15.05 12.8667 14.7 13.3L21 19.6L19.6 21ZM17.5 12C17.5 10.4667 16.9667 9.16667 15.9 8.1C14.8333 7.03333 13.5333 6.5 12 6.5C13.5333 6.5 14.8333 5.96667 15.9 4.9C16.9667 3.83333 17.5 2.53333 17.5 0.999999C17.5 2.53333 18.0333 3.83333 19.1 4.9C20.1667 5.96667 21.4667 6.5 23 6.5C21.4667 6.5 20.1667 7.03333 19.1 8.1C18.0333 9.16667 17.5 10.4667 17.5 12Z" fill="#5F6368"/>
+                  </g>
+                <defs>
+                <clipPath id="clip0_6641_386">
+                <rect width="24" height="24" fill="white"/>
+                </clipPath>
+                </defs>
+              </svg>
+            
+          </div>
+          <div class="devsite-search-shortcut-icon-container" aria-hidden="true">
+            <kbd class="devsite-search-shortcut-icon">/</kbd>
+          </div>
+      </div>
+    </div>
+  </form>
+  <button type="button"
+          search-close
+          class="devsite-search-button devsite-header-icon-button button-flat material-icons"
+          
+          aria-label="Закрыть поиск"></button>
+</devsite-search>
+
+        </div>
+
+        
+
+          
+
+          
+
+          
+
+          
+
+          
+<devsite-language-selector>
+  <ul role="presentation">
+    
+    
+    <li role="presentation">
+      <a role="menuitem" lang="en"
+        >English</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="de"
+        >Deutsch</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="es"
+        >Español</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="es_419"
+        >Español – América Latina</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="fr"
+        >Français</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="id"
+        >Indonesia</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="it"
+        >Italiano</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="pl"
+        >Polski</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="pt_br"
+        >Português – Brasil</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="vi"
+        >Tiếng Việt</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="tr"
+        >Türkçe</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ru"
+        >Русский</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="he"
+        >עברית</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ar"
+        >العربيّة</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="fa"
+        >فارسی</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="hi"
+        >हिंदी</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="bn"
+        >বাংলা</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="th"
+        >ภาษาไทย</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="zh_cn"
+        >中文 – 简体</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="zh_tw"
+        >中文 – 繁體</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ja"
+        >日本語</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ko"
+        >한국어</a>
+    </li>
+    
+  </ul>
+</devsite-language-selector>
+
+
+          
+
+        
+
+        
+          <devsite-user 
+                        
+                        
+                          enable-profiles
+                        
+                        
+                          fp-auth
+                        
+                        id="devsite-user">
+            
+              
+              <span class="button devsite-top-button" aria-hidden="true" visually-hidden>Войти</span>
+            
+          </devsite-user>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="devsite-collapsible-section
+    ">
+    <div class="devsite-header-background">
+      
+        
+      
+      
+        <div class="devsite-doc-set-nav-row">
+          
+          
+            
+            
+  <devsite-tabs class="lower-tabs">
+
+    <nav class="devsite-tabs-wrapper" aria-label="Нижние вкладки">
+      
+        
+          <tab  >
+            
+    <a href="https://developers.google.com/recaptcha?hl=ru"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://developers.google.com/recaptcha?hl=ru"
+    
+       track-type="nav"
+       track-metadata-position="nav - home"
+       track-metadata-module="primary nav"
+       
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Главная"
+         
+           track-name="home"
+         
+       >
+    Главная
+  
+    </a>
+    
+  
+          </tab>
+        
+      
+        
+          <tab  >
+            
+    <a href="https://developers.google.com/recaptcha/intro?hl=ru"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://developers.google.com/recaptcha/intro?hl=ru"
+    
+       track-type="nav"
+       track-metadata-position="nav - путеводители"
+       track-metadata-module="primary nav"
+       
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Путеводители"
+         
+           track-name="путеводители"
+         
+       >
+    Путеводители
+  
+    </a>
+    
+  
+          </tab>
+        
+      
+        
+          <tab  class="devsite-active">
+            
+    <a href="https://developers.google.com/recaptcha/docs/faq?hl=ru"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://developers.google.com/recaptcha/docs/faq?hl=ru"
+    
+       track-type="nav"
+       track-metadata-position="nav - поддерживать"
+       track-metadata-module="primary nav"
+       aria-label="Поддерживать, selected" 
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Поддерживать"
+         
+           track-name="поддерживать"
+         
+       >
+    Поддерживать
+  
+    </a>
+    
+  
+          </tab>
+        
+      
+    </nav>
+
+  </devsite-tabs>
+
+          
+          
+        </div>
+      
+    </div>
+  </div>
+
+</div>
+
+
+
+  
+</devsite-header>
+        <devsite-book-nav scrollbars >
+          
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="devsite-book-nav-filter"
+     >
+  <span class="filter-list-icon material-icons" aria-hidden="true"></span>
+  <input type="text"
+         placeholder="Фильтр"
+         
+         aria-label="Введите текст для фильтрации"
+         role="searchbox">
+  
+  <span class="filter-clear-button hidden"
+        data-title="Сбросить фильтр"
+        aria-label="Сбросить фильтр"
+        role="button"
+        tabindex="0"></span>
+</div>
+
+<nav class="devsite-book-nav devsite-nav nocontent"
+     aria-label="Боковое меню">
+  <div class="devsite-mobile-header" data-nosnippet>
+    <button type="button"
+            id="devsite-close-nav"
+            class="devsite-header-icon-button button-flat material-icons gc-analytics-event"
+            data-category="Site-Wide Custom Events"
+            data-label="Close navigation"
+            aria-label="Закрыть строку навигации">
+    </button>
+    <div class="devsite-product-name-wrapper">
+
+  
+    
+  
+  <a href="https://developers.google.com/recaptcha?hl=ru">
+    
+  <div class="devsite-product-logo-container"
+       
+       
+       
+    size="medium"
+  >
+  
+    <picture>
+      
+      <img class="devsite-product-logo"
+           alt="reCAPTCHA"
+           src="https://www.gstatic.com/images/icons/material/product/2x/recaptcha_48dp.png"
+           srcset=" https://www.gstatic.com/images/icons/material/product/2x/recaptcha_48dp.png"
+           sizes="64px"
+           loading="lazy"
+           >
+    </picture>
+  
+  </div>
+  
+  </a>
+  
+
+  
+
+
+  
+      <span class="devsite-product-name">
+        
+        
+        <ul class="devsite-breadcrumb-list"
+  >
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+    
+    
+      
+      
+        
+  <a href="https://developers.google.com/recaptcha?hl=ru"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Upper Header"
+      
+        data-value="1"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="1"
+      
+        track-metadata-eventdetail="reCAPTCHA"
+      
+    >
+    
+          reCAPTCHA
+        
+  </a>
+  
+      
+    
+  </li>
+  
+</ul>
+      </span>
+    
+
+</div>
+  </div>
+
+  <div class="devsite-book-nav-wrapper" data-nosnippet>
+    <div class="devsite-mobile-nav-top">
+      
+        <ul class="devsite-nav-list">
+          
+            
+<li class="devsite-nav-item">
+
+  
+  <a href="/recaptcha"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Главная"
+      
+        track-name="home"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Главная"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Главная
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+          
+            
+<li class="devsite-nav-item">
+
+  
+  <a href="/recaptcha/intro"
+    
+       class="devsite-nav-title gc-analytics-event
+              devsite-nav-has-children
+              "
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Путеводители"
+      
+        track-name="путеводители"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Путеводители"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Путеводители
+   </span>
+    
+    <span class="devsite-nav-icon material-icons" data-icon="forward"
+          >
+    </span>
+    
+  
+  </a>
+  
+
+</li>
+
+          
+            
+<li class="devsite-nav-item">
+
+  
+  <a href="/recaptcha/docs/faq"
+    
+       class="devsite-nav-title gc-analytics-event
+              devsite-nav-has-children
+              devsite-nav-active"
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Поддерживать"
+      
+        track-name="поддерживать"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Поддерживать"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Поддерживать
+   </span>
+    
+    <span class="devsite-nav-icon material-icons" data-icon="forward"
+          >
+    </span>
+    
+  
+  </a>
+  
+
+</li>
+
+          
+          
+          
+        </ul>
+      
+    </div>
+    
+      <div class="devsite-mobile-nav-bottom">
+        
+          
+          <ul class="devsite-nav-list" menu="_book">
+            <li class="devsite-nav-item"><a href="/recaptcha/docs/faq"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Часто задаваемые вопросы</span></a></li>
+
+  <li class="devsite-nav-item
+           devsite-nav-external"><a href="https://stackoverflow.com/questions/tagged/recaptcha"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Переполнение стека</span><span class="devsite-nav-icon material-icons"
+        data-icon="external"
+        data-title="Внешний"
+        aria-hidden="true"></span></a></li>
+
+  <li class="devsite-nav-item"><a href="/recaptcha/docs/changelog"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Журнал изменений</span></a></li>
+          </ul>
+        
+        
+        
+          
+    
+  
+    
+  
+    
+  
+        
+      </div>
+    
+  </div>
+</nav>
+          
+        </devsite-book-nav>
+      
+      <section id="gc-wrapper">
+        <main role="main" id="main-content" class="devsite-main-content"
+            
+              has-book-nav
+              has-sidebar
+            >
+          <div class="devsite-sidebar">
+            <div class="devsite-sidebar-content" data-nosnippet>
+                
+                <devsite-toc class="devsite-nav"
+                            role="navigation"
+                            aria-label="Содержание"
+                            depth="2"
+                            scrollbars
+                  ></devsite-toc>
+                <devsite-recommendations-sidebar class="nocontent devsite-nav">
+                </devsite-recommendations-sidebar>
+            </div>
+          </div>
+          <devsite-content>
+            
+              
+
+
+
+
+
+
+
+
+
+
+<article class="devsite-article">
+  
+  
+  
+    <div class="devsite-banner devsite-banner-announcement nocontent" data-nosnippet
+      
+        
+    background="google-red"
+  
+      >
+      <div class="devsite-banner-message">
+        <div class="devsite-banner-message-text">
+          <strong>Эта страница устарела. Дополнительную информацию см. на странице документации <a href="https://docs.cloud.google.com/recaptcha/docs?hl=ru">Google Cloud Fraud Defense</a></strong> .
+        </div>
+      </div>
+    </div>
+  
+  
+  
+    <div class="devsite-banner devsite-banner-translated nocontent">
+      <div class="devsite-banner-message">
+        <div class="devsite-banner-message-text">
+          <img src="https://developers.google.com/_static/images/translated.svg?hl=ru"
+               class="devsite-banner-translated-image invert"
+               alt="">
+          <span class="devsite-banner-translated-text">
+            
+            Чтобы переводить контент на ваш предпочитаемый язык, Google использует технологии на основе искусственного интеллекта. Переводы от ИИ могут содержать ошибки.
+          </span>
+        </div>
+        <devsite-switch-to-english-button></devsite-switch-to-english-button>
+      </div>
+    </div>
+  
+
+  <div class="devsite-article-meta nocontent" role="navigation" data-nosnippet>
+    
+    
+    <ul class="devsite-breadcrumb-list"
+  
+    aria-label="Строка навигации">
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+    
+    
+      
+        
+  <a href="https://developers.google.com/?hl=ru"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Breadcrumbs"
+      
+        data-value="1"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="1"
+      
+        track-metadata-eventdetail=""
+      
+    >
+    
+          Главная
+        
+  </a>
+  
+      
+    
+  </li>
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+      
+      <div class="devsite-breadcrumb-guillemet material-icons" aria-hidden="true"></div>
+    
+    
+    
+      
+        
+  <a href="https://developers.google.com/products?hl=ru"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Breadcrumbs"
+      
+        data-value="2"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="2"
+      
+        track-metadata-eventdetail=""
+      
+    >
+    
+          Товары
+        
+  </a>
+  
+      
+    
+  </li>
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+      
+      <div class="devsite-breadcrumb-guillemet material-icons" aria-hidden="true"></div>
+    
+    
+    
+      
+        
+  <a href="https://developers.google.com/recaptcha?hl=ru"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Breadcrumbs"
+      
+        data-value="3"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="3"
+      
+        track-metadata-eventdetail="reCAPTCHA"
+      
+    >
+    
+          reCAPTCHA
+        
+  </a>
+  
+      
+    
+  </li>
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+      
+      <div class="devsite-breadcrumb-guillemet material-icons" aria-hidden="true"></div>
+    
+    
+    
+      
+        
+  <a href="https://developers.google.com/recaptcha/docs/faq?hl=ru"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Breadcrumbs"
+      
+        data-value="4"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="4"
+      
+        track-metadata-eventdetail=""
+      
+    >
+    
+          Поддерживать
+        
+  </a>
+  
+      
+    
+  </li>
+  
+</ul>
+    
+      
+    <devsite-thumb-rating position="header">
+    </devsite-thumb-rating>
+  
+    
+  </div>
+  
+    <h1 class="devsite-page-title" tabindex="-1">
+      Часто задаваемые вопросы<span data-nosnippet>
+    <devsite-actions hidden><devsite-feature-tooltip
+      ack-key="AckCollectionsBookmarkTooltipDismiss"
+      analytics-category="Site-Wide Custom Events"
+      analytics-action-show="Callout Profile displayed"
+      analytics-action-close="Callout Profile dismissed"
+      analytics-label="Create Collection Callout"
+      class="devsite-page-bookmark-tooltip nocontent"
+      dismiss-button="true"
+      id="devsite-collections-dropdown"
+      
+      dismiss-button-text="Закрыть"
+
+      
+      close-button-text="ОК">
+
+    
+    
+      <devsite-bookmark></devsite-bookmark>
+    
+
+    <span slot="popout-heading" data-nosnippet>
+      
+      Оптимизируйте свои подборки
+    </span>
+    <span slot="popout-contents" data-nosnippet>
+      
+      Сохраняйте и классифицируйте контент в соответствии со своими настройками.
+    </span>
+  </devsite-feature-tooltip>
+      <devsite-llm-tools></devsite-llm-tools></devsite-actions>
+  </span>
+  
+      
+    </h1>
+  <div class="devsite-page-title-meta"><devsite-view-release-notes></devsite-view-release-notes></div>
+  
+
+  <devsite-toc class="devsite-nav"
+    depth="2"
+    devsite-toc-embedded
+    >
+  </devsite-toc>
+  <div class="devsite-article-body clearfix
+  ">
+
+  
+    
+    
+    
+
+
+<dl>
+  <dt id="upgrade">
+    <h3 data-text="Нужно ли мне использовать reCAPTCHA Enterprise?" id="should-i-use-recaptcha-enterprise" tabindex="-1">Нужно ли мне использовать reCAPTCHA Enterprise?</h3>
+  </dt>
+  <dd>
+    <p>
+      reCAPTCHA Enterprise предлагает до 10 000 бесплатных проверок в месяц и дополнительные функции.
+      <a class="gc-analytics-event" data-category="recaptcha" data-label="cloud/recaptcha-enterprise/docs/compare-versions / Other features" href="https://cloud.google.com/recaptcha-enterprise/docs/compare-versions?hl=ru">Другие функции,</a> например аналитика в реальном времени, – это то, с чего стоит начать большинству разработчиков.
+      <a class="gc-analytics-event" data-category="recaptcha" data-label="cloud/recaptcha-enterprise - Get started here" href="https://www.google.com/recaptcha/admin/enterprise?hl=ru">
+        Начните работу.</a>
+    </p>
+  </dd>
+
+  <dt id="upgrade">
+    <h3 data-text="Можно ли использовать reCAPTCHA со сторонними решениями?" id="can-i-use-recaptcha-with-third-party-solutions" tabindex="-1">Можно ли использовать reCAPTCHA со сторонними решениями?</h3>
+  </dt>
+  <dd>
+    <p>
+      Да, вы можете использовать как reCAPTCHA (не корпоративную версию), так и reCAPTCHA Enterprise. Обычно стороннее решение запрашивает открытый ключ и секретный ключ или ключ API. Предоставляйте секретный ключ и ключ API только надежным третьим лицам.
+    </p>
+  </dd>
+
+  <dt id="migrating-to-Enterprise">
+    <h3 data-text="Как перейти на reCAPTCHA Enterprise с версии 2 или 3?" id="how-to-migrate-to-recaptcha-enterprise-from-v2-or-v3" tabindex="-1">Как перейти на reCAPTCHA Enterprise с версии 2 или 3?</h3>
+  </dt>
+  <dd>
+    <p>
+      <a class="gc-analytics-event" data-category="recaptcha" data-label="cloud/recaptcha-enterprise/docs/migrate-recaptcha - migration process" href="http://cloud.google.com/recaptcha-enterprise/docs/migrate-recaptcha?hl=ru">Процесс переноса</a> занимает 5–10 минут и не требует изменения кода.</p>
+  </dd>
+
+  <dt id="v2-vs-v3">
+    <h3 data-text="Какую версию reCAPTCHA выбрать: v2 или v3?" id="should-i-use-recaptcha-v2-or-v3" tabindex="-1">Какую версию reCAPTCHA выбрать: v2 или v3?</h3>
+  </dt>
+  <dd>
+    <p>
+      reCAPTCHA v3 предназначена для владельцев сайтов, которые хотят получать больше данных о трафике.
+      Дополнительную информацию можно найти в <a href="https://developers.google.com/recaptcha/docs/v3?hl=ru">руководстве для разработчиков по reCAPTCHA v3</a>.
+    </p>
+    <p>Мы обеспечиваем безопасность и удобство использования версии 2.</p>
+    <p>
+      Подробнее <a href="https://developers.google.com/recaptcha/docs/versions?hl=ru">о различиях между reCAPTCHA v2 и v3</a>…
+    </p>
+  </dd>
+
+  <dt id="cookies">
+    <h3 data-text="Использует ли reCAPTCHA файлы cookie?" id="does-recaptcha-use-cookies" tabindex="-1">Использует ли reCAPTCHA файлы cookie?</h3>
+  </dt>
+  <dd>
+    При выполнении reCAPTCHA устанавливает необходимый файл cookie (_GRECAPTCHA) для анализа рисков.
+    Если вы не хотите использовать домен www.google.com, в котором могут быть заданы другие файлы cookie, вы можете использовать www.recaptcha.net.
+  </dd>
+  <dt id="volume">
+    <h3 data-text="Есть ли ограничения на количество запросов/сек или дневное ограничение при использовании reCAPTCHA?" id="are-there-any-qps-or-daily-limits-on-my-use-of-recaptcha" tabindex="-1">Есть ли ограничения на количество запросов/сек или дневное ограничение при использовании reCAPTCHA?</h3>
+  </dt>
+  <dd>
+    Если вам нужно выполнять более 1000 вызовов в секунду или более 1 000 000 вызовов в месяц, используйте <a class="gc-analytics-event" data-category="recaptcha" data-label="cloud/recaptcha-enterprise - volume" href="https://cloud.google.com/recaptcha-enterprise?hl=ru">reCAPTCHA Enterprise</a> или заполните <a href="https://forms.gle/caCX5Sgkz2N1maGa9">эту форму</a> и дождитесь одобрения исключения.
+    Если ключ сайта превышает 1000 запросов в секунду, некоторые запросы могут не обрабатываться.
+    Если ключ сайта v3 превысит месячную квоту, то `site_verify` может не сработать, возвращая статическую оценку 0,9 и сообщение об ошибке `&quot;Over free quota.&quot;` до конца месяца. При превышении квоты для сайтов с reCAPTCHA v3 пользователи не увидят никаких уведомлений.
+    Если ключ сайта v2 превысит месячную квоту, то в виджете reCAPTCHA до конца месяца может показываться сообщение &quot;Для этого сайта превышена квота reCAPTCHA&quot; или аналогичное.Прежде чем квота будет применена, владельцы сайтов получат три уведомления по электронной почте и у них будет не менее 90 дней на переход на reCAPTCHA Enterprise.
+    Ключи сайта считаются превысившими квоту, если для любого домена используется более 1 000 000 вызовов в месяц. в том числе если этот объем распределен по нескольким ключам в одном домене.
+  </dd>
+  <dt id="hiding-badge">
+    <h3 data-text="Я хочу скрыть значок reCAPTCHA. Что разрешено" id="id-like-to-hide-the-recaptcha-badge.-what-is-allowed" tabindex="-1">Я хочу скрыть значок reCAPTCHA. Что разрешено</h3>
+  </dt>
+  <dd>
+    <p>Вы можете скрыть значок, если в пути пользователя будет виден логотип reCAPTCHA. Добавьте следующий текст:</p>
+    <div></div><devsite-code><pre class="devsite-click-to-copy" translate="no" dir="ltr" is-upgraded syntax="HTML">This site is protected by reCAPTCHA.</pre></devsite-code>
+    <p>Пример: </p><p><img src="https://developers.google.com/static/recaptcha/images/text_badge_example.png?hl=ru" /></p>
+    <p><b>Примечание.</b> Если вы решите скрыть значок, используйте </p><div></div><devsite-code><pre class="devsite-click-to-copy" translate="no" dir="ltr" is-upgraded syntax="CSS"><span class="devsite-syntax-p">.</span><span class="devsite-syntax-nc">grecaptcha-badge</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-p">{</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-k">visibility</span><span class="devsite-syntax-p">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-kc">hidden</span><span class="devsite-syntax-p">;</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-p">}</span></pre></devsite-code><p></p>
+  </dd>
+
+  <dt id="automated_test">
+    <h3 data-text="Я хочу запустить автоматизированные тесты с reCAPTCHA. Что делать?" id="id-like-to-run-automated-tests-with-recaptcha.-what-should-i-do" tabindex="-1">Я хочу запустить автоматизированные тесты с reCAPTCHA. Что делать?</h3>
+  </dt>
+  <dd>
+  <p>Для reCAPTCHA v3 создайте отдельный ключ для тестовых сред. Оценки могут быть неточными, поскольку reCAPTCHA v3 анализирует реальный трафик.</p>
+  <p>Для reCAPTCHA v2 используйте следующие тестовые ключи. Вы всегда будете получать No CAPTCHA, и все запросы на проверку будут проходить.</p>
+  <ul>
+    <li>Ключ сайта: 6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI</li>
+    <li>Секретный ключ: 6LeIxAcTAAAAAGG-vFI1TnRWxMZNFuojJ4WifJWe</li>
+  </ul>
+  <p>В виджете reCAPTCHA будет показываться предупреждение о том, что его нельзя использовать для рабочего трафика.</p>
+  <p><img src="https://developers.google.com/static/recaptcha/images/recaptcha_test.png?hl=ru" width="260px" /></p>
+  </dd>
+
+  <dt id="debugging_ignore_scripts">
+    <h3 data-text="Как избежать пошагового выполнения кода reCAPTCHA при отладке сайта?" id="how-can-i-avoid-stepping-into-recaptcha-code-when-debugging-my-site" tabindex="-1">Как избежать пошагового выполнения кода reCAPTCHA при отладке сайта?</h3>
+  </dt>
+  <dd>
+  <p>Чтобы не переходить к коду reCAPTCHA при отладке другого кода JavaScript на сайте, добавьте скрипт reCAPTCHA <code dir="ltr" translate="no">/recaptcha__.+\.js$</code> в список игнорирования браузера. Инструкции для Chrome приведены в статье <a href="https://developer.chrome.com/docs/devtools/settings/ignore-list?hl=ru">Игнорирование специального списка скриптов</a>. Похожие функции есть и в других браузерах.</p>
+  </dd>
+
+  <dt id="admin_console">
+   <h3 data-text="Как получить больше информации о трафике на сайте?" id="how-can-i-see-more-about-my-websites-traffic" tabindex="-1">Как получить больше информации о трафике на сайте?</h3>
+  </dt>
+  <dd>
+  <p>reCAPTCHA ежедневно отправляет статистику за день в <a href="https://www.google.com/recaptcha/admin?hl=ru">консоль администратора</a>.</p>
+  </dd>
+
+  <dt id="global_usage">
+   <h3 data-text="Можно ли использовать reCAPTCHA по всему миру?" id="can-i-use-recaptcha-globally" tabindex="-1">Можно ли использовать reCAPTCHA по всему миру?</h3>
+  </dt>
+  <dd>
+  <p>Да, если домен www.google.com недоступен, используйте в коде домен www.recaptcha.net.</p>
+  <ul>
+    <li>Сначала замените &lt;script src=&quot;https://<b>www.google.com</b>/recaptcha/api.js&quot;>&lt;/script> на &lt;script src=&quot;https://<b>www.recaptcha.net</b>/recaptcha/api.js&quot;>&lt;/script>.</li>
+    <li>После этого сделайте то же самое везде, где на вашем сайте используется www.google.com/recaptcha/.</li>
+  </ul>
+  </dd>
+
+  <dt id="customize_theme">
+    <h3 data-text="Можно ли настроить виджет или значок reCAPTCHA?" id="can-i-customize-the-recaptcha-widget-or-badge" tabindex="-1">Можно ли настроить виджет или значок reCAPTCHA?</h3>
+  </dt>
+  <dd>
+    <p>Да. reCAPTCHA предлагает две темы: светлую и темную, как показано ниже. Чтобы выбрать тему, просто задайте атрибут data-theme в <a href="https://developers.google.com/recaptcha/docs/display?hl=ru#render_param">параметре grecaptcha.render</a>.</p>
+    <p>Светлая тема:</p>
+    <p><img src="https://developers.google.com/static/recaptcha/images/light.png?hl=ru" width="260px" /></p>
+    <p>Тёмная тема</p>
+    <p><img src="https://developers.google.com/static/recaptcha/images/dark.png?hl=ru" width="260px" /></p>
+  </dd>
+
+  <dt id="v3_options">
+    <h3 data-text="Как настроить reCAPTCHA v3?" id="how-can-i-customize-recaptcha-v3" tabindex="-1">Как настроить reCAPTCHA v3?</h3>
+  </dt>
+  <dd>
+    <p><a href="https://developers.google.com/recaptcha/docs/invisible?hl=ru#js_api">JavaScript API</a>, доступный для невидимой проверки reCAPTCHA, также работает с версией 3. Просто используйте JavaScript API, чтобы явно отобразить reCAPTCHA с ключом сайта версии 3 и получить доступ к таким параметрам, как изменение положения значка или темы.</p>
+    <p>При отрисовке reCAPTCHA v3 с помощью этого метода не забудьте задать для параметра <code dir="ltr" translate="no">size</code> значение <code dir="ltr" translate="no">'invisible'</code> и использовать идентификатор клиента, возвращенный методом <code dir="ltr" translate="no">grecaptcha.render</code>, при вызове метода <code dir="ltr" translate="no">grecaptcha.execute</code> вместо ключа сайта.</p>
+  </dd>
+
+  <dt id="invalid_site_key">
+    <h3 data-text="Недавно в виджете reCAPTCHA стало появляться сообщение &quot;Недействительный ключ сайта&quot;. Что случилось?" Недействительный ключ сайта". Что случилось?" id="recently-my-recaptcha-widget-started-displaying-invalid-site-key.-whats-happening" tabindex="-1">Недавно в виджете reCAPTCHA стало появляться сообщение "Недействительный ключ сайта". Что случилось?</h3>
+  </dt>
+  <dd>
+    <p><img src="https://developers.google.com/static/recaptcha/images/invalidsitekey.png?hl=ru" width="260px" /></p>
+    <p>Если вы видите эту ошибку, значит ключ сайта reCAPTCHA больше не действителен. Чтобы активировать его, <a href="https://www.google.com/recaptcha/admin?hl=ru">зарегистрируйте новый ключ</a> и следуйте <a href="https://developers.google.com/recaptcha/intro?hl=ru">инструкциям</a> на этой странице.</p>
+  </dd>
+  <dt id="blocked_frame">
+  <h3 data-text="Я получаю необработанную ошибку SecurityError: фрейму с источником https://www.google.com заблокирован доступ к фрейму с источником &lt;ваш домен&gt;. Что делать?" id="im-getting-an-uncaught-securityerror:-blocked-a-frame-with-origin-https:www.google.com-from-accessing-a-frame-with-origin-your-domain.-what-should-i-do" tabindex="-1">Я получаю необработанную ошибку SecurityError: фрейму с источником https://www.google.com заблокирован доступ к фрейму с источником &lt;ваш домен&gt;. Что делать?</h3>
+  </dt>
+  <dd>
+  <p>Обычно это происходит, если элемент HTML виджета reCAPTCHA удаляется программно после того, как конечный пользователь нажимает на флажок. Для сброса виджета reCAPTCHA рекомендуем использовать функцию JavaScript <a href="https://developers.google.com/recaptcha/docs/display?hl=ru#js_api">grecaptcha.reset()</a>.</p>
+ </dd>
+  <dt id="content_security_policy">
+    <h3 data-text="На моем сайте используется Content-Security-Policy (CSP). Как настроить его для работы с reCAPTCHA?" id="im-using-content-security-policy-csp-on-my-website.-how-can-i-configure-it-to-work-with-recaptcha" tabindex="-1">На моем сайте используется Content-Security-Policy (CSP). Как настроить его для работы с reCAPTCHA?</h3>
+  </dt>
+  <dd>
+    <p>Рекомендуем использовать подход на основе однократно используемых чисел, описанный в <a href="https://w3c.github.io/webappsec-csp/#framework-directive-source-list">CSP3</a>.
+       Добавьте одноразовый код в тег скрипта <a href="https://developers.google.com/recaptcha/docs/display?hl=ru#auto_render">api.js</a> reCAPTCHA.</p>
+    <p>Примечание. reCAPTCHA также работает с директивой <a href="https://w3c.github.io/webappsec-csp/#strict-dynamic-usage">strict-dynamic</a> в браузерах, которые ее поддерживают.</p>
+    <p>Или добавьте в директивы следующие значения:</p>
+    <ul>
+      <li><b>script-src</b> https://www.google.com/recaptcha/, https://www.gstatic.com/recaptcha/</li>
+      <li><b>frame-src</b> https://www.google.com/recaptcha/, https://recaptcha.google.com/recaptcha/</li>
+      <li><b>connect-src</b> https://www.google.com/recaptcha/</li>
+    </ul>
+  </dd>
+  <dt id="localhost_support">
+  <h3 data-text="Я получаю сообщение об ошибке &quot;Localhost is not in the list of supported domains&quot; (Localhost не входит в список поддерживаемых доменов). Что делать?" localhost is not in the list of supported domains" (localhost не входит в список поддерживаемых доменов). Что делать?" id="im-getting-an-error-localhost-is-not-in-the-list-of-supported-domains.-what-should-i-do" tabindex="-1">Я получаю сообщение об ошибке "Localhost is not in the list of supported domains" (Localhost не входит в список поддерживаемых доменов). Что делать?</h3>
+  </dt>
+  <dd>
+  <p>Домены localhost по умолчанию не поддерживаются. Если вы хотите продолжить использовать их для разработки, добавьте их в список поддерживаемых доменов для ключа сайта.  Чтобы обновить список поддерживаемых доменов, перейдите в <a href="https://console.cloud.google.com/security/recaptcha?hl=ru">консоль reCAPTCHA Enterprise</a> или <a href="https://www.google.com/recaptcha/admin?hl=ru">консоль reCAPTCHA</a>. Рекомендуем использовать разные ключи для разработки и производства и разрешить localhost только для ключа сайта разработки.</p>
+ </dd>
+  <dt id="ios10">
+    <h3 data-text="Почему на устройствах с iOS 10 страница прокручивается вниз, когда пользователь проходит проверку?" id="only-on-ios-10,-the-page-scrolls-to-the-bottom-when-the-user-completes-the-challenge" tabindex="-1">Почему на устройствах с iOS 10 страница прокручивается вниз, когда пользователь проходит проверку?</h3>
+  </dt>
+  <dd>
+  <p>Это ошибка фокусировки со стороны Apple, о которой мы сообщили. Она затрагивает только пользователей iOS 10 и только на некоторых сайтах. Если вы столкнулись с этой проблемой, переместите виджет reCAPTCHA выше или ниже на странице или используйте <a href="https://developers.google.com/recaptcha/docs/v3?hl=ru">reCAPTCHA v3</a>.</p>
+  </dd>
+  <dt id="dos">
+    <h3 data-text="Мой компьютер или сеть отправляет автоматические запросы?" id="my-computer-or-network-may-be-sending-automated-queries" tabindex="-1">Мой компьютер или сеть отправляет автоматические запросы?</h3>
+  </dt>
+  <dd>
+  <p>Если вы перешли на эту страницу из виджета reCAPTCHA, то, скорее всего, увидели сообщение &quot;Возможно, ваш компьютер или сеть отправляют автоматические запросы. В целях безопасности мы не можем обработать ваш запрос прямо сейчас&quot;.</p>
+  <p>Это может произойти по нескольким причинам:</p>
+  <ul>
+    <li>Возможно, вы подключены к общедоступной сети, которая используется для злоупотреблений.</li>
+    <li>Ваш интернет-провайдер мог недавно назначить вам подозрительный IP-адрес.</li>
+    <li>Сайт, к которому вы пытаетесь получить доступ, может подвергаться атаке.</li>
+  </ul>
+  <p>Чтобы устранить эти проблемы, ознакомьтесь со <a href="https://support.google.com/websearch/answer/86640?hl=ru">статьей о необычном трафике</a> или повторите попытку позже.</p>
+  </dd>
+  <dt id="action_names">
+    <h3 data-text="Какие названия действий допустимы?" id="what-action-names-are-valid" tabindex="-1">Какие названия действий допустимы?</h3>
+  </dt>
+  <dd>
+  <p>Действия могут содержать только буквы и цифры, косые черты и символы подчеркивания.
+ Действия не должны быть связаны с конкретным пользователем.</p>
+  </dd>
+</dl>
+
+  
+
+  
+
+  
+</div>
+
+  
+    
+      <devsite-recommendations display="in-page" hidden yield>
+      </devsite-recommendations>
+    
+    
+      
+    <devsite-thumb-rating position="footer">
+    </devsite-thumb-rating>
+  
+       
+    
+    
+      <devsite-recommendations id="recommendations-link" yield></devsite-recommendations>
+    
+  
+
+  <div class="devsite-floating-action-buttons"></div></article>
+
+
+<devsite-content-footer class="nocontent">
+  <div data-nosnippet>
+    <p>Если не указано иное, контент на этой странице предоставляется по <a href="https://creativecommons.org/licenses/by/4.0/">лицензии Creative Commons "С указанием авторства 4.0"</a>, а примеры кода – по <a href="https://www.apache.org/licenses/LICENSE-2.0">лицензии Apache 2.0</a>. Подробнее об этом написано в <a href="https://developers.google.com/site-policies?hl=ru">правилах сайта</a>. Java – это зарегистрированный товарный знак корпорации Oracle и ее аффилированных лиц.</p>
+    <p>Последнее обновление: 2026-11-05 UTC.</p>
+  </div>
+</devsite-content-footer>
+
+
+<devsite-notification
+>
+</devsite-notification>
+
+
+  
+<div class="devsite-content-data">
+  
+  
+    <template class="devsite-content-data-template">
+      [[["Прост для понимания","easyToUnderstand","thumb-up"],["Помог мне решить мою проблему","solvedMyProblem","thumb-up"],["Другое","otherUp","thumb-up"]],[["Отсутствует нужная мне информация","missingTheInformationINeed","thumb-down"],["Слишком сложен/слишком много шагов","tooComplicatedTooManySteps","thumb-down"],["Устарел","outOfDate","thumb-down"],["Проблема с переводом текста","translationIssue","thumb-down"],["Проблемы образцов/кода","samplesCodeIssue","thumb-down"],["Другое","otherDown","thumb-down"]],["Последнее обновление: 2026-11-05 UTC."],[],["reCAPTCHA offers Enterprise and non-Enterprise versions, with the former providing 10,000 free assessments monthly and features like real-time analytics. Migration to Enterprise is quick and doesn't require code changes. reCAPTCHA v3 provides more traffic data than v2. Both versions are compatible with third-party solutions, using public and secret/API keys. reCAPTCHA sets a necessary cookie, but an alternative domain is available. There are rate and volume limits; exceeding them may cause errors. You can hide the badge with specific text included, set testing keys, and use multiple ways to customize its behaviour.\n"]]
+    </template>
+  
+</div>
+            
+          </devsite-content>
+        </main>
+        <devsite-footer-promos class="devsite-footer">
+          
+            
+          
+        </devsite-footer-promos>
+        <devsite-footer-linkboxes class="devsite-footer">
+          
+            
+<nav class="devsite-footer-linkboxes nocontent"
+     aria-label="Ссылки в нижнем колонтитуле">
+  
+  <div data-nosnippet>
+    <ul class="devsite-footer-linkboxes-list">
+    
+    <li class="devsite-footer-linkbox ">
+    <h3 class="devsite-footer-linkbox-heading no-link">Полезные ссылки</h3>
+      <ul class="devsite-footer-linkbox-list">
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://discuss.ai.google.dev/?hl=ru"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 1)"
+            >
+            
+          
+            Google AI Forum
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://developers.google.com/program?hl=ru"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 2)"
+            >
+            
+          
+            Google Developer Program
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://developers.google.com/community?hl=ru"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 3)"
+            >
+            
+          
+            Google Developer Groups
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://developers.google.com/community/experts?hl=ru"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 4)"
+            >
+            
+          
+            Google Developer Experts
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://developers.google.com/community/accelerators?hl=ru"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 5)"
+            >
+            
+          
+            Accelerators
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://developers.google.com/community/nvidia?hl=ru"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 6)"
+            >
+            
+              
+              
+            
+          
+            Google Cloud & NVIDIA
+          
+          </a>
+          
+          
+        </li>
+        
+      </ul>
+    </li>
+    
+    <li class="devsite-footer-linkbox ">
+    <h3 class="devsite-footer-linkbox-heading no-link">Соцсети</h3>
+      <ul class="devsite-footer-linkbox-list">
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//googledevelopers.blogspot.com"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 1)"
+            >
+            
+          
+            Блог
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://bsky.app/profile/developers.google.com"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 2)"
+            >
+            
+          
+            Bluesky
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://www.instagram.com/googlefordevs/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 3)"
+            >
+            
+          
+            Instagram
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://www.linkedin.com/showcase/googledevelopers/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 4)"
+            >
+            
+          
+            LinkedIn
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//twitter.com/googledevs"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 5)"
+            >
+            
+          
+            X (Твиттер)
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//www.youtube.com/user/GoogleDevelopers?hl=ru"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 6)"
+            >
+            
+              
+              
+            
+          
+            YouTube
+          
+          </a>
+          
+          
+        </li>
+        
+      </ul>
+    </li>
+    
+    <li class="devsite-footer-linkbox ">
+    <h3 class="devsite-footer-linkbox-heading no-link">Разработка</h3>
+      <ul class="devsite-footer-linkbox-list">
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://developer.android.com/?hl=ru"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 1)"
+            >
+            
+          
+            Android
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://developer.chrome.com/?hl=ru"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 2)"
+            >
+            
+          
+            Chrome
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://firebase.google.com/?hl=ru"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 3)"
+            >
+            
+          
+            Firebase
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://aistudio.google.com/?hl=ru"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 4)"
+            >
+            
+          
+            Google AI Studio
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://antigravity.google/?hl=ru"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 5)"
+            >
+            
+          
+            Google Antigravity
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://cloud.google.com/?hl=ru"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 6)"
+            >
+            
+          
+            Google Cloud
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://play.google.com/console/about/?hl=ru"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 7)"
+            >
+            
+          
+            Google Play
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://developers.google.com/products?hl=ru"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 8)"
+            >
+            
+              
+              
+            
+          
+            View all
+          
+          </a>
+          
+          
+        </li>
+        
+      </ul>
+    </li>
+    
+    </ul>
+  </div>
+  
+</nav>
+          
+        </devsite-footer-linkboxes>
+        <devsite-footer-utility class="devsite-footer">
+          
+            
+
+<div class="devsite-footer-utility nocontent" data-nosnippet>
+  
+  
+  <nav class="devsite-footer-sites" aria-label="Другие сайты Google Developers">
+    <a href="https://developers.google.com/?hl=ru"
+       class="devsite-footer-sites-logo-link gc-analytics-event"
+       data-category="Site-Wide Custom Events"
+       data-label="Footer Google Developers Link">
+      <picture>
+        
+        <img class="devsite-footer-sites-logo"
+             src="https://www.gstatic.com/devrel-devsite/prod/v232d6f776a9644ee3096ba254fe535cb5225e90d24b04a7f40f8213a9d757ea9/developers/images/lockup-google-for-developers.svg"
+             loading="lazy"
+             alt="Google Developers">
+      </picture>
+    </a>
+    <ul class="devsite-footer-sites-list">
+      
+      <li class="devsite-footer-sites-item">
+        <a href="//developer.android.com?hl=ru"
+           class="devsite-footer-sites-link
+                  gc-analytics-event"
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Footer Android Link"
+         
+         >
+          Android
+        </a>
+      </li>
+      
+      <li class="devsite-footer-sites-item">
+        <a href="//developer.chrome.com/home?hl=ru"
+           class="devsite-footer-sites-link
+                  gc-analytics-event"
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Footer Chrome Link"
+         
+         >
+          Chrome
+        </a>
+      </li>
+      
+      <li class="devsite-footer-sites-item">
+        <a href="//firebase.google.com?hl=ru"
+           class="devsite-footer-sites-link
+                  gc-analytics-event"
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Footer Firebase Link"
+         
+         >
+          Firebase
+        </a>
+      </li>
+      
+      <li class="devsite-footer-sites-item">
+        <a href="//cloud.google.com?hl=ru"
+           class="devsite-footer-sites-link
+                  gc-analytics-event"
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Footer Google Cloud Platform Link"
+         
+         >
+          Google Cloud Platform
+        </a>
+      </li>
+      
+      <li class="devsite-footer-sites-item">
+        <a href="//ai.google.dev/?hl=ru"
+           class="devsite-footer-sites-link
+                  gc-analytics-event"
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Footer Google AI Link"
+         
+         >
+          Google AI
+        </a>
+      </li>
+      
+      <li class="devsite-footer-sites-item">
+        <a href="https://developers.google.com/products?hl=ru"
+           class="devsite-footer-sites-link
+                  gc-analytics-event"
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Footer All products Link"
+         
+         >
+          Все продукты
+        </a>
+      </li>
+      
+    </ul>
+  </nav>
+  
+
+  
+  <nav class="devsite-footer-utility-links" aria-label="Ссылки на утилиты">
+    
+    <ul class="devsite-footer-utility-list">
+      
+      <li class="devsite-footer-utility-item
+                 ">
+        
+        
+        <a class="devsite-footer-utility-link gc-analytics-event"
+           href="https://developers.google.com/terms/site-terms?hl=ru"
+           data-category="Site-Wide Custom Events"
+           data-label="Footer Terms link"
+         >
+          Условия использования
+        </a>
+        
+      </li>
+      
+      <li class="devsite-footer-utility-item
+                 ">
+        
+        
+        <a class="devsite-footer-utility-link gc-analytics-event"
+           href="//policies.google.com/privacy?hl=ru"
+           data-category="Site-Wide Custom Events"
+           data-label="Footer Privacy link"
+         >
+          Конфиденциальность
+        </a>
+        
+      </li>
+      
+      <li class="devsite-footer-utility-item
+                 glue-cookie-notification-bar-control">
+        
+        
+        <a class="devsite-footer-utility-link gc-analytics-event"
+           href="#"
+           data-category="Site-Wide Custom Events"
+           data-label="Footer Manage cookies link"
+         
+           aria-hidden="true"
+         >
+          Manage cookies
+        </a>
+        
+      </li>
+      
+    </ul>
+    
+    
+<devsite-language-selector>
+  <ul role="presentation">
+    
+    
+    <li role="presentation">
+      <a role="menuitem" lang="en"
+        >English</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="de"
+        >Deutsch</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="es"
+        >Español</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="es_419"
+        >Español – América Latina</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="fr"
+        >Français</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="id"
+        >Indonesia</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="it"
+        >Italiano</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="pl"
+        >Polski</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="pt_br"
+        >Português – Brasil</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="vi"
+        >Tiếng Việt</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="tr"
+        >Türkçe</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ru"
+        >Русский</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="he"
+        >עברית</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ar"
+        >العربيّة</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="fa"
+        >فارسی</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="hi"
+        >हिंदी</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="bn"
+        >বাংলা</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="th"
+        >ภาษาไทย</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="zh_cn"
+        >中文 – 简体</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="zh_tw"
+        >中文 – 繁體</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ja"
+        >日本語</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ko"
+        >한국어</a>
+    </li>
+    
+  </ul>
+</devsite-language-selector>
+
+  </nav>
+</div>
+          
+        </devsite-footer-utility>
+        <devsite-panel>
+          
+        </devsite-panel>
+        
+          <devsite-concierge
+  
+  
+    data-info-panel
+  
+  
+    data-ai-panel
+  
+  
+  
+  
+    data-api-explorer-panel
+  >
+</devsite-concierge>
+        
+      </section>
+      </section>
+    <devsite-sitemask></devsite-sitemask>
+    <devsite-snackbar></devsite-snackbar>
+    <devsite-tooltip ></devsite-tooltip>
+    <devsite-heading-link></devsite-heading-link>
+    <devsite-analytics>
+      
+        <script type="application/json" analytics>[{&#34;dimensions&#34;: {&#34;dimension5&#34;: &#34;ru&#34;, &#34;dimension4&#34;: &#34;reCAPTCHA&#34;, &#34;dimension3&#34;: false, &#34;dimension6&#34;: &#34;ru&#34;, &#34;dimension1&#34;: &#34;Signed out&#34;, &#34;dimension11&#34;: true}, &#34;gaid&#34;: &#34;UA-24532603-1&#34;, &#34;metrics&#34;: {&#34;ratings_count&#34;: &#34;metric2&#34;, &#34;ratings_value&#34;: &#34;metric1&#34;}, &#34;purpose&#34;: 1}, {&#34;dimensions&#34;: {&#34;dimension5&#34;: &#34;ru&#34;, &#34;dimension4&#34;: &#34;reCAPTCHA&#34;, &#34;dimension3&#34;: false, &#34;dimension6&#34;: &#34;ru&#34;, &#34;dimension1&#34;: &#34;Signed out&#34;, &#34;dimension11&#34;: true}, &#34;gaid&#34;: &#34;UA-18267335-2&#34;, &#34;metrics&#34;: {&#34;ratings_count&#34;: &#34;metric2&#34;, &#34;ratings_value&#34;: &#34;metric1&#34;}, &#34;purpose&#34;: 0}]</script>
+<script type="application/json" tag-management>{&#34;at&#34;: &#34;True&#34;, &#34;ga4&#34;: [{&#34;id&#34;: &#34;G-272J68FCRF&#34;, &#34;purpose&#34;: 1}], &#34;ga4p&#34;: [{&#34;id&#34;: &#34;G-272J68FCRF&#34;, &#34;purpose&#34;: 1}], &#34;gtm&#34;: [{&#34;id&#34;: &#34;GTM-T98GCPGN&#34;, &#34;purpose&#34;: 1}], &#34;parameters&#34;: {&#34;internalUser&#34;: &#34;False&#34;, &#34;language&#34;: {&#34;machineTranslated&#34;: &#34;True&#34;, &#34;requested&#34;: &#34;ru&#34;, &#34;served&#34;: &#34;ru&#34;}, &#34;pageType&#34;: &#34;article&#34;, &#34;projectName&#34;: &#34;reCAPTCHA&#34;, &#34;signedIn&#34;: &#34;False&#34;, &#34;tenant&#34;: &#34;developers&#34;, &#34;recommendations&#34;: {&#34;sourcePage&#34;: &#34;&#34;, &#34;sourceType&#34;: 0, &#34;sourceRank&#34;: 0, &#34;sourceIdenticalDescriptions&#34;: 0, &#34;sourceTitleWords&#34;: 0, &#34;sourceDescriptionWords&#34;: 0, &#34;experiment&#34;: &#34;&#34;}, &#34;experiment&#34;: {&#34;ids&#34;: &#34;&#34;}}}</script>
+      
+    </devsite-analytics>
+    
+      <devsite-badger></devsite-badger>
+    
+    
+    
+    
+    
+<script nonce="UJvv1JWcoEgQGagh2l+NAcpCg+CZX5">
+  
+  (function(d,e,v,s,i,t,E){d['GoogleDevelopersObject']=i;
+    t=e.createElement(v);t.async=1;t.src=s;E=e.getElementsByTagName(v)[0];
+    E.parentNode.insertBefore(t,E);})(window, document, 'script',
+    'https://www.gstatic.com/devrel-devsite/prod/v232d6f776a9644ee3096ba254fe535cb5225e90d24b04a7f40f8213a9d757ea9/developers/js/app_loader.js', '[1,"ru",null,"/js/devsite_app_module.js","https://www.gstatic.com/devrel-devsite/prod/v232d6f776a9644ee3096ba254fe535cb5225e90d24b04a7f40f8213a9d757ea9","https://www.gstatic.com/devrel-devsite/prod/v232d6f776a9644ee3096ba254fe535cb5225e90d24b04a7f40f8213a9d757ea9/developers","https://developers-dot-devsite-v2-prod.appspot.com",null,null,["/_pwa/developers/manifest.json","https://www.gstatic.com/devrel-devsite/prod/v232d6f776a9644ee3096ba254fe535cb5225e90d24b04a7f40f8213a9d757ea9/images/video-placeholder.svg","https://www.gstatic.com/devrel-devsite/prod/v232d6f776a9644ee3096ba254fe535cb5225e90d24b04a7f40f8213a9d757ea9/developers/images/favicon-new.png","https://fonts.googleapis.com/css?family=Google+Sans+Flex:400,500|Roboto:400,400italic,500,500italic,700,700italic|Roboto+Mono:400,500,700&display=swap"],1,null,[1,6,8,12,14,17,21,25,50,52,63,70,75,76,80,87,91,92,93,97,98,100,101,102,103,104,105,107,108,109,110,112,113,116,117,118,120,122,124,125,126,127,129,130,131,132,133,134,135,136,138,140,141,147,148,149,151,152,156,157,158,159,161,163,164,168,169,170,179,180,182,183,186,191,193,196],"AIzaSyAP-jjEJBzmIyKR4F-3XITp8yM9T1gEEI8","AIzaSyB6xiKGDR5O3Ak2okS4rLkauxGUG7XP0hg","developers.google.com","AIzaSyAQk0fBONSGUqCNznf6Krs82Ap1-NV6J4o","AIzaSyCCxcqdrZ_7QMeLCRY20bh_SXdAYqy70KY",null,null,null,["MiscFeatureFlags__enable_project_variables","Cloud__enable_cloud_shell_fte_user_flow","Concierge__enable_key_takeaways","Profiles__enable_release_notes_notifications","MiscFeatureFlags__developers_footer_image","Profiles__enable_developer_profile_benefits_ui_redesign","MiscFeatureFlags__enable_appearance_cookies","Profiles__require_profile_eligibility_for_signin","Search__enable_dynamic_content_confidential_banner","Concierge__enable_concierge","Cloud__cache_serialized_dynamic_content","Profiles__enable_awarding_url","MiscFeatureFlags__enable_md_servepath_rendering","Concierge__enable_key_takeaways_new_ui","Profiles__enable_complete_playlist_endpoint","Search__enable_ai_search_summaries_for_all","DevPro__enable_firebase_workspaces_card","Profiles__enable_join_program_group_endpoint","MiscFeatureFlags__enable_view_transitions","Profiles__enable_user_type","Analytics__enable_clearcut_logging","MiscFeatureFlags__enable_explain_this_code","CloudShell__cloud_code_overflow_menu","DevPro__enable_nvidia_credits_card","DevPro__enable_code_assist","Profiles__enable_purchase_prompts","Cloud__enable_cloud_shell","Profiles__enable_callout_notifications","MiscFeatureFlags__enable_variable_operator","Cloud__fast_free_trial","Search__enable_suggestions_from_borg","MiscFeatureFlags__gdp_dashboard_reskin_enabled","AIStudioInteractionsToggle__interactions_are_default","MiscFeatureFlags__enable_framebox_badge_methods","Cloud__enable_free_trial_server_call","ProgramGroups__enable_auto_enroll","DevPro__enable_credits_banner","Profiles__enable_completequiz_endpoint","CloudShell__cloud_shell_button","Concierge__enable_concierge_restricted","Profiles__enable_dashboard_curated_recommendations","TpcFeatures__enable_unmirrored_page_left_nav","Significatio__enable_by_tenant","DevPro__enable_payments_second_batch","Search__enable_ai_search_summaries","MiscFeatureFlags__enable_markdown_accept_header","DevPro__enable_g1_integration","DevPro__enable_devsite_captcha","BookNav__enable_tenant_cache_key","Profiles__enable_auto_apply_credits","DevPro__enable_embed_profile_creation","Profiles__enable_page_saving","TpcFeatures__proxy_prod_host","Search__enable_page_map","SignIn__enable_l1_signup_flow","Experiments__reqs_query_experiments","Profiles__enable_public_developer_profiles","Concierge__enable_remove_info_panel_tags","EngEduTelemetry__enable_engedu_telemetry","DevPro__enable_g1_ineligible_redirect","MiscFeatureFlags__developers_footer_dark_image","Profiles__enable_stripe_subscription_management","Concierge__enable_pushui","DevPro__remove_eu_tax_intake_form","DevPro__enable_google_one_card","Profiles__enable_profile_collections","DevPro__enable_enterprise","Concierge__enable_devsite_llm_tools","Profiles__enable_recognition_badges","MiscFeatureFlags__fix_lower_breadcrumbs","Cloud__enable_cloud_dlp_service","DevPro__enable_vertex_credit_card","Search__enable_ai_eligibility_checks","MiscFeatureFlags__enable_firebase_utm","MiscFeatureFlags__remove_cross_domain_tracking_params","Profiles__enable_playlist_community_acl","Profiles__enable_developer_profile_pages_as_content","Home__enable_chatbot","Cloud__enable_cloudx_experiment_ids","DevPro__enable_developer_subscriptions","DevPro__enable_free_benefits","DevPro__enable_cloud_innovators_plus","Concierge__enable_actions_menu","MiscFeatureFlags__enable_variable_operator_index_yaml","Cloud__enable_legacy_calculator_redirect","DevPro__enable_google_payments_buyflow","Analytics__enable_devpro_interaction_logging","Profiles__enable_developer_profiles_callout","DevPro__enable_devpro_offers","Search__enable_ai_search_summaries_restricted","MiscFeatureFlags__enable_markdown_noindex_and_link_tags","Profiles__enable_completecodelab_endpoint","Profiles__enable_targeted_hero","MiscFeatureFlags__enable_explicit_template_dependencies"],null,null,"AIzaSyBLEMok-5suZ67qRPzx0qUtbnLmyT_kCVE","https://developerscontentserving-pa.clients6.google.com","AIzaSyCM4QpTRSqP5qI4Dvjt4OAScIN8sOUlO-k","https://developerscontentsearch-pa.clients6.google.com",1,4,null,"https://developerprofiles-pa.clients6.google.com",[1,"developers","Google for Developers","developers.google.com",null,"developers-dot-devsite-v2-prod.appspot.com",null,null,[1,1,[1],null,null,null,null,null,null,null,null,[1],null,null,null,null,null,null,[1],[1,null,null,[1,20],"/recommendations/information"],null,null,null,[1,1,1],[1,1,null,1,1,null,null,["/meridian"]],[1,null,null,null,null,null,null,["/admob","/ad-manager/mobile-ads-sdk","/ml-kit"]],null,[null,["/meridian","/youtube/devices/"]],1,null,[1]],null,[null,null,null,null,null,null,"/images/lockup-new.svg","/images/touchicon-180-new.png",null,null,null,null,1,null,null,null,null,null,null,null,null,1,null,null,null,"/images/lockup-dark-theme-new.svg",[]],[],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[6,1,14,15,20,22,23,29,32,36],null,[[null,null,null,[3,7,10,2,39,17,4,32,24,11,12,13,34,15,25],null,null,[1,[["docType","Choose a content type",[["Tutorial",null,null,null,null,null,null,null,null,"Tutorial"],["Guide",null,null,null,null,null,null,null,null,"Guide"],["Sample",null,null,null,null,null,null,null,null,"Sample"]]],["product","Choose a product",[["Android",null,null,null,null,null,null,null,null,"Android"],["ARCore",null,null,null,null,null,null,null,null,"ARCore"],["ChromeOS",null,null,null,null,null,null,null,null,"ChromeOS"],["Firebase",null,null,null,null,null,null,null,null,"Firebase"],["Flutter",null,null,null,null,null,null,null,null,"Flutter"],["Assistant",null,null,null,null,null,null,null,null,"Google Assistant"],["GoogleCloud",null,null,null,null,null,null,null,null,"Google Cloud"],["GoogleMapsPlatform",null,null,null,null,null,null,null,null,"Google Maps Platform"],["GooglePay",null,null,null,null,null,null,null,null,"Google Pay & Google Wallet"],["GooglePlay",null,null,null,null,null,null,null,null,"Google Play"],["Tensorflow",null,null,null,null,null,null,null,null,"TensorFlow"]]],["category","Choose a topic",[["AiAndMachineLearning",null,null,null,null,null,null,null,null,"AI and Machine Learning"],["Data",null,null,null,null,null,null,null,null,"Data"],["Enterprise",null,null,null,null,null,null,null,null,"Enterprise"],["Gaming",null,null,null,null,null,null,null,null,"Gaming"],["Mobile",null,null,null,null,null,null,null,null,"Mobile"],["Web",null,null,null,null,null,null,null,null,"Web"]]]]]],[1,1],null,1],[[["UA-24532603-1"],["UA-22084204-5"],null,null,["UA-24532603-5"],["GTM-T98GCPGN"],null,[["G-272J68FCRF"],null,null,[["G-272J68FCRF",2]]],[["UA-24532603-1",2]],null,[["UA-24532603-5",2]],[["GTM-T98GCPGN",2]],1],[[4,3],[14,11],[16,13],[13,10],[12,9],[1,1],[15,12],[11,8],[6,5],[3,2],[5,4]],[[1,1],[2,2]]],null,4,null,null,null,null,null,null,null,null,null,null,null,null,null,"developers.devsite.google",null,null,null,null,null,[]],null,"pk_live_5170syrHvgGVmSx9sBrnWtA5luvk9BwnVcvIi7HizpwauFG96WedXsuXh790rtij9AmGllqPtMLfhe2RSwD6Pn38V00uBCydV4m",1,1,"https://developerscontentinsights-pa.clients6.google.com","AIzaSyCg-ZUslalsEbXMfIo9ZP8qufZgo3LSBDU","AIzaSyDxT0vkxnY_KeINtA4LSePJO-4MAZPMRsE","https://developers.clients6.google.com",["https://codeassist.google.com","https://code-assist-free-tier.corp.google.com","https://pay.google.com","https://pay-merchant-console-autopush-qual.corp.google.com","https://pay-merchant-console-dev.corp.google.com","https://pay-merchant-console-preprod-qual.corp.google.com"],null,"AIzaSyBQom12tzI-rybN7Sf-KfeL4nwm-Rf7PmI\n",null,null,"https://developers.googleapis.com"]')
+  
+</script>
+
+    <devsite-a11y-announce></devsite-a11y-announce>
+  </body>
+</html>

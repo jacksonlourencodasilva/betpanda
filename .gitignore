@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+build/capture/*.ndjson
+build/capture/*.bak
+.DS_Store
+Thumbs.db

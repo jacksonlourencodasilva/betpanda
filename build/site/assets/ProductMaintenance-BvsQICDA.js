@@ -1,0 +1,2 @@
+import{j as e}from"./Maintenance-DmfzGwWb.js";import{ab as t}from"./load-CzN9YOby.js";import{t as n}from"./index-Co_Ub5Te.js";const c=a=>e.jsx(t,{children:e.jsx("div",{className:"maintenance-container",children:e.jsxs("div",{className:"alert alert-danger",children:[e.jsx("h4",{className:"alert-heading",children:n("maintenance."+a.mw.category+".title")}),n("maintenance."+a.mw.category+".message")]})})});export{c as P};
+//# sourceMappingURL=ProductMaintenance-BvsQICDA.js.map

@@ -1,0 +1,1173 @@
+{
+  "count": 146,
+  "calls": [
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest",
+      "fn": "rest",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/bonus/active",
+      "fn": "listActiveBonuses",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/bonus/cancel/offer/all",
+      "fn": "cancelAllBonusOffers",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/bonus/cancel/offer/${offerId}",
+      "fn": "cancelBonusOffer",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/bonus/cancel/${userBonusId}",
+      "fn": "cancelBonus",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/bonus/casino-games/${bonusId}",
+      "fn": null,
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/bonus/claim/${offerId}",
+      "fn": "claimBonusOffer",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/bonus/info/sportsbook/${currency}",
+      "fn": "getSportsbookBonusInfo",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/bonus/list",
+      "fn": "listUserBonuses",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/bonus/next-rewards/${currencyCode}",
+      "fn": "listNextDepositRewards",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/bonus/next/${currencyCode}",
+      "fn": "listNextBonuses",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/bonus/offers",
+      "fn": "listBonusOffers",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/casino/category/${id}",
+      "fn": "getCategory",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/casino/game/${gameId}/seo/${locale}",
+      "fn": "getCasinoGameSeo",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/casino/jackpots",
+      "fn": "getJackpots",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/casino/launch-demo/${gameId}/${locale}/${mobile}",
+      "fn": "launchGameInDemoMode",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/casino/launch/${gameId}/${currencyCode}/${mobile}/${locale}",
+      "fn": "launchGame",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/casino/lite/lobby",
+      "fn": "getCasinoLobbyLite",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/casino/lite/lobby-dto",
+      "fn": "getCasinoLobbyDtoLite",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/casino/lobby",
+      "fn": "getCasinoLobby",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/casino/lobby-dto",
+      "fn": "getCasinoLobbyDto",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/casino/seo/${locale}",
+      "fn": "getCasinoAdminSeo",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/casino/v2/lobby",
+      "fn": "getCasinoLobbyV2",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/casino/v2/lobby-dto",
+      "fn": "getCasinoLobbyDtoV2",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/casino/v2/studio-games",
+      "fn": "getStudioGames",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/communication/marketing/email/subscribe",
+      "fn": "subscribeEmailMarketing",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/communication/marketing/email/unsubscribe",
+      "fn": "unsubscribeEmailMarketing",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/communication/marketing/sms/subscribe",
+      "fn": "subscribeSmsMarketing",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/communication/marketing/sms/unsubscribe",
+      "fn": "unsubscribeSmsMarketing",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/css",
+      "fn": "getCssOverride",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/error",
+      "fn": "writeErrorToLog",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/maintenance",
+      "fn": "getMaintenanceWindows",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/messages/deliver",
+      "fn": "deliverUserMessages",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/messages/list",
+      "fn": "getUserMessageList",
+      "query": "",
+      "body": "data: listRequest "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/messages/mark/all-read",
+      "fn": "markAllMessagesRead",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/messages/mark/read/${messageId}",
+      "fn": "markMessageRead",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/messages/${messageId}",
+      "fn": "getMessageAndMarkAsRead",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/notifications",
+      "fn": "rest_notifications",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/notifications/key",
+      "fn": "getPublicKey",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/notifications/subscribe",
+      "fn": "subscribe",
+      "query": "",
+      "body": "data: subscription "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/notifications/subscribing",
+      "fn": "isSubscribing",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/notifications/unsubscribe",
+      "fn": "unsubscribe",
+      "query": "",
+      "body": "data: subscription "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/onramper/launch/${currencyCode}",
+      "fn": "getLaunchUrl",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/payments/deposit/context/${provider}/${method}/${currencyCode}",
+      "fn": "getDepositContext",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/payments/deposit/perform/${paymentId}",
+      "fn": "performDeposit",
+      "query": "",
+      "body": "data: customerInfo "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/payments/list-projections",
+      "fn": "listProjections",
+      "query": "",
+      "body": "data: listSessionUserPaymentsRequest "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/payments/methods",
+      "fn": null,
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/payments/payment-dialog/${provider}",
+      "fn": "getDepositDialog",
+      "query": "",
+      "body": "data: order "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/payments/voucher/redeem/${code}",
+      "fn": "redeemVoucher",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/payments/withdraw/cancel/${paymentId}",
+      "fn": "cancelWithdraw",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/payments/withdraw/context/${provider}/${method}/${currencyCode}",
+      "fn": "getWithdrawContext",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/payments/withdraw/${provider}",
+      "fn": "requestWithdraw",
+      "query": "",
+      "body": "data: order "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/ping",
+      "fn": "simplePing",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/poker/launch",
+      "fn": "createPokerToken",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/poker/playercount",
+      "fn": "getPokerPlayerCount",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/properties",
+      "fn": "getClientConfig",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/properties/country",
+      "fn": "getCountryInfo",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/properties/manifest",
+      "fn": "getManifest",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/racebook/latrobet/launch-anonymous/${locale}",
+      "fn": "rest_racebook_latrobet_launchanonymous_locale",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/racebook/latrobet/launch/${currency}/${locale}",
+      "fn": "rest_racebook_latrobet_launch_currency_locale",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "HEAD",
+      "url": "rest/session/ping",
+      "fn": "ping",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/settings",
+      "fn": "getSettings",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/sitemap",
+      "fn": "getSiteMap",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/sitemap/${page}",
+      "fn": "getSiteMapPage",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/sportsbook/betby/launch-anonymous",
+      "fn": "createAnonymousSportsbookLaunchSettings",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/sportsbook/betby/launch/${currency}/${locale}",
+      "fn": "createSportsbookLaunchSettings",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/sportsbook/saba/launch-anonymous/${locale}",
+      "fn": "rest_sportsbook_saba_launchanonymous_locale",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/sportsbook/saba/launch/${currency}/${locale}",
+      "fn": "createSportsbookUrl",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/sportsbook/song88/launch-anonymous/${currency}/${locale}",
+      "fn": "rest_sportsbook_song88_launchanonymous_currency_locale",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/sportsbook/song88/launch/${currency}/${locale}",
+      "fn": "rest_sportsbook_song88_launch_currency_locale",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/sportsbook/ultraplay/launch-anonymous/${locale}",
+      "fn": "rest_sportsbook_ultraplay_launchanonymous_locale",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/sportsbook/ultraplay/launch/${currency}/${locale}",
+      "fn": "rest_sportsbook_ultraplay_launch_currency_locale",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/store/bundle/all",
+      "fn": "getAllActiveBundles",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/store/bundle/bonus",
+      "fn": "getAvailableBonusBundlesForUser",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/store/bundle/bonus/claim/${bundleId}",
+      "fn": "claimBonusBundlesForUser",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/store/bundle/buy/${bundleId}",
+      "fn": "buyBundle",
+      "query": "",
+      "body": "data: request "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/store/bundle/id/${bundleId}",
+      "fn": "getBundle",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/token",
+      "fn": "rest_token",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/token/all",
+      "fn": "getAllTokens",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/token/all/clear",
+      "fn": "clearAllTokens",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/token/count",
+      "fn": "countAllTokens",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/token/token/delete/${id}",
+      "fn": "deleteToken",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/token/token/${id}",
+      "fn": "getTokenByRefId",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/transaction/list",
+      "fn": "listTransactions",
+      "query": "",
+      "body": "data: trans "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/transaction/transfer-to-player",
+      "fn": "transferToPlayer",
+      "query": "",
+      "body": "data: request "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/translations/${locale}",
+      "fn": "getTranslations",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/up",
+      "fn": "checkIfUp",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user",
+      "fn": "rest_user",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user-game-reward/claim/${userGameRewardId}",
+      "fn": "claimReward",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user-game-reward/list",
+      "fn": "list",
+      "query": "",
+      "body": "data: listUserGameRewardRequest "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "PUT",
+      "url": "rest/user-game-reward/mark-all-as-read",
+      "fn": "markAllAsRead",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "PUT",
+      "url": "rest/user-game-reward/mark-as-read/${userGameRewardId}",
+      "fn": "markAsRead",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user-game-reward/stream",
+      "fn": "stream",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/account-balances",
+      "fn": "getUserBalances",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/account-balances-and-bonuses",
+      "fn": "getUserBalancesAndBonuses",
+      "query": "",
+      "body": "data: requestDto "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/affiliate/${tracker}",
+      "fn": "affiliateTrackerClicked",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/appcontext",
+      "fn": "getUserAppContext",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/appcontext/plain",
+      "fn": "getUserAppContextString",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/authenticate",
+      "fn": "login",
+      "query": "",
+      "body": "data: loginRequest "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/authenticate/glife",
+      "fn": "loginWithGlife",
+      "query": "",
+      "body": "data: loginRequest "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/authenticate/glife/deferred",
+      "fn": "loginWithGlifeDeferred",
+      "query": "",
+      "body": "data: loginRequest "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/authenticate/glife/one-time-token",
+      "fn": "loginUsingGlifeOneTimeToken",
+      "query": "",
+      "body": "data: loginRequest "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/authenticate/mayaminiapp",
+      "fn": "loginWithMayaMiniApp",
+      "query": "",
+      "body": "data: loginRequest "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/authenticate/sso",
+      "fn": "loginWithIdp",
+      "query": "",
+      "body": "data: ssoLoginRequest "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/authenticate/token",
+      "fn": "loginWithToken",
+      "query": "",
+      "body": "data: loginRequest "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/cashback/claim/${configId}",
+      "fn": "claim",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/cashback/next-upcoming",
+      "fn": "getNextUpcoming",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/create-account",
+      "fn": "register",
+      "query": "",
+      "body": "data: registration "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/details",
+      "fn": "getUserInfo",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/glife/one-time-token",
+      "fn": "createOneTimeAuthToken",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/kyc-started",
+      "fn": "setKycStarted",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/level",
+      "fn": "getUserLevel",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/locale/${locale}",
+      "fn": "setUserLanguage",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/logout",
+      "fn": "logout",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/me",
+      "fn": "getCurrentUser",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/mfa/enable",
+      "fn": "getMultiFactorAuthentication",
+      "query": "",
+      "body": "data: request "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/mfa/verify",
+      "fn": "verifyMultiFactorAuthentication",
+      "query": "",
+      "body": "data: request "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/password/policy",
+      "fn": "getPasswordPolicy",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/password/reset",
+      "fn": "resetPassword",
+      "query": "",
+      "body": "data: request "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/password/validate",
+      "fn": "validatePassword",
+      "query": "",
+      "body": "data: request "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/profile-visibility",
+      "fn": "getProfileVisibility",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "PUT",
+      "url": "rest/user/profile-visibility",
+      "fn": "updateProfileVisibility",
+      "query": "",
+      "body": "data: visibility "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/public-profile/${userUid}",
+      "fn": "getPlayerProfile",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/public-upcoming-cashbacks",
+      "fn": "getUpcomingCashback",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/recover-password/email/${email}",
+      "fn": "forgotPasswordByEmail",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/recover-password/sms/${phone}",
+      "fn": "forgotPasswordBySms",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/referral/${invitation}",
+      "fn": "invitationTrackerClicked",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/referrals",
+      "fn": "getDetailedInvitation",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/referrals/max-invitation",
+      "fn": "getInvitationMaxLimitPerUser",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/refresh",
+      "fn": "refresh",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/request-principal-verification",
+      "fn": "requestPrincipalVerification",
+      "query": "",
+      "body": "data: request "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/settings",
+      "fn": null,
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/settings/${key}",
+      "fn": "getUserSetting",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "PUT",
+      "url": "rest/user/settings/${key}/${value}",
+      "fn": "setUserSetting",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/sso/list",
+      "fn": "ssoList",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/sso/one-tap/nonce",
+      "fn": "googleOneTapNonce",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/sso/${idp}/login",
+      "fn": "preSsoLogin",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/test-widget-authentication",
+      "fn": "testAuth",
+      "query": "",
+      "body": "data: req "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/upcoming-cashback-time",
+      "fn": "getUpcomingCashbackTime",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/upcoming-cashbacks",
+      "fn": "getUpcomingCashbackForUser",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/update-attributes",
+      "fn": "updateUserAttributes",
+      "query": "",
+      "body": "data: attributes "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/update-settings",
+      "fn": "updateUserSettings",
+      "query": "",
+      "body": "data: userSettings "
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/user-journey",
+      "fn": "getUserJourney",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/verify/${userUid}/${code}/${link}",
+      "fn": "verifyChannelCode",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "GET",
+      "url": "rest/user/widget-authentication",
+      "fn": "authenticateWidgets",
+      "query": "",
+      "body": ""
+    },
+    {
+      "file": "http/protocol.ts",
+      "method": "POST",
+      "url": "rest/user/zendesk/jwt",
+      "fn": "issueJwt",
+      "query": "",
+      "body": ""
+    }
+  ]
+}
